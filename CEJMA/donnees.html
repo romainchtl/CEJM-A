@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEJMA — Données personnelles</title>
+  <meta name="description" content="CEJMA chapitres 12 et 13 : données à caractère personnel, RGPD, rôle de la CNIL et MOOC Atelier RGPD.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js"></script>
+</head>
+<body class="theme-cejma">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html"><span class="brand-mark">SIO</span>CEJM·A</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../CEJM/cejm.html">CEJM</a></li>
+        <li><a href="cejma.html" aria-current="page">CEJMA</a></li>
+        <li><a href="../glossaire.html">Glossaire</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème">◐</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="cejma.html">CEJMA</a> / Chapitres 12 et 13</p>
+        <h1>Les données à caractère personnel</h1>
+        <p class="lead">Depuis le 25 mai 2018, le RGPD fixe les règles de collecte et d'usage des données personnelles dans toute l'Union européenne. L'informaticien est en première ligne pour les appliquer.</p>
+      </div>
+    </section>
+
+    <div class="container chapter-layout">
+      <aside class="toc" aria-label="Sommaire de la page">
+        <strong>Sur cette page</strong>
+        <ol>
+          <li><a href="#dcp">DCP et RGPD</a></li>
+          <li><a href="#cnil">MOOC CNIL</a></li>
+        </ol>
+      </aside>
+
+      <div>
+        <article class="chapter" id="dcp">
+          <h2><span class="num">12</span>Les DCP et le RGPD</h2>
+          <p class="competence"><strong>Compétence :</strong> identifier les données personnelles traitées par une organisation, vérifier la conformité des traitements au RGPD et proposer des mesures de mise en conformité.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Finalité</dt><dd>Objectif précis pour lequel les données sont collectées (gérer les commandes, envoyer une newsletter). Il détermine ce qu'on a le droit de collecter.</dd></div><div><dt>Consentement</dt><dd>Accord libre, spécifique, éclairé et univoque de la personne, donné par un acte positif clair, et retirable à tout moment.</dd></div><div><dt>Pseudonymisation</dt><dd>Remplacer les éléments identifiants par un code. Les données restent personnelles, car on peut revenir à l'identité.</dd></div><div><dt>Anonymisation</dt><dd>Rendre toute identification impossible, de façon irréversible. Les données anonymes ne relèvent plus du RGPD.</dd></div><div><dt>Violation de données</dt><dd>Incident de sécurité qui entraîne la destruction, la perte, l'altération ou la divulgation non autorisée de données personnelles.</dd></div><div><dt>Registre des traitements</dt><dd>Document qui recense chaque traitement : finalité, données, personnes concernées, destinataires, durée de conservation, mesures de sécurité.</dd></div></dl>
+          </div>
+
+
+          <div class="callout def">
+            <div class="callout-title">Définitions</div>
+            <p><strong>Donnée à caractère personnel (DCP)</strong> : toute information se rapportant à une personne physique identifiée ou identifiable, directement (nom, photo) ou indirectement (numéro client, adresse IP, plaque d'immatriculation).</p>
+            <p><strong>Traitement</strong> : toute opération sur ces données : collecte, enregistrement, consultation, modification, transmission, suppression…</p>
+          </div>
+
+          <h3>Les acteurs</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Acteur</th><th>Rôle</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Personne concernée</strong></td><td>La personne dont les données sont traitées (client, salarié, visiteur)</td></tr>
+                <tr><td><strong>Responsable de traitement</strong></td><td>Détermine les finalités et les moyens du traitement, il porte la responsabilité principale</td></tr>
+                <tr><td><strong>Sous-traitant</strong></td><td>Traite les données pour le compte du responsable (hébergeur, ESN, éditeur SaaS)</td></tr>
+                <tr><td><strong>DPO</strong> (délégué à la protection des données)</td><td>Conseille et contrôle la conformité en interne. Obligatoire pour les organismes publics et certains traitements à grande échelle</td></tr>
+                <tr><td><strong>CNIL</strong></td><td>Autorité de contrôle française : conseille, contrôle, sanctionne</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Les 6 grands principes</h3>
+          <div class="grid grid-2">
+            <div class="card"><h3>Licéité, loyauté, transparence</h3><p>Le traitement repose sur une base légale et la personne est informée.</p></div>
+            <div class="card"><h3>Limitation des finalités</h3><p>Les données sont collectées pour un objectif précis et légitime.</p></div>
+            <div class="card"><h3>Minimisation</h3><p>Seules les données nécessaires à la finalité sont collectées.</p></div>
+            <div class="card"><h3>Exactitude</h3><p>Les données sont tenues à jour.</p></div>
+            <div class="card"><h3>Limitation de conservation</h3><p>Une durée est définie, puis les données sont supprimées ou archivées.</p></div>
+            <div class="card"><h3>Sécurité et confidentialité</h3><p>Mesures techniques et organisationnelles adaptées au risque.</p></div>
+          </div>
+
+          <h3>Les 6 bases légales</h3>
+          <ul class="pills">
+            <li>Consentement</li><li>Exécution d'un contrat</li><li>Obligation légale</li><li>Sauvegarde des intérêts vitaux</li><li>Mission d'intérêt public</li><li>Intérêt légitime</li>
+          </ul>
+
+          <h3>Les droits des personnes</h3>
+          <ul>
+            <li><strong>Droit d'accès</strong> : savoir quelles données sont détenues.</li>
+            <li><strong>Droit de rectification</strong> : corriger des données inexactes.</li>
+            <li><strong>Droit à l'effacement</strong> (« droit à l'oubli »).</li>
+            <li><strong>Droit d'opposition</strong>, notamment à la prospection commerciale.</li>
+            <li><strong>Droit à la limitation</strong> du traitement.</li>
+            <li><strong>Droit à la portabilité</strong> : récupérer ses données dans un format réutilisable.</li>
+          </ul>
+          <p>L'organisation doit répondre dans un délai d'<strong>un mois</strong>, prolongeable dans certains cas.</p>
+
+          <div class="callout def">
+            <div class="callout-title">Données sensibles</div>
+            <p>Origine raciale ou ethnique, opinions politiques, convictions religieuses, appartenance syndicale, données de santé, génétiques, biométriques, vie et orientation sexuelles. Leur traitement est <strong>interdit par principe</strong>, sauf exceptions (consentement explicite, nécessité médicale…).</p>
+          </div>
+
+          <h3>Les obligations de l'organisation</h3>
+          <ul>
+            <li><strong>Registre des traitements</strong> : recenser tous les traitements et leurs caractéristiques.</li>
+            <li><strong>Privacy by design / by default</strong> : intégrer la protection des données dès la conception.</li>
+            <li><strong>AIPD</strong> (analyse d'impact) pour les traitements à risque élevé.</li>
+            <li><strong>Notification des violations</strong> de données à la CNIL dans les <strong>72 heures</strong>, et aux personnes si le risque est élevé.</li>
+            <li><strong>Encadrement des sous-traitants</strong> par contrat.</li>
+            <li><strong>Transferts hors UE</strong> encadrés (décision d'adéquation, clauses contractuelles types).</li>
+          </ul>
+
+          <div class="callout">
+            <div class="callout-title">Sanctions</div>
+            <p>Jusqu'à <strong>20 millions d'euros</strong> ou <strong>4 % du chiffre d'affaires annuel mondial</strong> (le montant le plus élevé est retenu), en plus des sanctions pénales et de l'atteinte à l'image.</p>
+          </div>
+
+          <h3>Le rôle du technicien SIO</h3>
+          <ul>
+            <li>Gérer les <strong>habilitations</strong> : chacun n'accède qu'aux données utiles à sa mission.</li>
+            <li>Chiffrer, sauvegarder, journaliser les accès.</li>
+            <li>Purger les données dont la durée de conservation est dépassée.</li>
+            <li>Alerter en cas de violation de données.</li>
+          </ul>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La salle de sport FitZone</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La salle de sport FitZone a installé un accès par empreinte digitale, obligatoire pour tous. Elle conserve les données de ses anciens adhérents depuis 10 ans. Elle envoie ses offres promotionnelles à tous les contacts de son fichier, prospects compris, sans leur avoir demandé leur accord. Enfin, le fichier Excel des adhérents a été partagé par un lien public pour que le comptable y accède.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Identifie les manquements au RGPD.</li><li>Propose une mise en conformité.</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li><strong>Empreinte digitale</strong> : donnée biométrique, donc sensible. L'imposer à tous pour entrer dans une salle de sport est disproportionné : il faut au minimum une alternative (badge) et un consentement libre.</li><li><strong>10 ans de conservation</strong> : contraire au principe de limitation de la durée. Pour la prospection, la CNIL recommande 3 ans maximum après le dernier contact.</li><li><strong>Prospection</strong> : les prospects doivent avoir donné leur consentement. Les adhérents peuvent recevoir des offres pour des services similaires, à condition de pouvoir s'y opposer facilement.</li><li><strong>Lien public</strong> : c'est une violation de données. Si elle présente un risque pour les personnes, FitZone doit la notifier à la CNIL dans les 72 heures.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Proposer un badge à la place de l'empreinte, supprimer les données des anciens adhérents au-delà de la durée fixée, ajouter une case de consentement non cochée pour les prospects et un lien de désinscription dans chaque e-mail, supprimer le lien public et donner au comptable un accès nominatif protégé. Enfin, tenir un registre des traitements.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="cnil">
+          <h2><span class="num">13</span>Le MOOC de la CNIL</h2>
+          <p class="competence"><strong>Compétence :</strong> s'autoformer sur la réglementation des données personnelles à l'aide des ressources de l'autorité de contrôle.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Autorité de contrôle</dt><dd>Autorité administrative indépendante chargée de veiller à l'application du RGPD dans un pays : en France, la CNIL.</dd></div><div><dt>Plainte</dt><dd>Signalement d'une personne qui estime que ses droits ne sont pas respectés. La CNIL l'instruit gratuitement.</dd></div><div><dt>Mise en demeure</dt><dd>Injonction de la CNIL de se mettre en conformité dans un délai fixé, avant éventuelle sanction.</dd></div><div><dt>Procédure simplifiée</dt><dd>Procédure de sanction rapide pour les dossiers peu complexes, avec une amende plafonnée à 20 000 €.</dd></div><div><dt>Atelier RGPD</dt><dd>MOOC gratuit de la CNIL pour se former au RGPD à son rythme, avec une attestation de suivi.</dd></div></dl>
+          </div>
+
+
+          <p>La CNIL propose un MOOC gratuit, l'<strong>Atelier RGPD</strong>, ouvert à tous. Il permet de découvrir ou de réviser les bases du règlement et délivre une attestation de suivi.</p>
+
+          <h3>Les modules</h3>
+          <ol>
+            <li><strong>Le RGPD et ses notions clés</strong> : champ d'application, définitions, acteurs.</li>
+            <li><strong>Les principes de la protection des données</strong> : finalité, minimisation, durée de conservation, bases légales.</li>
+            <li><strong>Les responsabilités des acteurs</strong> : responsable de traitement, sous-traitant, DPO.</li>
+            <li><strong>Le DPO et les outils de la conformité</strong> : registre, AIPD, documentation.</li>
+            <li><strong>Les collectivités territoriales</strong> (module complémentaire).</li>
+          </ol>
+
+          <h3>Les missions de la CNIL</h3>
+          <div class="grid grid-2">
+            <div class="card"><h3>Informer et protéger</h3><p>Elle informe le public et traite les plaintes des personnes.</p></div>
+            <div class="card"><h3>Accompagner</h3><p>Guides, référentiels, outils (comme le logiciel PIA pour les analyses d'impact).</p></div>
+            <div class="card"><h3>Contrôler</h3><p>Contrôles sur place, sur pièces, en ligne.</p></div>
+            <div class="card"><h3>Sanctionner</h3><p>Mises en demeure, amendes, publication des décisions.</p></div>
+          </div>
+
+                    <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Une demande d'accès restée sans réponse</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Un client d'un site de vente en ligne demande par e-mail une copie de toutes les données le concernant. Deux mois plus tard, il n'a reçu aucune réponse. Il dépose une plainte en ligne auprès de la CNIL.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>L'entreprise a-t-elle manqué à ses obligations ?</li><li>Que peut faire la CNIL ?</li><li>Comment éviter cette situation ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>L'entreprise devait répondre dans un délai d'<strong>un mois</strong> : le droit d'accès n'a pas été respecté.</li><li>La CNIL peut contacter l'entreprise pour qu'elle réponde, procéder à un contrôle, prononcer une mise en demeure ou une sanction (en procédure simplifiée, jusqu'à 20 000 €).</li><li>Le manquement révèle souvent un problème d'organisation : personne n'est chargé de traiter ces demandes.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> L'entreprise répond immédiatement au client. Elle désigne un référent RGPD, crée une adresse dédiée et une procédure de traitement des demandes avec suivi des délais, et fait suivre l'Atelier RGPD de la CNIL aux équipes concernées.</div>
+            </div>
+          </div>
+
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Une adresse IP est-elle une donnée personnelle ?</summary><p>Oui : elle permet d'identifier <strong>indirectement</strong> une personne, en croisant avec les informations du fournisseur d'accès.</p></details>
+            <details><summary>Un hébergeur stocke le fichier clients d'une PME. Quel est son statut ?</summary><p>Il est <strong>sous-traitant</strong> : il traite les données pour le compte de la PME, qui reste responsable de traitement. Un contrat doit encadrer leur relation.</p></details>
+            <details><summary>Dans quel délai faut-il notifier une violation de données à la CNIL ?</summary><p>Dans les <strong>72 heures</strong> après en avoir pris connaissance, si la violation présente un risque pour les personnes.</p></details>
+          </div>
+        </article>
+
+        <div class="pager">
+          <a href="licences.html"><span>← Précédent</span>Licences et normes</a>
+          <a class="next" href="contrats.html"><span>Suivant →</span>Contrats informatiques</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Fiches de révision CEJM / CEJMA — BTS SIO</span>
+      <span><a href="../glossaire.html">Glossaire</a> · <a href="#contenu">Haut de page ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>

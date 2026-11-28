@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEJMA — Réglementation d'un site web</title>
+  <meta name="description" content="CEJMA chapitre 5 : nom de domaine, mentions légales, CGU et cookies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js"></script>
+</head>
+<body class="theme-cejma">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html"><span class="brand-mark">SIO</span>CEJM·A</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../CEJM/cejm.html">CEJM</a></li>
+        <li><a href="cejma.html" aria-current="page">CEJMA</a></li>
+        <li><a href="../glossaire.html">Glossaire</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème">◐</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="cejma.html">CEJMA</a> / Chapitre 5</p>
+        <h1>La réglementation de la conception d'un site internet</h1>
+        <p class="lead">Mettre un site en ligne, c'est réserver une adresse, informer les visiteurs sur qui l'édite et encadrer l'usage des données et des traceurs.</p>
+      </div>
+    </section>
+
+    <div class="container chapter-layout">
+      <aside class="toc" aria-label="Sommaire de la page">
+        <strong>Sur cette page</strong>
+        <ol>
+          <li><a href="#domaine">Nom de domaine</a></li>
+          <li><a href="#mentions">Mentions légales</a></li>
+          <li><a href="#cgu">CGU et cookies</a></li>
+        </ol>
+      </aside>
+
+      <div>
+        <article class="chapter" id="domaine">
+          <h2><span class="num">5a</span>Le nom de domaine</h2>
+          <p class="competence"><strong>Compétence :</strong> conseiller une organisation sur le choix, la réservation et la protection de son nom de domaine.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>DNS</dt><dd>Système qui traduit un nom de domaine en adresse IP, comme un annuaire d'internet.</dd></div><div><dt>Extension (TLD)</dt><dd>Dernière partie du nom de domaine : .fr, .com, .org, .bzh…</dd></div><div><dt>Bureau d'enregistrement</dt><dd>Prestataire accrédité auprès d'un registre, chez qui on réserve et renouvelle un nom de domaine.</dd></div><div><dt>Typosquatting</dt><dd>Réservation d'un nom proche d'une marque connue, avec une faute de frappe, pour capter du trafic ou hameçonner.</dd></div><div><dt>Antériorité</dt><dd>Le fait de détenir un droit (marque, nom commercial) avant qu'un autre ne réserve le nom : c'est l'argument principal en cas de litige.</dd></div></dl>
+          </div>
+
+
+          <div class="callout def">
+            <div class="callout-title">Définition</div>
+            <p>Le <strong>nom de domaine</strong> est l'adresse lisible d'un site (ex. <code>exemple.fr</code>). Il traduit une adresse IP grâce au système DNS. Il se compose d'un nom et d'une <strong>extension</strong> (TLD) : nationale (<code>.fr</code>, <code>.de</code>) ou générique (<code>.com</code>, <code>.org</code>, <code>.shop</code>).</p>
+          </div>
+
+          <h3>Qui gère quoi ?</h3>
+          <ul>
+            <li><strong>ICANN</strong> : organisme international qui coordonne le système des noms de domaine.</li>
+            <li><strong>Registre</strong> : gère une extension. Pour le <code>.fr</code>, c'est l'<strong>AFNIC</strong>.</li>
+            <li><strong>Bureau d'enregistrement</strong> (registrar) : prestataire qui réserve le nom pour le client (OVHcloud, Gandi, Ionos…).</li>
+          </ul>
+
+          <h3>Les règles d'attribution</h3>
+          <ul>
+            <li><strong>« Premier arrivé, premier servi »</strong> : le nom est attribué au premier qui le demande, s'il est disponible.</li>
+            <li>Le nom est <strong>loué</strong> pour une durée (souvent 1 an), il faut penser à le renouveler.</li>
+            <li>Le choix ne doit pas porter atteinte aux droits d'autrui : <strong>marque déposée</strong>, nom commercial, nom patronymique, collectivité territoriale.</li>
+          </ul>
+
+          <div class="callout law">
+            <div class="callout-title">Les litiges</div>
+            <p>Le <strong>cybersquatting</strong> consiste à réserver un nom correspondant à une marque ou un nom connu pour le revendre ou détourner du trafic. Le titulaire lésé peut agir :</p>
+            <ul>
+              <li>par une procédure extrajudiciaire rapide : <strong>SYRELI</strong> (AFNIC) pour le <code>.fr</code>, <strong>UDRP</strong> (OMPI) pour les extensions génériques ;</li>
+              <li>devant le juge, pour contrefaçon de marque ou concurrence déloyale.</li>
+            </ul>
+          </div>
+
+          <h3>Conseils de protection</h3>
+          <ul>
+            <li>Déposer la marque à l'INPI <em>avant</em> de lancer le site.</li>
+            <li>Réserver les principales extensions et les variantes orthographiques.</li>
+            <li>Activer le renouvellement automatique et garder la maîtrise du compte registrar.</li>
+          </ul>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La pâtisserie et le nom de domaine squatté</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La pâtisserie Lemaire a déposé sa marque à l'INPI en 2019. En 2024, elle veut créer son site, mais <code>patisserie-lemaire.fr</code> est déjà réservé par un inconnu. Le site affiche des publicités, et son titulaire propose de le revendre 5 000 €.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>La pâtisserie peut-elle récupérer ce nom ?</li><li>Par quelle procédure ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>La pâtisserie a l'<strong>antériorité</strong> : sa marque est déposée avant la réservation.</li><li>Le titulaire n'a <strong>aucun intérêt légitime</strong> (il ne s'appelle pas Lemaire, n'a pas d'activité liée).</li><li>L'offre de revente et les publicités montrent sa <strong>mauvaise foi</strong> : c'est du cybersquatting.</li><li>Pour un <code>.fr</code>, la procédure <strong>SYRELI</strong> de l'AFNIC est rapide (décision en environ deux mois) et peu coûteuse par rapport à un procès.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> La pâtisserie engage une procédure SYRELI en joignant son certificat de marque. Elle ne paie pas la rançon. À l'avenir, elle réservera son nom de domaine dès le dépôt de la marque, en .fr et en .com.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="mentions">
+          <h2><span class="num">5b</span>Les mentions légales</h2>
+          <p class="competence"><strong>Compétence :</strong> vérifier qu'un site respecte les obligations d'information imposées par la loi.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Éditeur</dt><dd>Personne physique ou morale qui publie le site et décide de son contenu.</dd></div><div><dt>Directeur de la publication</dt><dd>Personne responsable des contenus publiés. Pour une société, c'est en principe son représentant légal.</dd></div><div><dt>Hébergeur</dt><dd>Prestataire qui stocke le site sur ses serveurs et le rend accessible sur internet.</dd></div><div><dt>Responsabilité de l'hébergeur</dt><dd>Il n'est pas responsable des contenus qu'il stocke tant qu'il ne sait pas qu'ils sont illicites, mais doit les retirer rapidement dès qu'on les lui signale.</dd></div><div><dt>LCEN</dt><dd>Loi pour la confiance dans l'économie numérique (2004) : elle fixe les mentions obligatoires et le régime de responsabilité des acteurs du web.</dd></div></dl>
+          </div>
+
+
+          <div class="callout law">
+            <div class="callout-title">Cadre légal</div>
+            <p>La <strong>loi pour la confiance dans l'économie numérique (LCEN)</strong> du 21 juin 2004 impose à tout éditeur de site d'identifier clairement qui il est, qui est responsable de la publication et qui héberge le site.</p>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Éditeur professionnel</th><th>Éditeur particulier (non pro)</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <ul>
+                      <li>Dénomination ou raison sociale, forme juridique, capital</li>
+                      <li>Adresse du siège social</li>
+                      <li>Numéro RCS ou RM, SIREN</li>
+                      <li>Téléphone et adresse électronique</li>
+                      <li>Nom du directeur de la publication</li>
+                      <li>Nom, adresse et téléphone de l'hébergeur</li>
+                      <li>N° de TVA intracommunautaire (si assujetti)</li>
+                    </ul>
+                  </td>
+                  <td>
+                    <ul>
+                      <li>Possibilité de rester anonyme vis-à-vis du public</li>
+                      <li>À condition d'avoir communiqué son identité à l'hébergeur</li>
+                      <li>Indiquer le nom, l'adresse et le téléphone de l'hébergeur</li>
+                    </ul>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Les autres informations à prévoir</h3>
+          <ul>
+            <li><strong>Politique de confidentialité</strong> : informations RGPD (finalités, durées, droits, contact du DPO).</li>
+            <li><strong>Gestion des cookies</strong> : bandeau et page dédiée.</li>
+            <li><strong>Site marchand</strong> : CGV, prix TTC, droit de rétractation, médiateur de la consommation.</li>
+            <li><strong>Accessibilité</strong> : déclaration d'accessibilité (obligatoire pour les services publics et certaines entreprises).</li>
+          </ul>
+
+          <div class="callout">
+            <div class="callout-title">Sanctions</div>
+            <p>L'absence de mentions légales est pénalement sanctionnée : jusqu'à <strong>1 an d'emprisonnement et 75 000 €</strong> d'amende pour une personne physique, et jusqu'à <strong>375 000 €</strong> pour une personne morale.</p>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le site vitrine d'un dépanneur informatique</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Thomas, micro-entrepreneur, dépanne des ordinateurs chez les particuliers. Il a créé un site vitrine avec un formulaire de contact, hébergé chez un hébergeur français. Le site ne contient aucune mention légale.</p>
+              <div class="cas-example"><p><strong>Exemple de mentions légales (fictif)</strong></p><p>Éditeur : Thomas Martin, entrepreneur individuel — 12 rue des Lilas, 59000 Lille — SIREN 123 456 789 — 06 00 00 00 00 — contact@depannage-exemple.fr<br>Directeur de la publication : Thomas Martin<br>Hébergeur : Nom de l'hébergeur, adresse du siège, numéro de téléphone<br>Données personnelles : voir notre politique de confidentialité.</p></div>
+              <p class="cas-label">Questions</p>
+              <ol><li>Thomas est-il obligé de publier des mentions légales ?</li><li>Rédige ses mentions légales.</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Thomas a une <strong>activité professionnelle</strong> : il doit s'identifier complètement, même s'il est seul.</li><li>Il est à la fois <strong>éditeur</strong> et <strong>directeur de la publication</strong>.</li><li>Son formulaire collecte des noms et des e-mails : il faut aussi une <strong>politique de confidentialité</strong> (RGPD).</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Thomas ajoute une page « Mentions légales » et une page « Politique de confidentialité » accessibles depuis le pied de page. S'il ne veut pas afficher son adresse personnelle, il peut utiliser une adresse de domiciliation.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="cgu">
+          <h2><span class="num">5c</span>Les CGU et les cookies</h2>
+          <p class="competence"><strong>Compétence :</strong> rédiger ou analyser les conditions d'utilisation d'un site et mettre en place un recueil du consentement conforme.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Cookie / traceur</dt><dd>Petit fichier déposé sur le terminal de l'internaute, qui permet de le reconnaître d'une visite à l'autre.</dd></div><div><dt>Cookie interne / tiers</dt><dd>Interne : déposé par le site visité. Tiers : déposé par un autre acteur (régie publicitaire, réseau social) présent sur la page.</dd></div><div><dt>CMP</dt><dd>Plateforme de gestion du consentement : l'outil qui affiche le bandeau cookies et enregistre les choix de l'internaute.</dd></div><div><dt>Opposabilité</dt><dd>Capacité d'un document (CGU, CGV) à s'imposer à l'utilisateur, parce qu'il l'a vu et accepté.</dd></div><div><dt>Preuve du consentement</dt><dd>Le site doit pouvoir démontrer que l'internaute a accepté : date, choix effectué, version du bandeau.</dd></div></dl>
+          </div>
+
+
+          <h3>Les conditions générales d'utilisation (CGU)</h3>
+          <p>Les CGU forment un <strong>contrat</strong> entre l'éditeur et l'utilisateur. Elles ne sont pas toujours obligatoires, mais fortement recommandées dès qu'il existe un espace membre, des contributions d'utilisateurs ou un service en ligne.</p>
+          <ul>
+            <li>Objet du site et conditions d'accès</li>
+            <li>Création et responsabilité du compte utilisateur</li>
+            <li>Règles de comportement, modération</li>
+            <li>Propriété intellectuelle des contenus</li>
+            <li>Limitation de responsabilité de l'éditeur</li>
+            <li>Droit applicable et règlement des litiges</li>
+          </ul>
+          <p>Pour être opposables, les CGU doivent être <strong>accessibles</strong> et <strong>acceptées</strong> (case à cocher, clic sur un bouton explicite).</p>
+          <div class="callout def">
+            <div class="callout-title">CGU ≠ CGV</div>
+            <p>Les <strong>CGU</strong> encadrent l'usage du site. Les <strong>CGV</strong> encadrent la vente : prix, livraison, paiement, garanties, rétractation. Elles sont obligatoires pour un site de commerce en ligne.</p>
+          </div>
+
+          <h3>Les cookies et traceurs</h3>
+          <div class="callout law">
+            <div class="callout-title">La règle</div>
+            <p>Le dépôt de traceurs non essentiels sur le terminal de l'utilisateur nécessite son <strong>consentement préalable</strong> (article 82 de la loi Informatique et Libertés, lignes directrices de la CNIL).</p>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>Sans consentement</h3>
+              <p>Cookies strictement nécessaires :</p>
+              <ul>
+                <li>panier d'achat, authentification</li>
+                <li>mémorisation du choix de consentement</li>
+                <li>sécurité, équilibrage de charge</li>
+                <li>certaines mesures d'audience exemptées</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Avec consentement</h3>
+              <ul>
+                <li>publicité ciblée</li>
+                <li>réseaux sociaux (boutons de partage)</li>
+                <li>mesure d'audience non exemptée</li>
+                <li>personnalisation à des fins commerciales</li>
+              </ul>
+            </div>
+          </div>
+
+          <h3>Un consentement valable doit être…</h3>
+          <ul class="pills">
+            <li>Libre</li><li>Spécifique</li><li>Éclairé</li><li>Univoque</li><li>Retirable à tout moment</li>
+          </ul>
+          <ul>
+            <li><strong>Refuser doit être aussi simple qu'accepter</strong> : un bouton « Tout refuser » au même niveau que « Tout accepter ».</li>
+            <li>Continuer à naviguer ne vaut pas consentement.</li>
+            <li>Les cookies ont une durée de vie limitée (13 mois maximum recommandés par la CNIL).</li>
+          </ul>
+
+          <div class="callout">
+            <div class="callout-title">Exemple de sanction</div>
+            <p>En décembre 2021, la CNIL a sanctionné Google (150 M€) et Facebook (60 M€) parce que refuser les cookies demandait plus de clics que les accepter.</p>
+          </div>
+
+                    <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le bandeau cookies de Vélo Malin</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La boutique en ligne Vélo Malin affiche le bandeau suivant, avec un seul bouton. Dès l'arrivée sur le site, un outil de mesure d'audience et un pixel publicitaire de réseau social sont déjà actifs.</p>
+              <div class="cas-example"><p>« En poursuivant votre navigation, vous acceptez l'utilisation de cookies. » <strong>[ OK ]</strong></p></div>
+              <p class="cas-label">Questions</p>
+              <ol><li>Ce bandeau est-il conforme ?</li><li>Que faut-il modifier ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li><strong>Aucun consentement préalable</strong> : les traceurs sont déposés avant tout choix.</li><li><strong>Poursuivre la navigation ne vaut pas consentement</strong> : il faut un acte positif clair.</li><li><strong>Pas de possibilité de refuser</strong> : refuser doit être aussi simple qu'accepter.</li><li>Le pixel publicitaire exige le consentement. La mesure d'audience peut en être dispensée seulement si l'outil est configuré selon les conditions de la CNIL.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Installer une CMP avec trois boutons de même taille : « Tout accepter », « Tout refuser », « Personnaliser ». Bloquer les traceurs tant que l'internaute n'a pas choisi, conserver la preuve du choix et le lui redemander après une durée limitée (la CNIL recommande 6 mois en cas de refus).</div>
+            </div>
+          </div>
+
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Une entreprise découvre qu'un tiers a réservé son nom de marque en .fr. Que peut-elle faire ?</summary><p>Engager une procédure <strong>SYRELI</strong> auprès de l'AFNIC (rapide, peu coûteuse) ou saisir le juge pour contrefaçon de marque, en prouvant l'antériorité de ses droits et la mauvaise foi du réservataire.</p></details>
+            <details><summary>Quelles sont les trois identités à faire figurer dans les mentions légales ?</summary><p>L'<strong>éditeur</strong> du site, le <strong>directeur de la publication</strong> et l'<strong>hébergeur</strong>.</p></details>
+            <details><summary>Un cookie de panier d'achat nécessite-t-il le consentement ?</summary><p>Non : il est strictement nécessaire au service demandé par l'utilisateur, il est donc exempté.</p></details>
+          </div>
+        </article>
+
+        <div class="pager">
+          <a href="patrimoine.html"><span>← Précédent</span>Patrimoine informatique</a>
+          <a class="next" href="licences.html"><span>Suivant →</span>Licences et normes</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Fiches de révision CEJM / CEJMA — BTS SIO</span>
+      <span><a href="../glossaire.html">Glossaire</a> · <a href="#contenu">Haut de page ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>

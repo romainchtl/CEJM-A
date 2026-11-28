@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEJMA — Identité numérique</title>
+  <meta name="description" content="CEJMA chapitres 16 à 18 : identité numérique et cybersécurité, identité numérique des organisations, e-réputation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js"></script>
+</head>
+<body class="theme-cejma">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html"><span class="brand-mark">SIO</span>CEJM·A</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../CEJM/cejm.html">CEJM</a></li>
+        <li><a href="cejma.html" aria-current="page">CEJMA</a></li>
+        <li><a href="../glossaire.html">Glossaire</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème">◐</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="cejma.html">CEJMA</a> / Chapitres 16 à 18</p>
+        <h1>Identité numérique et e-réputation</h1>
+        <p class="lead">Une personne comme une organisation laisse des traces en ligne. Les protéger, les maîtriser et réagir quand elles sont attaquées est devenu un enjeu de sécurité et d'image.</p>
+      </div>
+    </section>
+
+    <div class="container chapter-layout">
+      <aside class="toc" aria-label="Sommaire de la page">
+        <strong>Sur cette page</strong>
+        <ol>
+          <li><a href="#cybersecurite">Identité et cybersécurité</a></li>
+          <li><a href="#organisations">Identité des organisations</a></li>
+          <li><a href="#e-reputation">E-réputation</a></li>
+        </ol>
+      </aside>
+
+      <div>
+        <article class="chapter" id="cybersecurite">
+          <h2><span class="num">16</span>Identité numérique et cybersécurité</h2>
+          <p class="competence"><strong>Compétence :</strong> identifier les composantes de l'identité numérique, les menaces qui pèsent sur elle et les moyens techniques et juridiques de la protéger.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Identification / authentification</dt><dd>Identification : dire qui l'on est (identifiant). Authentification : le prouver (mot de passe, code, empreinte).</dd></div><div><dt>Facteurs d'authentification</dt><dd>Ce que je sais (mot de passe), ce que je possède (téléphone, clé de sécurité), ce que je suis (biométrie). La MFA en combine au moins deux.</dd></div><div><dt>Empreinte numérique</dt><dd>Ensemble des traces laissées en ligne, volontairement ou non. Elle est difficile à effacer.</dd></div><div><dt>Principe du moindre privilège</dt><dd>Chaque utilisateur ne reçoit que les droits strictement nécessaires à sa mission.</dd></div><div><dt>Gestionnaire de mots de passe</dt><dd>Logiciel qui génère et stocke des mots de passe uniques et robustes, protégés par un mot de passe principal.</dd></div></dl>
+          </div>
+
+
+          <div class="callout def">
+            <div class="callout-title">Définition</div>
+            <p>L'<strong>identité numérique</strong> est l'ensemble des informations qui permettent d'identifier une personne ou une organisation en ligne : identifiants, comptes, adresses e-mail, pseudonymes, contenus publiés, mais aussi traces laissées à son insu (historique, géolocalisation, métadonnées).</p>
+          </div>
+
+          <div class="grid grid-3">
+            <div class="card"><h3>Identité déclarative</h3><p>Ce que l'on dit de soi : profil, biographie, photo.</p></div>
+            <div class="card"><h3>Identité agissante</h3><p>Ce que l'on fait : publications, likes, achats.</p></div>
+            <div class="card"><h3>Identité calculée</h3><p>Ce que les systèmes déduisent : nombre d'abonnés, score, profil publicitaire.</p></div>
+          </div>
+
+          <h3>Les principales menaces</h3>
+          <ul>
+            <li><strong>Hameçonnage</strong> (phishing) : faux message pour dérober identifiants ou données bancaires.</li>
+            <li><strong>Usurpation d'identité</strong> : se faire passer pour quelqu'un (faux profil, compte piraté).</li>
+            <li><strong>Vol de mots de passe</strong> : fuites de bases de données, réutilisation d'un même mot de passe.</li>
+            <li><strong>Ingénierie sociale</strong> : manipulation psychologique (fraude au président, faux support technique).</li>
+            <li><strong>Rançongiciel</strong> : chiffrement des données contre rançon.</li>
+          </ul>
+
+          <h3>Les moyens de protection</h3>
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>Techniques</h3>
+              <ul>
+                <li>Mots de passe longs, uniques, stockés dans un gestionnaire</li>
+                <li><strong>Authentification multifacteur</strong> (MFA)</li>
+                <li>Mises à jour, antivirus, pare-feu</li>
+                <li>Chiffrement, sauvegardes hors ligne</li>
+                <li>Identité numérique certifiée (FranceConnect, règlement européen eIDAS)</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Organisationnels</h3>
+              <ul>
+                <li>Charte informatique opposable aux salariés</li>
+                <li>Sensibilisation des utilisateurs</li>
+                <li>Gestion des droits d'accès et des départs</li>
+                <li>Plan de réponse aux incidents</li>
+                <li>Ressources : ANSSI, cybermalveillance.gouv.fr</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="callout law">
+            <div class="callout-title">Ce que dit le droit</div>
+            <ul>
+              <li><strong>Usurpation d'identité numérique</strong> (art. 226-4-1 du Code pénal) : 1 an d'emprisonnement et 15 000 € d'amende.</li>
+              <li><strong>Accès frauduleux à un système informatique</strong> (art. 323-1 et suivants) : sanctions aggravées en cas de modification ou suppression de données.</li>
+              <li><strong>Obligation de sécurité</strong> des données personnelles (RGPD, art. 32).</li>
+              <li><strong>Directive NIS 2</strong> : obligations de cybersécurité renforcées pour les entités essentielles et importantes.</li>
+            </ul>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La fraude au faux RIB</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La comptable d'une PME reçoit un e-mail : « Votre mot de passe de messagerie expire aujourd'hui, cliquez ici. » Elle saisit ses identifiants sur la fausse page. L'attaquant accède à sa messagerie, puis écrit aux clients depuis son adresse pour leur communiquer un « nouveau RIB ». Deux clients virent 18 000 € au total sur le compte du fraudeur.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Quelles infractions ont été commises ?</li><li>Que doit faire la PME immédiatement ?</li><li>Comment éviter que cela se reproduise ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li><strong>Hameçonnage</strong> pour voler les identifiants.</li><li><strong>Accès frauduleux</strong> à un système informatique (article 323-1 du Code pénal).</li><li><strong>Usurpation d'identité numérique</strong> (article 226-4-1) en écrivant au nom de la comptable, et <strong>escroquerie</strong>.</li><li>La messagerie contient des données personnelles de clients : c'est une <strong>violation de données</strong> à notifier à la CNIL dans les 72 heures s'il y a un risque pour les personnes.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Changer immédiatement le mot de passe et fermer les sessions ouvertes, prévenir les clients et la banque (pour tenter de bloquer les virements), porter plainte et se faire accompagner via cybermalveillance.gouv.fr. Ensuite : activer la MFA sur toutes les messageries, sensibiliser le personnel à l'hameçonnage, et imposer la vérification par téléphone de tout changement de RIB.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="organisations">
+          <h2><span class="num">17</span>L'identité numérique des organisations</h2>
+          <p class="competence"><strong>Compétence :</strong> analyser les éléments qui construisent l'identité numérique d'une organisation et proposer des actions pour la renforcer et la protéger.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Marque</dt><dd>Signe qui distingue les produits ou services d'une entreprise. Déposée à l'INPI, elle est protégée 10 ans, renouvelables indéfiniment.</dd></div><div><dt>Identité visuelle</dt><dd>Ensemble des éléments graphiques qui rendent l'organisation reconnaissable : logo, couleurs, typographies.</dd></div><div><dt>Charte graphique</dt><dd>Document qui fixe les règles d'utilisation de l'identité visuelle sur tous les supports.</dd></div><div><dt>Marque employeur</dt><dd>Image de l'organisation en tant qu'employeur, auprès des candidats et des salariés.</dd></div><div><dt>Community manager</dt><dd>Personne chargée d'animer et de modérer la présence de l'organisation sur les réseaux sociaux.</dd></div></dl>
+          </div>
+
+
+          <p>L'identité numérique d'une organisation est l'image qu'elle <strong>choisit de donner</strong> d'elle-même en ligne. Elle se distingue de l'e-réputation, qui est l'image que les <strong>autres</strong> en ont.</p>
+
+          <h3>Ses composantes</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Élément</th><th>Exemples</th><th>Protection juridique</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Signes distinctifs</strong></td><td>Nom, logo, slogan, charte graphique</td><td>Dépôt de marque (INPI, EUIPO), droit d'auteur</td></tr>
+                <tr><td><strong>Présence web</strong></td><td>Site officiel, nom de domaine, blog</td><td>Réservation du nom de domaine, mentions légales</td></tr>
+                <tr><td><strong>Réseaux sociaux</strong></td><td>Comptes LinkedIn, Instagram, X, TikTok</td><td>CGU des plateformes, certification des comptes</td></tr>
+                <tr><td><strong>Communication des salariés</strong></td><td>Profils professionnels, prises de parole</td><td>Charte d'utilisation des réseaux sociaux, obligation de loyauté</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Les bonnes pratiques</h3>
+          <ul>
+            <li><strong>Cohérence</strong> : même nom, même logo, même ton sur tous les canaux.</li>
+            <li><strong>Maîtrise</strong> : réserver ses noms de domaine et identifiants sur les réseaux, même inutilisés, pour éviter l'usurpation.</li>
+            <li><strong>Gouvernance</strong> : désigner qui publie, qui détient les accès, et sécuriser les comptes (MFA, comptes partagés gérés).</li>
+            <li><strong>Charte</strong> : encadrer l'expression des salariés au nom de l'entreprise.</li>
+          </ul>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La brasserie qui perd son compte Instagram</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La brasserie artisanale La Mousse du Nord avait confié son compte Instagram à un salarié, qui l'avait créé avec son adresse e-mail personnelle. Il a quitté l'entreprise sans transmettre les accès, et le compte n'est plus alimenté. Entre-temps, un faux compte au nom presque identique est apparu : il vend de la bière sous le logo de la brasserie.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Quelles erreurs la brasserie a-t-elle commises ?</li><li>Comment récupérer la maîtrise de son identité numérique ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Le compte a été créé avec une <strong>adresse personnelle</strong> : l'entreprise ne maîtrise pas son propre canal.</li><li>Aucune <strong>procédure de départ</strong> n'a prévu la restitution des accès.</li><li>Si la marque et le logo sont <strong>déposés</strong>, la brasserie peut faire supprimer le faux compte auprès de la plateforme pour atteinte à sa marque.</li><li>L'ancien salarié doit restituer ce qui appartient à l'entreprise : la brasserie peut le lui demander officiellement et saisir la plateforme pour récupérer le compte.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Signaler le faux compte à la plateforme en joignant le certificat de marque, demander la récupération du compte officiel, puis créer tous les comptes avec une adresse générique de l'entreprise (communication@…), stocker les accès dans un gestionnaire partagé avec MFA, et rédiger une charte réseaux sociaux.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="e-reputation">
+          <h2><span class="num">18</span>L'e-réputation des organisations et son contrôle</h2>
+          <p class="competence"><strong>Compétence :</strong> mettre en place une veille sur l'image d'une organisation en ligne et proposer des réponses adaptées, y compris juridiques, en cas d'atteinte.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Veille</dt><dd>Surveillance organisée de ce qui se publie sur l'organisation, sa marque, ses dirigeants et ses concurrents.</dd></div><div><dt>Diffamation</dt><dd>Affirmation d'un fait précis qui porte atteinte à l'honneur ou à la réputation d'une personne ou d'une organisation.</dd></div><div><dt>Injure</dt><dd>Expression outrageante ou méprisante, sans affirmation d'un fait précis.</dd></div><div><dt>Dénigrement</dt><dd>Le fait de jeter le discrédit sur les produits ou services d'un concurrent : c'est une faute de concurrence déloyale.</dd></div><div><dt>Effet Streisand</dt><dd>Phénomène par lequel une tentative de faire disparaître une information lui donne au contraire beaucoup plus de visibilité.</dd></div></dl>
+          </div>
+
+
+          <div class="callout def">
+            <div class="callout-title">Définition</div>
+            <p>L'<strong>e-réputation</strong> est l'image d'une organisation telle qu'elle ressort de tout ce qui se dit sur elle en ligne : avis clients, articles, forums, réseaux sociaux, résultats des moteurs de recherche.</p>
+          </div>
+
+          <h3>Pourquoi est-ce un enjeu ?</h3>
+          <ul>
+            <li>La majorité des consommateurs consultent les avis avant d'acheter.</li>
+            <li>Un <strong>bad buzz</strong> peut se propager en quelques heures.</li>
+            <li>L'image influence aussi le recrutement (marque employeur) et les partenaires.</li>
+          </ul>
+
+          <h3>Les trois temps de la gestion</h3>
+          <div class="grid grid-3">
+            <div class="card">
+              <span class="num">1</span>
+              <h3>Surveiller</h3>
+              <p>Veille avec des outils d'alerte (Google Alerts, Mention, Talkwalker), suivi des avis et des mentions de la marque.</p>
+            </div>
+            <div class="card">
+              <span class="num">2</span>
+              <h3>Construire</h3>
+              <p>Publier des contenus de qualité, animer une communauté, encourager les avis de clients satisfaits.</p>
+            </div>
+            <div class="card">
+              <span class="num">3</span>
+              <h3>Réagir</h3>
+              <p>Répondre rapidement, avec transparence et courtoisie. Ne pas effacer les critiques légitimes. Préparer un plan de communication de crise.</p>
+            </div>
+          </div>
+
+          <h3>Les recours juridiques</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Situation</th><th>Recours</th></tr></thead>
+              <tbody>
+                <tr><td>Propos diffamatoires ou injurieux</td><td>Action en diffamation ou injure (loi du 29 juillet 1881), dans un délai de prescription court de <strong>3 mois</strong></td></tr>
+                <tr><td>Contenu manifestement illicite</td><td>Signalement à l'hébergeur, qui doit le retirer promptement (LCEN, règlement européen DSA)</td></tr>
+                <tr><td>Article mettant en cause l'organisation</td><td><strong>Droit de réponse</strong> en ligne (LCEN)</td></tr>
+                <tr><td>Résultat de recherche obsolète ou inexact</td><td>Demande de <strong>déréférencement</strong> auprès du moteur de recherche (pour les personnes physiques)</td></tr>
+                <tr><td>Faux avis ou dénigrement par un concurrent</td><td>Action en <strong>concurrence déloyale</strong> (dénigrement), pratique commerciale trompeuse</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <div class="callout-title">À retenir</div>
+            <p>On ne contrôle pas totalement son e-réputation, on la <strong>pilote</strong> : écouter, répondre, et ne recourir au juge que pour les contenus réellement illicites, au risque sinon d'amplifier le problème (effet Streisand).</p>
+          </div>
+
+                    <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Les avis du restaurant Le Comptoir</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Le restaurant Le Comptoir découvre sur sa fiche en ligne un avis 1 étoile : « Intoxication alimentaire, cuisine sale, le patron est un voleur. » Aucune réservation ni aucun paiement ne correspond à ce client. Le même mois, trois avis réels se plaignent d'une longue attente le samedi soir.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Comment traiter les avis réels ?</li><li>Quels recours contre le faux avis ?</li><li>Quelles erreurs éviter ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li><strong>Avis réels</strong> : ce sont des critiques légitimes. Il faut y répondre poliment et corriger le problème (renfort le samedi).</li><li><strong>« Intoxication alimentaire »</strong> : fait précis, faux, qui porte atteinte à la réputation → <strong>diffamation</strong>.</li><li><strong>« Voleur »</strong> : terme outrageant → <strong>injure</strong>.</li><li>Le faux avis peut être <strong>signalé à la plateforme</strong> comme contenu illicite. Une action en justice est possible, mais dans un délai court de 3 mois, et le juge peut ordonner l'identification de l'auteur.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Répondre aux avis réels avec les mesures prises, signaler le faux avis avec les preuves (aucune réservation correspondante), et y répondre sobrement une seule fois sans agressivité. Garder la procédure judiciaire pour le cas où la plateforme ne retire pas l'avis. Encourager les clients satisfaits à laisser un avis.</div>
+            </div>
+          </div>
+
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Quelle différence entre identité numérique et e-réputation d'une organisation ?</summary><p>L'identité numérique est l'image que l'organisation <strong>construit</strong> elle-même. L'e-réputation est la perception qu'en ont les <strong>internautes</strong>.</p></details>
+            <details><summary>Un salarié reçoit un e-mail urgent du « PDG » demandant un virement. De quelle menace s'agit-il ?</summary><p>D'une <strong>fraude au président</strong>, une technique d'ingénierie sociale qui joue sur l'urgence et l'autorité. Il faut vérifier par un autre canal.</p></details>
+            <details><summary>Un client publie un avis négatif mais argumenté. Faut-il le faire supprimer ?</summary><p>Non : une critique légitime relève de la liberté d'expression. Il vaut mieux <strong>y répondre</strong> publiquement et proposer une solution.</p></details>
+          </div>
+        </article>
+
+        <div class="pager">
+          <a href="contrats.html"><span>← Précédent</span>Contrats informatiques</a>
+          <a class="next" href="../glossaire.html"><span>Suivant →</span>Glossaire</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Fiches de révision CEJM / CEJMA — BTS SIO</span>
+      <span><a href="../glossaire.html">Glossaire</a> · <a href="#contenu">Haut de page ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEJMA — Licences et normes</title>
+  <meta name="description" content="CEJMA chapitres 6 à 11 : licences logicielles, licences libres, gestion des actifs logiciels, contrats de licence, jurisprudence GPL, normes et standards.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js"></script>
+</head>
+<body class="theme-cejma">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html"><span class="brand-mark">SIO</span>CEJM·A</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../CEJM/cejm.html">CEJM</a></li>
+        <li><a href="cejma.html" aria-current="page">CEJMA</a></li>
+        <li><a href="../glossaire.html">Glossaire</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème">◐</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="cejma.html">CEJMA</a> / Chapitres 6 à 11</p>
+        <h1>Licences logicielles et normes</h1>
+        <p class="lead">On n'achète jamais un logiciel : on achète le <strong>droit de l'utiliser</strong>, dans les conditions fixées par une licence.</p>
+      </div>
+    </section>
+
+    <div class="container chapter-layout">
+      <aside class="toc" aria-label="Sommaire de la page">
+        <strong>Sur cette page</strong>
+        <ol>
+          <li><a href="#licences">Licences logicielles</a></li>
+          <li><a href="#libres">Licences libres</a></li>
+          <li><a href="#sam">Actifs logiciels (SAM)</a></li>
+          <li><a href="#contrats-licence">Contrats de licence</a></li>
+          <li><a href="#gpl">Jurisprudence GPL</a></li>
+          <li><a href="#normes">Normes et standards</a></li>
+        </ol>
+      </aside>
+
+      <div>
+        <article class="chapter" id="licences">
+          <h2><span class="num">6</span>Les licences logicielles</h2>
+          <p class="competence"><strong>Compétence :</strong> identifier le régime juridique de protection d'un logiciel et les droits que confère une licence à l'utilisateur.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Originalité</dt><dd>Condition de protection par le droit d'auteur : le logiciel doit refléter un apport intellectuel propre à son auteur, et pas une simple mise en œuvre automatique.</dd></div><div><dt>Code source / code objet</dt><dd>Source : les instructions écrites par le développeur, lisibles par un humain. Objet : la version compilée, exécutable par la machine.</dd></div><div><dt>Titulaire des droits</dt><dd>Personne qui détient les droits patrimoniaux : l'auteur, son employeur, ou celui à qui les droits ont été cédés.</dd></div><div><dt>Cession de droits</dt><dd>Contrat par lequel l'auteur transfère ses droits patrimoniaux. Il doit préciser chaque droit cédé, son étendue, sa durée et le territoire.</dd></div><div><dt>Exception d'interopérabilité</dt><dd>Droit de décompiler un logiciel sans autorisation, uniquement pour le faire fonctionner avec un autre programme.</dd></div></dl>
+          </div>
+
+
+          <div class="callout law">
+            <div class="callout-title">Le logiciel est protégé par le droit d'auteur</div>
+            <p>Le Code de la propriété intellectuelle (CPI) classe le logiciel parmi les œuvres de l'esprit. Sont protégés le <strong>code source</strong>, le <strong>code objet</strong> et le <strong>matériel de conception préparatoire</strong>. Les idées, algorithmes et fonctionnalités, eux, ne sont pas protégeables.</p>
+          </div>
+
+          <h3>Les droits de l'auteur</h3>
+          <ul>
+            <li><strong>Droits patrimoniaux</strong> : reproduire, modifier, diffuser, commercialiser. Ils durent 70 ans après la mort de l'auteur.</li>
+            <li><strong>Droit moral</strong> : très réduit pour le logiciel (essentiellement le droit à la paternité).</li>
+            <li><strong>Logiciel créé par un salarié</strong> dans l'exercice de ses fonctions : les droits patrimoniaux appartiennent à l'<strong>employeur</strong>.</li>
+          </ul>
+
+          <h3>Les droits de l'utilisateur, même sans autorisation</h3>
+          <ul>
+            <li>Faire une <strong>copie de sauvegarde</strong>.</li>
+            <li>Corriger les erreurs, sauf si l'éditeur se l'est réservé.</li>
+            <li>Observer et tester le fonctionnement du logiciel.</li>
+            <li>Décompiler, mais uniquement pour assurer l'<strong>interopérabilité</strong>.</li>
+          </ul>
+
+          <div class="callout def">
+            <div class="callout-title">Définition</div>
+            <p>Une <strong>licence</strong> est un contrat par lequel le titulaire des droits autorise un tiers à utiliser le logiciel, selon des conditions précises (nombre de postes, durée, usage). Une licence <strong>propriétaire</strong> restreint fortement ces droits : pas d'accès au code source, pas de modification ni de redistribution.</p>
+          </div>
+
+          <h3>Les grandes catégories</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Type</th><th>Principe</th><th>Exemple</th></tr></thead>
+              <tbody>
+                <tr><td>Propriétaire payant</td><td>Usage contre paiement, code fermé</td><td>Microsoft Office, Adobe Photoshop</td></tr>
+                <tr><td>Freeware (gratuiciel)</td><td>Gratuit mais code fermé, usage parfois limité</td><td>Lecteurs PDF gratuits</td></tr>
+                <tr><td>Shareware (partagiciel)</td><td>Essai gratuit puis paiement</td><td>WinRAR</td></tr>
+                <tr><td>Libre</td><td>Code ouvert, libertés d'usage, de modification et de diffusion</td><td>Linux, LibreOffice, Firefox</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout">
+            <div class="callout-title">Contrefaçon</div>
+            <p>Utiliser ou copier un logiciel sans licence valide est une <strong>contrefaçon</strong>, punie jusqu'à 3 ans d'emprisonnement et 300 000 € d'amende, sans compter les dommages et intérêts dus à l'éditeur.</p>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La développeuse qui démissionne</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Inès, développeuse salariée de l'agence web Pixelia, a créé pendant ses heures de travail un module de réservation en ligne. Elle démissionne et veut vendre ce module en freelance. Par ailleurs, l'agence utilise un logiciel de retouche d'image sur 10 postes, mais n'a acheté que 6 licences.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Inès peut-elle commercialiser le module ?</li><li>L'agence est-elle en règle ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Un logiciel créé par un salarié <strong>dans l'exercice de ses fonctions</strong> appartient à l'employeur pour les droits patrimoniaux (Code de la propriété intellectuelle).</li><li>Si Inès vend le module, elle commet une <strong>contrefaçon</strong> au détriment de Pixelia.</li><li>Pour la retouche d'image, 4 postes fonctionnent <strong>sans licence</strong> : c'est aussi une contrefaçon, cette fois au détriment de l'éditeur.</li><li>En cas d'audit, l'agence devrait régulariser au prix fort et pourrait être condamnée à des dommages et intérêts.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Inès ne peut pas réutiliser le module sans l'accord écrit de Pixelia (elle peut négocier une cession ou une licence). De son côté, l'agence achète 4 licences ou désinstalle le logiciel des postes qui n'en ont pas besoin, puis tient un registre de ses licences.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="libres">
+          <h2><span class="num">7</span>Les licences libres</h2>
+          <p class="competence"><strong>Compétence :</strong> distinguer les différentes licences libres et mesurer les obligations qu'elles imposent à une organisation qui les utilise ou les redistribue.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Logiciel libre</dt><dd>Logiciel dont la licence garantit les quatre libertés : exécuter, étudier, redistribuer, modifier.</dd></div><div><dt>Open source</dt><dd>Approche qui met l'accent sur l'accès au code source et le développement collaboratif. En pratique, la plupart des licences sont à la fois libres et open source.</dd></div><div><dt>Copyleft</dt><dd>Clause qui oblige à redistribuer les versions modifiées sous la même licence libre.</dd></div><div><dt>Licence permissive</dt><dd>Licence libre sans copyleft : le code peut être intégré dans un logiciel propriétaire (MIT, BSD, Apache).</dd></div><div><dt>Fork</dt><dd>Nouveau projet créé à partir du code d'un logiciel libre existant, qui évolue ensuite indépendamment.</dd></div><div><dt>Compatibilité de licences</dt><dd>Possibilité de combiner dans un même programme du code soumis à des licences différentes sans enfreindre l'une d'elles.</dd></div></dl>
+          </div>
+
+
+          <h3>Les 4 libertés du logiciel libre (Free Software Foundation)</h3>
+          <div class="grid grid-2">
+            <div class="card"><span class="num">0</span><h3>Exécuter</h3><p>Utiliser le programme pour tous les usages.</p></div>
+            <div class="card"><span class="num">1</span><h3>Étudier</h3><p>Comprendre son fonctionnement et l'adapter, ce qui suppose l'accès au code source.</p></div>
+            <div class="card"><span class="num">2</span><h3>Redistribuer</h3><p>Diffuser des copies.</p></div>
+            <div class="card"><span class="num">3</span><h3>Améliorer</h3><p>Distribuer des versions modifiées.</p></div>
+          </div>
+
+          <div class="callout def">
+            <div class="callout-title">Libre ≠ gratuit</div>
+            <p>« Libre » renvoie à la liberté, pas au prix. Un logiciel libre peut être vendu, et un logiciel gratuit peut être propriétaire. L'<strong>open source</strong> (Open Source Initiative) met l'accent sur l'accès au code et la méthode de développement collaborative.</p>
+          </div>
+
+          <h3>Copyleft ou permissive ?</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Famille</th><th>Obligation principale</th><th>Licences</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Copyleft fort</strong></td><td>Toute version modifiée et distribuée doit rester sous la même licence (effet « contaminant »)</td><td>GNU GPL, AGPL (aussi en cas d'usage en réseau), CeCILL</td></tr>
+                <tr><td><strong>Copyleft faible</strong></td><td>Le copyleft s'applique au composant, pas au programme qui l'utilise</td><td>LGPL, MPL</td></tr>
+                <tr><td><strong>Permissive</strong></td><td>Simple mention de l'auteur et de la licence, on peut intégrer le code dans un logiciel propriétaire</td><td>MIT, BSD, Apache 2.0</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>La <strong>CeCILL</strong> est une licence libre française, conçue pour être conforme au droit français et compatible avec la GPL.</p>
+
+          <h3>Pour une organisation</h3>
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>Avantages</h3>
+              <ul>
+                <li>Pas ou peu de coût de licence</li>
+                <li>Indépendance vis-à-vis d'un éditeur</li>
+                <li>Code auditable (sécurité, transparence)</li>
+                <li>Communauté active, standards ouverts</li>
+              </ul>
+            </div>
+            <div class="card">
+              <h3>Points de vigilance</h3>
+              <ul>
+                <li>Respecter les obligations de la licence en cas de redistribution</li>
+                <li>Support parfois à acheter séparément</li>
+                <li>Compatibilité entre licences à vérifier</li>
+                <li>Coûts de formation et de migration</li>
+              </ul>
+            </div>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La box domotique et ses composants libres</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La start-up DomoSmart vend une box domotique aux particuliers. Le logiciel de la box utilise un noyau Linux modifié (licence GPL v2), une bibliothèque sous licence MIT et une bibliothèque sous LGPL. Son application de pilotage est propriétaire.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Quelles obligations DomoSmart doit-elle respecter ?</li><li>Son application peut-elle rester fermée ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>En vendant la box, DomoSmart <strong>distribue</strong> le logiciel : les licences s'appliquent.</li><li><strong>GPL</strong> : fournir le code source du noyau, avec ses modifications, et le texte de la licence.</li><li><strong>MIT</strong> : conserver la mention de copyright et le texte de la licence.</li><li><strong>LGPL</strong> : l'application peut utiliser la bibliothèque sans devenir libre, mais il faut fournir le code de la bibliothèque et permettre de la remplacer.</li><li>L'application propriétaire peut rester fermée si elle n'est <strong>pas dérivée</strong> du code GPL (programme séparé).</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> DomoSmart dresse la liste de tous ses composants et de leurs licences, publie une page « Licences open source » dans la box et sur son site, et met le code source des parties GPL et LGPL à disposition de ses clients.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="sam">
+          <h2><span class="num">8</span>La gestion des actifs logiciels (SAM)</h2>
+          <p class="competence"><strong>Compétence :</strong> expliquer l'intérêt d'une gestion rigoureuse des licences pour assurer la conformité et maîtriser les coûts.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Position de conformité</dt><dd>Écart entre les licences acquises et les installations ou usages réels : excédent ou déficit.</dd></div><div><dt>Métrique de licence</dt><dd>Unité de mesure du droit d'usage : poste, utilisateur nommé, utilisateur simultané, cœur de processeur…</dd></div><div><dt>Audit éditeur</dt><dd>Contrôle, prévu au contrat, par lequel l'éditeur vérifie que le client respecte sa licence.</dd></div><div><dt>Licence dormante</dt><dd>Licence payée mais non utilisée (logiciel jamais lancé, salarié parti).</dd></div><div><dt>Réaffectation</dt><dd>Transfert d'une licence inutilisée vers un autre utilisateur, quand le contrat le permet.</dd></div></dl>
+          </div>
+
+
+          <div class="callout def">
+            <div class="callout-title">Définition</div>
+            <p>Le <strong>SAM</strong> (Software Asset Management) est la partie de l'ITAM consacrée aux logiciels : inventaire des installations, rapprochement avec les licences acquises, suivi des contrats. Il fait l'objet de la norme <strong>ISO/IEC 19770</strong>.</p>
+          </div>
+
+          <h3>La démarche</h3>
+          <ol>
+            <li><strong>Inventorier</strong> les logiciels installés et utilisés (outil de découverte).</li>
+            <li><strong>Recenser</strong> les droits acquis : factures, contrats, certificats de licence.</li>
+            <li><strong>Rapprocher</strong> installations et droits pour établir la position de conformité.</li>
+            <li><strong>Corriger</strong> : acheter les licences manquantes, désinstaller les logiciels inutilisés.</li>
+            <li><strong>Optimiser</strong> : réaffecter les licences, renégocier les contrats.</li>
+          </ol>
+
+          <div class="grid grid-2">
+            <div class="card">
+              <h3>Sous-licenciement</h3>
+              <p>Plus d'installations que de licences : risque juridique (contrefaçon) et financier lors d'un <strong>audit éditeur</strong>.</p>
+            </div>
+            <div class="card">
+              <h3>Sur-licenciement</h3>
+              <p>Licences payées mais inutilisées : gaspillage budgétaire, parfois important avec les abonnements SaaS.</p>
+            </div>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Une lettre d'audit arrive</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Une PME industrielle de 200 salariés reçoit un courrier d'un éditeur qui annonce un audit de licences dans 30 jours. Le service informatique lance un inventaire en urgence.</p>
+              <div class="cas-example"><p><strong>Constat :</strong> 230 installations d'un logiciel PDF professionnel pour 180 licences (300 € l'unité). 40 abonnements bureautiques (12 € par mois) attribués à des salariés partis.</p><p><strong>Calculs :</strong> déficit de 50 licences × 300 € = <strong>15 000 €</strong> à régulariser, avant éventuelles pénalités. Abonnements inutiles : 40 × 12 € × 12 mois = <strong>5 760 € gaspillés par an</strong>.</p></div>
+              <p class="cas-label">Questions</p>
+              <ol><li>Quelle est la position de conformité de la PME ?</li><li>Comment réduire le risque et les coûts ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>La PME est en <strong>sous-licenciement</strong> sur le logiciel PDF : risque juridique et financier immédiat.</li><li>Elle est en <strong>sur-licenciement</strong> sur la bureautique : gaspillage.</li><li>Beaucoup d'installations PDF ne sont peut-être pas utilisées : l'outil d'inventaire doit mesurer l'usage réel.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Avant l'audit : désinstaller le logiciel PDF des postes qui ne s'en servent pas, puis acheter seulement les licences encore manquantes. Résilier ou réaffecter les 40 abonnements. Ensuite, intégrer la gestion des licences au processus d'arrivée et de départ des salariés et suivre la conformité avec un outil SAM.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="contrats-licence">
+          <h2><span class="num">9</span>Les contrats de licences logicielles</h2>
+          <p class="competence"><strong>Compétence :</strong> analyser les clauses d'un contrat de licence et en déduire les droits et obligations des parties.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Contrat d'adhésion</dt><dd>Contrat dont les clauses sont fixées à l'avance par une partie et ne se négocient pas (CLUF, CGU d'un SaaS).</dd></div><div><dt>Clause abusive</dt><dd>Clause qui crée un déséquilibre significatif entre les droits des parties. Dans un contrat d'adhésion, le juge peut la réputer non écrite.</dd></div><div><dt>Garantie d'éviction</dt><dd>Engagement de l'éditeur que personne ne viendra contester au client son droit d'utiliser le logiciel.</dd></div><div><dt>Clause limitative de responsabilité</dt><dd>Clause qui plafonne les dommages et intérêts que le fournisseur devra payer en cas de problème.</dd></div><div><dt>Réversibilité</dt><dd>Capacité à récupérer ses données et à changer de prestataire à la fin du contrat, dans un format exploitable.</dd></div></dl>
+          </div>
+
+
+          <h3>Les clauses essentielles</h3>
+          <ul>
+            <li><strong>Objet et étendue des droits</strong> : utilisation seule, ou aussi modification, reproduction.</li>
+            <li><strong>Métrique</strong> : par poste, par utilisateur nommé, par utilisateur simultané, par cœur de processeur, par site.</li>
+            <li><strong>Durée</strong> : perpétuelle ou temporaire (abonnement).</li>
+            <li><strong>Territoire</strong> d'utilisation.</li>
+            <li><strong>Prix</strong> et modalités de paiement, maintenance et mises à jour.</li>
+            <li><strong>Garanties</strong> : conformité, éviction (l'éditeur garantit qu'il détient bien les droits).</li>
+            <li><strong>Limitation de responsabilité</strong> de l'éditeur.</li>
+            <li><strong>Clause d'audit</strong> : droit pour l'éditeur de vérifier la conformité.</li>
+            <li><strong>Résiliation</strong> et réversibilité.</li>
+          </ul>
+
+          <h3>Les modes de conclusion</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mode</th><th>Description</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Licence au clic</strong> (click-wrap)</td><td>Acceptation en cochant une case lors de l'installation</td></tr>
+                <tr><td><strong>Licence sous film</strong> (shrink-wrap)</td><td>Acceptation à l'ouverture de l'emballage (de moins en moins courant)</td></tr>
+                <tr><td><strong>Contrat négocié</strong></td><td>Contrat de licence en volume, entre l'éditeur et une grande organisation</td></tr>
+                <tr><td><strong>Licence OEM</strong></td><td>Licence liée au matériel sur lequel elle est préinstallée</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout def">
+            <div class="callout-title">EULA</div>
+            <p>Le <strong>contrat de licence utilisateur final</strong> (CLUF, en anglais EULA) est le contrat d'adhésion présenté à l'utilisateur. Ses clauses ne sont pas négociables, mais une clause abusive peut être écartée par le juge.</p>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La clinique vétérinaire et son logiciel en ligne</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Une clinique vétérinaire souscrit un logiciel de gestion en SaaS pour 3 ans. Le contrat prévoit : 5 « utilisateurs nommés » ; une responsabilité de l'éditeur limitée au montant d'un mois d'abonnement ; un export des données « dans le format propriétaire de l'éditeur » ; aucune résiliation anticipée possible.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>Identifie les risques de ce contrat pour la clinique.</li><li>Quelles clauses faudrait-il négocier ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li><strong>Métrique</strong> : 8 personnes utilisent le logiciel en alternance. Partager les 5 comptes serait une violation de la licence : il faudrait 8 licences.</li><li><strong>Plafond de responsabilité</strong> : un mois d'abonnement ne couvre rien en cas de perte des dossiers médicaux des animaux.</li><li><strong>Réversibilité faible</strong> : un format propriétaire rend le changement de prestataire très difficile (dépendance).</li><li><strong>Engagement de 3 ans sans sortie</strong> : la clinique reste bloquée même si le service est mauvais.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Négocier des licences « utilisateurs simultanés », un export dans un format standard (CSV, XML), un plafond de responsabilité plus élevé, des engagements de service (SLA) et une clause de résiliation en cas de manquements répétés.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="gpl">
+          <h2><span class="num">10</span>Jurisprudence française et licence GNU GPL</h2>
+          <p class="competence"><strong>Compétence :</strong> montrer, à partir de décisions de justice, que les licences libres sont des contrats dont le non-respect est sanctionné.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Jurisprudence</dt><dd>Ensemble des décisions rendues par les tribunaux, qui précisent comment interpréter et appliquer la loi.</dd></div><div><dt>Contrefaçon</dt><dd>Atteinte aux droits d'auteur : reproduire, utiliser ou diffuser une œuvre sans respecter les conditions fixées par son titulaire.</dd></div><div><dt>Responsabilité contractuelle</dt><dd>Obligation de réparer le dommage causé par l'inexécution d'un contrat, ici la licence.</dd></div><div><dt>Obligation de fournir les sources</dt><dd>Condition centrale de la GPL : quiconque distribue le programme doit permettre l'accès à son code source.</dd></div><div><dt>Mise en conformité</dt><dd>Actions correctives pour respecter une licence : publier les sources, ajouter les mentions, retirer le composant.</dd></div></dl>
+          </div>
+
+
+          <p>On croit parfois qu'un logiciel libre est « sans règles ». Les tribunaux français ont confirmé le contraire : la GPL est un <strong>contrat de licence</strong> valable, et ne pas respecter ses conditions engage la responsabilité de celui qui l'utilise.</p>
+
+          <div class="card" style="margin-bottom:1rem">
+            <h3>Entr'ouvert c/ Orange (cour d'appel de Paris, 2024)</h3>
+            <p>Orange avait intégré une bibliothèque libre éditée par la société Entr'ouvert, sous licence GPL, dans une solution fournie à l'État, sans respecter les obligations de la licence (notamment la mise à disposition du code source). La cour a retenu la <strong>contrefaçon</strong> et condamné Orange à verser plus de 800 000 € au total.</p>
+          </div>
+          <div class="card">
+            <h3>Edu4 c/ AFPA (cour d'appel de Paris, 2009)</h3>
+            <p>Un prestataire avait livré un logiciel intégrant un composant sous GPL en supprimant les mentions de licence et sans fournir le code source. Le juge a retenu un manquement du prestataire à ses obligations envers son client.</p>
+          </div>
+
+          <div class="callout">
+            <div class="callout-title">À retenir</div>
+            <p>Avant d'intégrer un composant libre dans un produit distribué, il faut <strong>vérifier sa licence</strong> : une licence copyleft impose de redistribuer le code source et de conserver la même licence.</p>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le portail citoyen et la bibliothèque GPL</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>L'ESN Infodev livre à une communauté de communes un portail citoyen. Il intègre une bibliothèque sous licence GPL qu'Infodev a modifiée, sans fournir le code source et en supprimant la mention de la licence. L'auteur de la bibliothèque le découvre.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>L'auteur peut-il agir en justice ?</li><li>Qui est responsable ?</li><li>Comment régulariser ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>La GPL est une <strong>licence valable</strong> : ses conditions s'imposent à ceux qui utilisent le code.</li><li>En distribuant le logiciel sans les sources et sans la licence, Infodev ne respecte pas la GPL. Comme dans l'affaire Entr'ouvert c/ Orange, l'auteur peut obtenir réparation.</li><li>Infodev est responsable envers l'auteur, mais aussi envers son client : elle a livré un logiciel qui expose la collectivité à un litige (manquement à son obligation de conseil, comme dans l'affaire Edu4 c/ AFPA).</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Infodev met le portail en conformité : elle remet le code source modifié à la collectivité, rétablit les mentions de licence et négocie avec l'auteur. Elle instaure ensuite une revue systématique des licences avant chaque livraison.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="normes">
+          <h2><span class="num">11</span>Normes et standards</h2>
+          <p class="competence"><strong>Compétence :</strong> distinguer norme et standard, et expliquer l'intérêt de leur respect pour l'interopérabilité, la qualité et la sécurité.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Norme</dt><dd>Document de référence approuvé par un organisme reconnu (ISO, AFNOR), élaboré par consensus et d'application en principe volontaire.</dd></div><div><dt>Standard ouvert</dt><dd>Spécification publique, librement utilisable, élaborée par un consortium (W3C, IETF).</dd></div><div><dt>Standard de fait</dt><dd>Format ou technologie imposé par sa diffusion sur le marché, sans validation officielle.</dd></div><div><dt>Certification</dt><dd>Attestation, par un organisme tiers indépendant, qu'une organisation respecte une norme. Elle est renouvelée par des audits réguliers.</dd></div><div><dt>Référentiel de bonnes pratiques</dt><dd>Recueil de méthodes reconnues, sans valeur de norme officielle (ITIL, guides de l'ANSSI).</dd></div><div><dt>Interopérabilité</dt><dd>Capacité de systèmes différents à fonctionner ensemble et à échanger des informations.</dd></div></dl>
+          </div>
+
+
+          <div class="grid grid-2">
+            <div class="callout def" style="margin:0">
+              <div class="callout-title">Norme</div>
+              <p>Document de référence élaboré par consensus et approuvé par un <strong>organisme de normalisation reconnu</strong> (ISO, AFNOR, CEN). Son application est en principe <strong>volontaire</strong>, sauf si un texte la rend obligatoire.</p>
+            </div>
+            <div class="callout law" style="margin:0">
+              <div class="callout-title">Standard</div>
+              <p>Spécification technique adoptée largement, soit par un consortium (<strong>standard ouvert</strong> : W3C, IETF), soit par la seule force du marché (<strong>standard de fait</strong>).</p>
+            </div>
+          </div>
+
+          <h3>Exemples à connaître</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Référence</th><th>Domaine</th></tr></thead>
+              <tbody>
+                <tr><td><strong>ISO/IEC 27001</strong></td><td>Système de management de la sécurité de l'information</td></tr>
+                <tr><td><strong>ISO 9001</strong></td><td>Management de la qualité</td></tr>
+                <tr><td><strong>ISO/IEC 19770</strong></td><td>Gestion des actifs logiciels (SAM)</td></tr>
+                <tr><td><strong>ITIL</strong></td><td>Référentiel de bonnes pratiques de gestion des services (pas une norme)</td></tr>
+                <tr><td><strong>HTML, CSS</strong> (W3C)</td><td>Standards ouverts du web</td></tr>
+                <tr><td><strong>TCP/IP</strong> (IETF)</td><td>Protocoles d'internet</td></tr>
+                <tr><td><strong>IEEE 802.11</strong></td><td>Réseaux sans fil (Wi-Fi)</td></tr>
+                <tr><td><strong>RGAA</strong></td><td>Accessibilité numérique des services publics</td></tr>
+                <tr><td><strong>PDF</strong></td><td>Ancien standard de fait, devenu norme ISO 32000</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Pourquoi les respecter ?</h3>
+          <ul>
+            <li><strong>Interopérabilité</strong> : les systèmes peuvent communiquer entre eux.</li>
+            <li><strong>Qualité et sécurité</strong> : appliquer des bonnes pratiques reconnues.</li>
+            <li><strong>Confiance</strong> : une certification rassure clients et partenaires.</li>
+            <li><strong>Accès aux marchés</strong> : certains appels d'offres exigent une certification.</li>
+          </ul>
+
+                    <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">L'ESN qui veut héberger des données de santé</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>SecuNet, ESN de 40 salariés, veut répondre à l'appel d'offres d'un hôpital pour héberger son dossier patient informatisé. Le cahier des charges exige la certification ISO 27001 et la certification HDS (hébergeur de données de santé). SecuNet n'a ni l'une ni l'autre.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>SecuNet peut-elle répondre à l'appel d'offres ?</li><li>Quel intérêt aurait-elle à se faire certifier ?</li><li>Quelle démarche suivre ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Sans certification, la candidature de SecuNet sera <strong>écartée</strong>.</li><li>La certification HDS est <strong>obligatoire par la loi</strong> pour héberger des données de santé : ici, la norme devient une obligation.</li><li>ISO 27001 est volontaire, mais elle sert de socle à HDS et rassure tous les clients sur la sécurité.</li><li>Coût : consultants, mise à niveau, audits. Gain : accès au marché de la santé, avantage concurrentiel durable.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> SecuNet réalise une analyse des écarts avec la norme, rédige sa politique de sécurité, conduit une analyse des risques, met en place les mesures, puis se fait auditer par un organisme certificateur accrédité. La certification est valable plusieurs années, avec des audits de surveillance chaque année. Elle visera le prochain appel d'offres.</div>
+            </div>
+          </div>
+
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Un développeur salarié crée un logiciel pour son employeur. À qui appartiennent les droits ?</summary><p>Les droits patrimoniaux appartiennent à l'<strong>employeur</strong>, puisque le logiciel a été créé dans l'exercice des fonctions du salarié.</p></details>
+            <details><summary>Peut-on intégrer une bibliothèque sous licence MIT dans un logiciel propriétaire ?</summary><p>Oui : la licence MIT est permissive. Il faut simplement conserver la mention de copyright et le texte de la licence.</p></details>
+            <details><summary>Quelle différence entre norme et standard de fait ?</summary><p>La norme est validée par un organisme officiel de normalisation. Le standard de fait s'impose par sa diffusion sur le marché, sans validation officielle.</p></details>
+          </div>
+        </article>
+
+        <div class="pager">
+          <a href="site-internet.html"><span>← Précédent</span>Réglementation d'un site web</a>
+          <a class="next" href="donnees.html"><span>Suivant →</span>Données personnelles</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Fiches de révision CEJM / CEJMA — BTS SIO</span>
+      <span><a href="../glossaire.html">Glossaire</a> · <a href="#contenu">Haut de page ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>

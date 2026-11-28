@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CEJMA — Contrats informatiques</title>
+  <meta name="description" content="CEJMA chapitres 14 et 15 : contrat de prestation informatique et entente de niveau de service (SLA).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/main.js"></script>
+</head>
+<body class="theme-cejma">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="brand" href="../index.html"><span class="brand-mark">SIO</span>CEJM·A</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../CEJM/cejm.html">CEJM</a></li>
+        <li><a href="cejma.html" aria-current="page">CEJMA</a></li>
+        <li><a href="../glossaire.html">Glossaire</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Changer de thème">◐</button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="cejma.html">CEJMA</a> / Chapitres 14 et 15</p>
+        <h1>Les contrats informatiques</h1>
+        <p class="lead">Développement, maintenance, infogérance, hébergement : ces services reposent sur des contrats qui fixent ce que chacun doit faire, et ce qui se passe quand ce n'est pas fait.</p>
+      </div>
+    </section>
+
+    <div class="container chapter-layout">
+      <aside class="toc" aria-label="Sommaire de la page">
+        <strong>Sur cette page</strong>
+        <ol>
+          <li><a href="#prestation">Contrat de prestation</a></li>
+          <li><a href="#sla">Niveau de service (SLA)</a></li>
+        </ol>
+      </aside>
+
+      <div>
+        <article class="chapter" id="prestation">
+          <h2><span class="num">14</span>Le contrat de prestation informatique</h2>
+          <p class="competence"><strong>Compétence :</strong> identifier les obligations du prestataire et du client dans un contrat de prestation informatique, et les conséquences d'une mauvaise exécution.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Cahier des charges</dt><dd>Document qui décrit précisément les besoins du client et les attentes envers la prestation. Il sert de référence pour juger la conformité.</dd></div><div><dt>Recette</dt><dd>Phase de tests par laquelle le client vérifie que la prestation est conforme. Elle se conclut par un procès-verbal, avec ou sans réserves.</dd></div><div><dt>Forfait / régie</dt><dd>Forfait : prix global pour un résultat défini. Régie : facturation au temps passé par les intervenants.</dd></div><div><dt>Avenant</dt><dd>Document signé par les deux parties qui modifie le contrat initial (périmètre, délai, prix).</dd></div><div><dt>Force majeure</dt><dd>Événement imprévisible et irrésistible, hors du contrôle des parties, qui exonère le débiteur de sa responsabilité.</dd></div><div><dt>Résolution</dt><dd>Anéantissement du contrat à cause d'une inexécution suffisamment grave.</dd></div></dl>
+          </div>
+
+
+          <div class="callout law">
+            <div class="callout-title">Rappel : la validité du contrat</div>
+            <p>Selon l'article 1128 du Code civil, un contrat est valable s'il réunit : le <strong>consentement</strong> des parties, leur <strong>capacité</strong> de contracter et un <strong>contenu licite et certain</strong>. Une fois formé, il a force obligatoire : il « tient lieu de loi » entre les parties.</p>
+          </div>
+
+          <h3>Les principaux contrats informatiques</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Contrat</th><th>Objet</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Développement</strong> (spécifique)</td><td>Créer un logiciel sur mesure à partir d'un cahier des charges</td></tr>
+                <tr><td><strong>Intégration</strong></td><td>Installer et paramétrer une solution existante (ERP, CRM)</td></tr>
+                <tr><td><strong>Maintenance</strong></td><td>Corrective (réparer), préventive (anticiper), évolutive (faire évoluer)</td></tr>
+                <tr><td><strong>Infogérance</strong></td><td>Externaliser tout ou partie de la gestion du SI</td></tr>
+                <tr><td><strong>Hébergement / cloud</strong></td><td>Mettre à disposition des serveurs ou un service en ligne</td></tr>
+                <tr><td><strong>Régie</strong></td><td>Mettre à disposition du personnel facturé au temps passé</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Les obligations du prestataire</h3>
+          <ul>
+            <li><strong>Obligation de délivrance</strong> : livrer une prestation conforme au cahier des charges, dans les délais.</li>
+            <li><strong>Devoir de conseil, d'information et de mise en garde</strong> : le professionnel doit éclairer le client profane, l'alerter sur les risques et l'orienter vers la bonne solution.</li>
+            <li><strong>Obligation de confidentialité</strong> et, le cas échéant, de sécurité des données.</li>
+          </ul>
+
+          <div class="grid grid-2">
+            <div class="callout def" style="margin:0">
+              <div class="callout-title">Obligation de moyens</div>
+              <p>Le prestataire s'engage à tout mettre en œuvre pour atteindre l'objectif. Le client doit <strong>prouver une faute</strong> pour engager sa responsabilité. C'est le cas général en informatique (ex. conseil, développement complexe).</p>
+            </div>
+            <div class="callout def" style="margin:0">
+              <div class="callout-title">Obligation de résultat</div>
+              <p>Le prestataire s'engage à atteindre un résultat précis. Sa responsabilité est engagée dès que le résultat n'est <strong>pas atteint</strong>, sauf force majeure (ex. livrer un matériel à une date, un taux de disponibilité garanti).</p>
+            </div>
+          </div>
+
+          <h3>Les obligations du client</h3>
+          <ul>
+            <li><strong>Payer le prix</strong> convenu.</li>
+            <li><strong>Collaborer</strong> : exprimer clairement ses besoins, fournir les informations, participer à la recette.</li>
+            <li><strong>Réceptionner</strong> la prestation (procès-verbal de recette).</li>
+          </ul>
+
+          <h3>Les clauses importantes</h3>
+          <ul class="pills">
+            <li>Objet et cahier des charges</li><li>Prix et paiement</li><li>Délais et pénalités de retard</li><li>Recette</li><li>Propriété intellectuelle</li><li>Confidentialité</li><li>Limitation de responsabilité</li><li>Réversibilité</li><li>Résiliation</li><li>Règlement des litiges</li>
+          </ul>
+
+          <div class="callout">
+            <div class="callout-title">En cas d'inexécution (art. 1217 du Code civil)</div>
+            <p>Le créancier peut : refuser d'exécuter sa propre obligation (exception d'inexécution), demander l'exécution forcée, obtenir une réduction du prix, provoquer la <strong>résolution</strong> du contrat et réclamer des <strong>dommages et intérêts</strong>.</p>
+          </div>
+        
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le logiciel livré en retard et bogué</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Une agence immobilière commande à une ESN un logiciel de gestion de biens, au forfait de 25 000 €, livrable le 1<sup>er</sup> mars. Le logiciel est livré le 15 mai et la recette révèle des bogues bloquants. L'ESN se défend : l'agence a modifié ses demandes trois fois, par simples e-mails.</p>
+              <p class="cas-label">Questions</p>
+              <ol><li>L'ESN a-t-elle manqué à ses obligations ?</li><li>L'argument de l'ESN est-il recevable ?</li><li>Quels recours pour l'agence ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Au forfait, l'ESN doit livrer un logiciel <strong>conforme</strong> et <strong>dans les délais</strong> : le retard et les bogues bloquants sont des manquements.</li><li>Le client a une <strong>obligation de collaboration</strong> : les changements de demandes peuvent expliquer une partie du retard. Mais ils n'ont pas été formalisés par avenant, et un professionnel doit alerter le client sur leurs conséquences (devoir de conseil). La responsabilité peut donc être partagée.</li><li>Les bogues bloquants restent imputables à l'ESN.</li><li>Recours (article 1217 du Code civil) : suspendre le paiement du solde, exiger les corrections, demander une réduction du prix, des pénalités de retard si le contrat en prévoit, voire la résolution et des dommages et intérêts.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> L'agence signe un procès-verbal de recette avec réserves, met l'ESN en demeure de corriger dans un délai précis et retient le solde jusqu'à correction. Pour les prochains projets, toute modification passera par un avenant écrit qui précise l'impact sur le délai et le prix.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="chapter" id="sla">
+          <h2><span class="num">15</span>L'entente de niveau de service (SLA)</h2>
+          <p class="competence"><strong>Compétence :</strong> analyser un contrat de niveau de service, en interpréter les indicateurs et évaluer les conséquences du non-respect des engagements.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Incident</dt><dd>Interruption ou dégradation imprévue d'un service.</dd></div><div><dt>Plage de service</dt><dd>Créneaux pendant lesquels les engagements s'appliquent (par exemple du lundi au vendredi, de 8 h à 18 h).</dd></div><div><dt>Maintenance planifiée</dt><dd>Interruption programmée et annoncée à l'avance, généralement exclue du calcul de disponibilité.</dd></div><div><dt>Crédit de service / pénalité</dt><dd>Compensation, souvent sous forme de réduction de facture, versée quand un engagement n'est pas tenu.</dd></div><div><dt>Plafond de pénalités</dt><dd>Montant maximal des pénalités, souvent exprimé en pourcentage de la facture mensuelle.</dd></div><div><dt>Indicateur (KPI)</dt><dd>Mesure chiffrée qui permet de vérifier objectivement le respect d'un engagement.</dd></div></dl>
+          </div>
+
+
+          <div class="callout def">
+            <div class="callout-title">Définition</div>
+            <p>Le <strong>SLA</strong> (Service Level Agreement, ou convention de service) est un document, souvent annexé au contrat, qui définit <strong>la qualité de service attendue</strong>, la manière de la mesurer et les conséquences en cas de non-respect.</p>
+          </div>
+
+          <h3>Les indicateurs courants</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Indicateur</th><th>Signification</th><th>Exemple</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Taux de disponibilité</strong></td><td>Part du temps où le service fonctionne</td><td>99,9 % par mois</td></tr>
+                <tr><td><strong>GTI</strong> (garantie de temps d'intervention)</td><td>Délai maximal avant qu'un technicien prenne en charge l'incident</td><td>4 h ouvrées</td></tr>
+                <tr><td><strong>GTR</strong> (garantie de temps de rétablissement)</td><td>Délai maximal pour rétablir le service</td><td>8 h</td></tr>
+                <tr><td><strong>Plages de service</strong></td><td>Horaires de couverture du support</td><td>Lun.–ven. 8 h–18 h, ou 24/7</td></tr>
+                <tr><td><strong>Niveaux de priorité</strong></td><td>Classement des incidents selon leur gravité</td><td>P1 bloquant, P2 majeur, P3 mineur</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Que représente un taux de disponibilité ?</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Disponibilité</th><th>Indisponibilité tolérée par an</th><th>Par mois (30 j)</th></tr></thead>
+              <tbody>
+                <tr><td>99 %</td><td>environ 3 j 15 h</td><td>7 h 12 min</td></tr>
+                <tr><td>99,9 %</td><td>environ 8 h 46 min</td><td>43 min</td></tr>
+                <tr><td>99,99 %</td><td>environ 53 min</td><td>4 min 19 s</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Les conséquences du non-respect</h3>
+          <ul>
+            <li><strong>Pénalités</strong> ou avoirs sur la facture, souvent proportionnels à l'écart constaté.</li>
+            <li>Possibilité de <strong>résiliation</strong> si les manquements sont répétés.</li>
+            <li>Le SLA transforme souvent l'obligation de moyens en <strong>obligation de résultat</strong> sur les indicateurs garantis.</li>
+          </ul>
+
+          <div class="callout">
+            <div class="callout-title">À retenir</div>
+            <p>Un bon SLA est <strong>mesurable</strong> (indicateurs chiffrés), <strong>réaliste</strong> (adapté aux besoins et au prix), et prévoit un <strong>suivi régulier</strong> (rapports, comités de pilotage).</p>
+          </div>
+
+                    <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La panne du Black Friday</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>Un site de vente en ligne est hébergé chez un prestataire. Le SLA prévoit une disponibilité de 99,9 % par mois, une pénalité de 10 % de l'abonnement mensuel (1 500 €) par tranche de 0,1 % de disponibilité manquante entamée, et un plafond de 50 %. En novembre (30 jours), le site subit une panne de 3 heures le jour du Black Friday, ainsi qu'une maintenance planifiée de 2 heures annoncée une semaine avant.</p>
+              <div class="cas-example"><p><strong>Calcul :</strong> un mois de 30 jours compte 43 200 minutes. La maintenance planifiée est exclue. Indisponibilité : 180 min ÷ 43 200 = 0,42 %. Disponibilité réelle : <strong>99,58 %</strong>.</p><p>Écart avec l'engagement : 99,9 − 99,58 = 0,32 %, soit <strong>4 tranches</strong> de 0,1 % entamées. Pénalité : 4 × 10 % = 40 % × 1 500 € = <strong>600 €</strong> (sous le plafond de 50 %).</p></div>
+              <p class="cas-label">Questions</p>
+              <ol><li>Le prestataire a-t-il respecté son engagement ?</li><li>Calcule la pénalité.</li><li>Le site est-il bien indemnisé, sachant qu'il estime sa perte de chiffre d'affaires à 20 000 € ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Avec 99,58 %, l'engagement de 99,9 % (43 minutes d'indisponibilité tolérées) n'est <strong>pas tenu</strong>.</li><li>La pénalité de 600 € est <strong>forfaitaire et plafonnée</strong> : elle ne couvre qu'une petite partie du préjudice réel de 20 000 €.</li><li>Beaucoup de contrats précisent que les pénalités sont la seule compensation possible : le client ne peut alors pas réclamer davantage.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> Le site obtient les 600 €. Pour l'avenir, il négocie un SLA renforcé pendant les périodes commerciales clés, une architecture redondante (deux sites d'hébergement) et une assurance perte d'exploitation, car le SLA seul ne protège pas son chiffre d'affaires.</div>
+            </div>
+          </div>
+
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Quelle différence entre GTI et GTR ?</summary><p>La GTI garantit le délai de <strong>prise en charge</strong> de l'incident. La GTR garantit le délai de <strong>rétablissement</strong> du service, ce qui est plus exigeant.</p></details>
+            <details><summary>Un client n'a pas fourni les informations demandées et le projet prend du retard. Le prestataire est-il responsable ?</summary><p>Pas nécessairement : le client a une <strong>obligation de collaboration</strong>. Son manquement peut exonérer, totalement ou en partie, le prestataire.</p></details>
+            <details><summary>Le prestataire n'a pas alerté le client sur l'inadaptation du logiciel choisi. Quelle obligation n'a-t-il pas respectée ?</summary><p>Son <strong>devoir de conseil et de mise en garde</strong>, qui pèse sur le professionnel face à un client profane.</p></details>
+          </div>
+        </article>
+
+        <div class="pager">
+          <a href="donnees.html"><span>← Précédent</span>Données personnelles</a>
+          <a class="next" href="identite-numerique.html"><span>Suivant →</span>Identité numérique</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>Fiches de révision CEJM / CEJMA — BTS SIO</span>
+      <span><a href="../glossaire.html">Glossaire</a> · <a href="#contenu">Haut de page ↑</a></span>
+    </div>
+  </footer>
+</body>
+</html>
