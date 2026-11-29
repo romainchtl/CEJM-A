@@ -350,3 +350,15 @@ section { padding-bottom: 1rem; }
   background: var(--surface-2); font-size: .93rem;
 }
 .cas-example p:last-child { margin-bottom: 0; }
+
+/* ---------- Remerciements (pied de page) ---------- */
+.site-footer .thanks {
+  flex-basis: 100%;
+  margin: .75rem 0 0;
+  padding: .85rem 1rem;
+  border-radius: 10px;
+  background: var(--accent-soft);
+  border-left: 4px solid var(--accent);
+  color: var(--text);
+  font-size: .92rem;
+}

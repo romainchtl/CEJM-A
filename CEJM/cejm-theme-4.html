@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CEJM — Thème 4 : l'impact du numérique</title>
-  <meta name="description" content="CEJM thème 4 : plateformes, cloud, droit d'auteur, marques, bases de données, preuve électronique, système d'information et management.">
+  <meta name="description" content="CEJM thème 4 : plateformes, modèles économiques, cloud, normes, actifs immatériels, données personnelles, CNIL, contrats informatiques, preuve électronique, système d'information.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
       <a class="brand" href="../index.html"><span class="brand-mark">SIO</span>CEJM·A</a>
       <ul class="nav-links" id="nav-links">
         <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cejm.html" aria-current="page">CEJM</a></li>
+        <li><a href="../CEJM/cejm.html" aria-current="page">CEJM</a></li>
         <li><a href="../CEJMA/cejma.html">CEJMA</a></li>
         <li><a href="../glossaire.html">Glossaire</a></li>
       </ul>
@@ -34,7 +34,7 @@
       <div class="container">
         <p class="breadcrumb"><a href="cejm.html">CEJM</a> / Thème 4</p>
         <h1>L'impact du numérique sur la vie de l'entreprise</h1>
-        <p class="lead">Plateformes, cloud, logiciels, données, signatures électroniques : le numérique transforme l'environnement des entreprises, les règles de droit qui s'y appliquent et le management. Chaque évolution crée des opportunités et des risques à maîtriser.</p>
+        <p class="lead">Le numérique transforme les échanges et les modèles économiques, pose de nouvelles questions juridiques (logiciels, données, contrats en ligne, preuve) et change la manière de décider et de s'organiser.</p>
       </div>
     </section>
 
@@ -43,7 +43,9 @@
         <strong>Sur cette page</strong>
         <ol>
           <li><a href="#environnement-numerique">Le numérique et l'environnement</a></li>
-          <li><a href="#droit-numerique">Le droit face au numérique</a></li>
+          <li><a href="#actifs-immateriels">Actifs immatériels</a></li>
+          <li><a href="#protection-personnes">Protection des personnes</a></li>
+          <li><a href="#contrats-preuve">Contrats informatiques et preuve</a></li>
           <li><a href="#management-numerique">Numérique et management</a></li>
           <li><a href="#conclusion">À retenir</a></li>
         </ol>
@@ -52,131 +54,322 @@
       <div>
         <article class="chapter" id="environnement-numerique">
           <h2><span class="num">4.1</span>Le numérique transforme l'environnement des entreprises</h2>
-          <p class="competence"><strong>Objectif :</strong> distinguer site web et plateforme, identifier un modèle économique numérique et les formes d'externalisation informatique.</p>
+          <p class="competence"><strong>Question :</strong> Comment le numérique transforme-t-il l'environnement des entreprises ?<br><strong>Compétences :</strong> identifier les conséquences du numérique sur les modes de production et de consommation ; analyser ses conséquences dans les relations d'échange de l'entreprise.</p>
           <div class="notions">
             <div class="notions-title">Définitions et notions importantes</div>
-            <dl><div><dt>Site web</dt><dd>Ensemble de pages reliées par des liens hypertextes, dont le contenu est fourni par les administrateurs : plutôt statique et grand public.</dd></div><div><dt>Plateforme numérique</dt><dd>Service dont le contenu est en partie fourni par les utilisateurs : démarche participative, dynamique, accès sécurisé possible.</dd></div><div><dt>Place de marché (marketplace)</dt><dd>Plateforme qui met en relation vendeurs et acheteurs.</dd></div><div><dt>Marché biface / triface</dt><dd>Plateforme qui relie deux ou trois groupes d'utilisateurs (Deliveroo : clients, restaurants, livreurs).</dd></div><div><dt>Modèle économique (business model)</dt><dd>Façon dont l'entreprise crée de la valeur et des revenus : commission (environ 15 % par vente), vente directe, abonnement.</dd></div><div><dt>Effet de réseau</dt><dd>La valeur d'une offre augmente avec le nombre de ses utilisateurs.</dd></div><div><dt>Économie collaborative</dt><dd>Privilégie l'usage plutôt que la propriété : partage, location, troc, don.</dd></div><div><dt>Cloud computing</dt><dd>Accès réseau, à la demande, à des services informatiques : SaaS (logiciel), PaaS (plateforme de développement), IaaS (infrastructure).</dd></div><div><dt>BPO</dt><dd>Externalisation de fonctions complètes de l'entreprise : paie, comptabilité, service après-vente.</dd></div></dl>
+            <dl><div><dt>Site web</dt><dd>Ensemble de pages et de ressources reliées par des hyperliens, accessible par une adresse web ; son contenu provient des administrateurs. Plutôt statique, information identique pour tous.</dd></div><div><dt>Plateforme numérique</dt><dd>Portail ou service web qui permet de diffuser et partager des informations et des contenus, avec des fonctions de médias sociaux et des applications tierces ; son contenu provient en partie des utilisateurs. Dynamique et personnalisée.</dd></div><div><dt>Place de marché (marketplace)</dt><dd>Espace, souvent sur une plateforme marchande, qui met en relation vendeurs et acheteurs, particuliers ou professionnels.</dd></div><div><dt>Marché biface / triface</dt><dd>Plateforme qui fait se rencontrer deux ou trois groupes d'utilisateurs (« faces »). Ex. : une plateforme de livraison de repas relie clients, restaurants et livreurs.</dd></div><div><dt>Relations BtoC / BtoB / CtoC / BtoG</dt><dd>Entreprise vers consommateur ; entre entreprises ; entre particuliers ; entreprise ou usager vers administration.</dd></div><div><dt>Modèle économique (business model)</dt><dd>Description de la manière dont l'entreprise crée de la valeur et des revenus pour ses parties prenantes : vente directe, abonnement, freemium, commission.</dd></div><div><dt>Effet de réseau (externalité de réseau)</dt><dd>La valeur d'une offre augmente avec le nombre de clients qui l'utilisent.</dd></div><div><dt>Économie collaborative</dt><dd>Modèle qui favorise l'usage plutôt que la propriété : partage, revente, troc, location, prêt, don.</dd></div><div><dt>Cloud computing</dt><dd>Accès réseau, à la demande, à des ressources informatiques sur des serveurs distants interconnectés par Internet.</dd></div><div><dt>SaaS / PaaS / IaaS</dt><dd>Logiciel utilisé à distance (messagerie en ligne) / plateforme louée pour développer, tester et exécuter des applications / infrastructure louée (stockage, bande passante, serveurs, systèmes d'exploitation).</dd></div><div><dt>Externalisation / infogérance / BPO</dt><dd>Confier une fonction à un prestataire / confier la gestion du système d'information / externaliser une ou plusieurs fonctions complètes (paie, comptabilité, centre d'appel, SAV).</dd></div><div><dt>Virtualisation / datacenter</dt><dd>Simuler sur un serveur une ou plusieurs machines virtuelles / immense ferme de serveurs où sont stockées les données.</dd></div><div><dt>Standard / norme</dt><dd>Standard : référentiel préconisé par un ou quelques acteurs industriels (fermé ou ouvert). Norme : référentiel élaboré par un organisme de normalisation reconnu par toutes les parties prenantes.</dd></div></dl>
           </div>
           <h3>Les relations d'échange</h3>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Type</th><th>Entre…</th><th>Exemple</th></tr></thead>
+              <thead><tr><th></th><th>Relations non marchandes</th><th>Relations marchandes</th></tr></thead>
               <tbody>
-                <tr><td><strong>BtoC</strong></td><td>Entreprise et consommateur</td><td>Boutique en ligne</td></tr>
-                <tr><td><strong>BtoB</strong></td><td>Entreprises</td><td>Éditeur de logiciel et PME cliente</td></tr>
-                <tr><td><strong>CtoC</strong></td><td>Particuliers</td><td>Site de petites annonces</td></tr>
-                <tr><td><strong>Non marchandes</strong></td><td>Administrations (BtoG), associations, troc</td><td>Déclaration d'impôts en ligne</td></tr>
+                <tr><td><strong>Qui ?</strong></td><td>Usagers des administrations (BtoG), adhérents d'associations, particuliers (troc)</td><td>Les « faces » d'une plateforme multiface, mises en relation par un intermédiaire (YouTube : utilisateurs, créateurs, annonceurs)</td></tr>
+                <tr><td><strong>Quoi ?</strong></td><td>Services gratuits ou à moins de la moitié de leur coût : déclarations, inscriptions, paiements, publications officielles ; places de marché publiques pour les appels d'offres</td><td>Plateformes d'échange direct (BtoC, BtoB, CtoC), d'audience (moteurs, médias), de transaction (paiement sécurisé), d'intermédiation et de financement, de travail collaboratif</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Types de plateformes : d'échange direct, d'audience, de transaction, d'intermédiation, de travail collaboratif.</p>
-          <div class="callout def">
-            <div class="callout-title">Standard ou norme ?</div>
-            <p>Un <strong>standard</strong> est un référentiel d'acteurs industriels (fermé ou ouvert). Une <strong>norme</strong> est élaborée par un organisme de normalisation reconnu : règles communes, harmonisation, interopérabilité.</p>
+          <div class="grid grid-3">
+            <div class="card"><h3>Non marchand</h3><p>Legifrance, Parcoursup</p></div>
+            <div class="card"><h3>Audience</h3><p>Sites d'actualité, réseaux sociaux</p></div>
+            <div class="card"><h3>Transaction</h3><p>Services de paiement en ligne</p></div>
+            <div class="card"><h3>Intermédiation</h3><p>Petites annonces, livraison de repas, financement participatif</p></div>
+            <div class="card"><h3>Travail collaboratif</h3><p>Encyclopédie participative, murs collaboratifs</p></div>
+            <div class="card"><h3>Échange direct</h3><p>Boutique en ligne d'une marque</p></div>
+          </div>
+          <h3>Le modèle de la place de marché</h3>
+          <ol>
+            <li>Les vendeurs transmettent leur catalogue à la plateforme.</li>
+            <li>L'internaute passe commande via la plateforme.</li>
+            <li>La commande est livrée par la plateforme ou par le vendeur.</li>
+            <li>La plateforme reverse le paiement sécurisé au vendeur, en prélevant une <strong>commission</strong> (environ 15 % en moyenne).</li>
+          </ol>
+          <h3>Normes et standards</h3>
+          <div class="grid grid-2">
+            <div class="callout def" style="margin:0"><div class="callout-title">Standard</div><p>Fermé (propriétaire, non diffusé) ou ouvert (diffusé librement, propose les premières règles du jeu, notamment l'interopérabilité, et favorise une technologie).</p></div>
+            <div class="callout law" style="margin:0"><div class="callout-title">Norme</div><p>Règles justes et équitables, bonnes pratiques, applicables à des biens, services, méthodes ou processus. Elle harmonise un secteur, réduit les entraves aux échanges et fait coexister les technologies.</p></div>
           </div>
           <div class="cas">
-            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le cours de cuisine devient plateforme</span></div>
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La plateforme de livraison de repas</span></div>
             <div class="cas-body">
               <p class="cas-label">Situation</p>
-              <p>Une cheffe donne des cours de cuisine dans son atelier et les présente sur un site vitrine. Elle veut créer une plateforme où d'autres chefs pourraient proposer leurs cours et où les clients réserveraient en ligne. Elle prélèverait 15 % sur chaque réservation et hébergerait l'application dans le cloud.</p>
+              <p>Une plateforme de livraison de repas met en relation des restaurants, des livreurs indépendants et des clients. Elle ne cuisine rien et ne possède aucun scooter. Elle prélève une commission sur chaque commande et facture des frais de livraison au client. Ses serveurs sont loués à un fournisseur de cloud.</p>
+              <p class="cas-label">Exemple</p>
+              <div class="cas-example"><p><strong>Une commande de 30 €</strong> — Commission prélevée au restaurant (30 %) : 9 € ; frais de livraison payés par le client : 3 € ; rémunération versée au livreur : 5 €. Revenu de la plateforme : 9 + 3 − 5 = <strong>7 €</strong>.</p></div>
               <p class="cas-label">Questions</p>
-              <ol><li>En quoi le projet transforme-t-il son modèle économique ?</li><li>Quel type de relation d'échange et quel type de cloud ?</li></ol>
+              <ol><li>La plateforme est-elle un marché biface ou triface ?</li><li>Identifie son modèle économique.</li><li>Montre qu'elle repose sur l'effet de réseau.</li><li>Quel service cloud utilise-t-elle ?</li></ol>
               <p class="cas-label">Analyse</p>
-              <ul><li>Elle passe d'un <strong>site web</strong> (contenu qu'elle seule publie) à une <strong>plateforme</strong> (contenus apportés par les chefs).</li><li>C'est un <strong>marché biface</strong> : chefs d'un côté, clients de l'autre. L'<strong>effet de réseau</strong> jouera : plus de chefs attirent plus de clients, et inversement.</li><li>Nouveau modèle économique : une <strong>commission</strong> de 15 % au lieu de la seule vente directe de ses cours.</li><li>Relation <strong>BtoC</strong> entre chefs professionnels et clients ; hébergement en <strong>IaaS ou PaaS</strong>, ou utilisation d'une solution de réservation en <strong>SaaS</strong>.</li></ul>
-              <div class="cas-solution"><strong>Solution :</strong> La cheffe commence avec une solution SaaS pour limiter l'investissement, recrute d'abord des chefs de sa ville pour amorcer l'effet de réseau, puis développe sa propre plateforme si le volume le justifie.</div>
+              <ul><li>Trois groupes d'utilisateurs se rencontrent : clients, restaurants, livreurs → <strong>marché triface</strong>.</li><li>Modèle économique fondé sur la <strong>commission</strong> et les frais de service, et non sur la vente de repas.</li><li>Plus il y a de restaurants, plus l'offre attire de clients ; plus il y a de clients, plus les restaurants et livreurs veulent rejoindre la plateforme : c'est l'<strong>effet de réseau</strong>.</li><li>Elle loue des serveurs et de la puissance de calcul : c'est de l'<strong>IaaS</strong> (ou du PaaS si elle loue aussi l'environnement de développement).</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> La plateforme est un intermédiaire numérique triface qui crée de la valeur en mettant en relation et en se rémunérant par commission. Sa réussite dépend de sa capacité à atteindre une taille critique sur chaque face pour que l'effet de réseau joue.</div>
             </div>
           </div>
           <div class="quiz">
             <h3>Testez-vous</h3>
-            <details><summary>Quelle différence entre SaaS, PaaS et IaaS ?</summary><p>SaaS : on utilise un logiciel en ligne. PaaS : on dispose d'une plateforme pour développer et déployer ses applications. IaaS : on loue l'infrastructure (serveurs, stockage, réseau).</p></details>
-            <details><summary>Qu'est-ce que l'effet de réseau ?</summary><p>Le fait que la valeur d'un service augmente avec le nombre de ses utilisateurs.</p></details>
+            <details><summary>Quelle est la forme de cloud la plus répandue ?</summary><p>Le <strong>SaaS</strong>, l'accès à distance à un logiciel (messagerie en ligne par exemple).</p></details>
+            <details><summary>Quelle différence entre norme et standard ?</summary><p>La norme est élaborée par un organisme de normalisation reconnu par toutes les parties prenantes ; le standard est préconisé par un ou quelques industriels.</p></details>
           </div>
         </article>
 
-        <article class="chapter" id="droit-numerique">
-          <h2><span class="num">4.2</span>Le droit face au numérique : actifs immatériels et preuve</h2>
-          <p class="competence"><strong>Objectif :</strong> identifier les protections juridiques des actifs immatériels (logiciel, marque, nom de domaine, site, base de données) et les conditions de validité de la preuve électronique.</p>
+        <article class="chapter" id="actifs-immateriels">
+          <h2><span class="num">4.2.1</span>La protection des actifs immatériels</h2>
+          <p class="competence"><strong>Question :</strong> Dans quelle mesure le droit répond-il aux questions posées par le développement du numérique ?<br><strong>Compétences :</strong> identifier pour l'entreprise les modalités juridiques de protection de ses actifs immatériels : droit d'auteur et droits d'utilisation des services et des applications.</p>
           <div class="notions">
             <div class="notions-title">Définitions et notions importantes</div>
-            <dl><div><dt>Logiciel</dt><dd>Ensemble des programmes, procédés, règles et documentation. Protégé par le droit d'auteur s'il est original et mis en forme ; il ne peut pas être breveté.</dd></div><div><dt>Droits patrimoniaux</dt><dd>Droits d'exploitation (reproduction, distribution, adaptation), cessibles, jusqu'à 70 ans après la mort de l'auteur. Leur atteinte est une contrefaçon.</dd></div><div><dt>Droits moraux</dt><dd>Divulgation, paternité, respect de l'œuvre, retrait : perpétuels et incessibles.</dd></div><div><dt>Licence</dt><dd>Contrat entre le concédant et le licencié, qui fixe les conditions d'utilisation : propriétaire ou libre (code source disponible).</dd></div><div><dt>Marque</dt><dd>Signe distinctif déposé à l'INPI, protégé 10 ans renouvelables.</dd></div><div><dt>Base de données (art. L112-3 CPI)</dt><dd>Recueil de données organisé méthodiquement et accessible individuellement.</dd></div><div><dt>Droit sui generis</dt><dd>Droit du producteur d'une base de données qui a fait un investissement substantiel : il peut interdire l'extraction et la réutilisation pendant 15 ans.</dd></div><div><dt>Écrit électronique (art. 1366 C. civ.)</dt><dd>Il a la même force probante que l'écrit papier si l'on peut identifier son auteur (authenticité) et garantir son intégrité.</dd></div></dl>
+            <dl><div><dt>Logiciel</dt><dd>Ensemble des programmes, procédés et règles, et éventuellement de la documentation, relatifs au fonctionnement d'un ensemble de traitement de données (JO du 17 janvier 1982).</dd></div><div><dt>Propriété intellectuelle</dt><dd>Ensemble des droits exclusifs accordés sur les créations intellectuelles : droit d'auteur, droit des marques, brevets, dessins et modèles.</dd></div><div><dt>Conditions de protection du logiciel</dt><dd>Il doit être <strong>original</strong> (apport personnel de l'auteur) et <strong>mis en forme</strong> (l'idée seule n'est pas protégée). La protection naît dès la création, sans dépôt, même si le logiciel est inachevé.</dd></div><div><dt>Droits patrimoniaux</dt><dd>Droits d'exploitation : reproduction, représentation (distribution au public), adaptation. Durée : 70 ans après la mort de l'auteur. Cessibles. Leur atteinte est une contrefaçon.</dd></div><div><dt>Droits moraux</dt><dd>Divulgation, paternité, respect de l'œuvre, retrait. Sans valeur pécuniaire, perpétuels et incessibles.</dd></div><div><dt>Licence</dt><dd>Contrat par lequel le concédant autorise un licencié à utiliser le logiciel. Licences propriétaires ou libres (libre disposition du code source). Le logiciel en tant que tel n'est pas brevetable.</dd></div><div><dt>Marque</dt><dd>Signe distinctif d'une entreprise ou d'un produit. Déposée à l'INPI, elle donne un monopole d'exploitation en France pendant 10 ans renouvelables indéfiniment.</dd></div><div><dt>Nom de domaine</dt><dd>Moyen technique de localiser et d'accéder à un site. Attribué au premier qui le demande auprès d'un bureau d'enregistrement accrédité. Ce n'est pas un titre de propriété industrielle.</dd></div><div><dt>Cybersquatting / typosquatting</dt><dd>Réserver un nom de domaine sans l'exploiter pour le revendre / reprendre le nom d'un site en modifiant légèrement les caractères pour détourner les internautes.</dd></div><div><dt>Base de données (art. L112-3 CPI)</dt><dd>« Recueil de données ou d'autres éléments indépendants, disposés de manière systématique ou méthodique et individuellement accessibles. » Trois caractéristiques : un groupement, une organisation, une extraction possible.</dd></div><div><dt>Droit sui generis du producteur</dt><dd>Protège l'investissement substantiel (financier, humain, matériel) consacré à la constitution, la vérification ou la présentation d'une base : le producteur peut en interdire l'extraction ou la réutilisation substantielle pendant 15 ans.</dd></div></dl>
           </div>
-          <h3>La protection des actifs immatériels</h3>
+          <h3>Les droits de l'auteur d'un logiciel</h3>
+          <div class="grid grid-2">
+            <div class="card"><h3>Droits patrimoniaux</h3><ul><li><strong>Reproduction</strong> : fixer l'œuvre sur un support pour la communiquer.</li><li><strong>Représentation</strong> : la distribuer au public.</li><li><strong>Adaptation</strong> : traduire, modifier le logiciel.</li></ul><p>70 ans après la mort de l'auteur ; peuvent être cédés contre rémunération.</p></div>
+            <div class="card"><h3>Droits moraux</h3><ul><li><strong>Divulgation</strong> : décider quand et comment publier.</li><li><strong>Paternité</strong> : exiger la mention de son nom.</li><li><strong>Respect</strong> : s'opposer aux modifications non autorisées.</li><li><strong>Retrait</strong> : faire cesser l'exploitation en indemnisant le cocontractant.</li></ul><p>Perpétuels, transmis aux héritiers, incessibles.</p></div>
+          </div>
+          <h3>Qui gère les noms de domaine ?</h3>
+          <ul class="pills"><li>AFNIC : .fr</li><li>EURid : .eu</li><li>ICANN : coordination mondiale (.com, .net, .org)</li></ul>
+          <p>Avant de réserver, il faut vérifier que le nom n'entre pas en conflit avec une marque ou une dénomination sociale existante.</p>
+          <h3>Protéger un site internet</h3>
+          <p>Chaque élément peut être protégé isolément : images et vidéos (droit d'auteur, droit à l'image), contenus, présentation, logiciels et logos (droit d'auteur), marque (droit des marques), dessins (dessins et modèles). Le site dans son ensemble peut être protégé comme <strong>œuvre multimédia</strong> s'il est original.</p>
+          <h3>La double protection des bases de données</h3>
           <div class="table-wrap">
             <table>
-              <thead><tr><th>Actif</th><th>Protection</th><th>Durée / formalité</th></tr></thead>
+              <thead><tr><th>Protection</th><th>Ce qui est protégé</th><th>Condition</th><th>Durée</th></tr></thead>
               <tbody>
-                <tr><td><strong>Logiciel</strong></td><td>Droit d'auteur (originalité + mise en forme ; l'idée n'est pas protégée)</td><td>Dès la création, sans dépôt ; 70 ans après la mort de l'auteur</td></tr>
-                <tr><td><strong>Marque</strong></td><td>Droit des marques</td><td>Dépôt INPI, 10 ans renouvelables</td></tr>
-                <tr><td><strong>Nom de domaine</strong></td><td>« Premier arrivé, premier servi »</td><td>AFNIC (France), EURID (UE), ICANN (monde) ; cybersquatting et typosquatting illicites</td></tr>
-                <tr><td><strong>Site internet</strong></td><td>Élément par élément (droit d'auteur, droit à l'image, marque, dessins et modèles) ou comme œuvre multimédia</td><td>Selon chaque élément</td></tr>
-                <tr><td><strong>Base de données</strong></td><td>Double protection : droit d'auteur sur la structure originale + droit sui generis du producteur</td><td>70 ans / 15 ans</td></tr>
+                <tr><td><strong>Droit d'auteur</strong></td><td>La structure et certaines données</td><td>Originalité et mise en forme</td><td>70 ans</td></tr>
+                <tr><td><strong>Droit du producteur</strong> (sui generis)</td><td>L'investissement</td><td>Investissement substantiel</td><td>15 ans à partir du 1<sup>er</sup> janvier suivant l'achèvement</td></tr>
               </tbody>
             </table>
           </div>
-          <p>Les données peuvent être libres, protégées, personnelles (RGPD) ou produites par le créateur.</p>
-          <h3>La preuve électronique</h3>
-          <ul>
-            <li>La <strong>signature électronique</strong> est encadrée par le règlement européen <strong>eIDAS</strong>, à trois niveaux : simple, avancée, qualifiée (ces deux dernières font intervenir un tiers de confiance).</li>
-            <li>Un simple <strong>courriel</strong> vaut commencement de preuve par écrit.</li>
-          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Type de données</th><th>Utilisation</th><th>Exemples</th></tr></thead>
+              <tbody>
+                <tr><td>Libres de droit</td><td>Libre (domaine public)</td><td>Images libres, œuvres anciennes</td></tr>
+                <tr><td>Protégées par la propriété intellectuelle</td><td>Autorisation de l'auteur, sinon contrefaçon</td><td>Logos, illustrations, schémas, code, modèles 3D</td></tr>
+                <tr><td>À caractère personnel</td><td>Loi Informatique et Libertés, RGPD</td><td>Nom, adresse, téléphone ; données sensibles (santé, opinions, religion)</td></tr>
+                <tr><td>Produites par le créateur</td><td>Libre</td><td>Données de test</td></tr>
+              </tbody>
+            </table>
+          </div>
           <div class="cas">
-            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">L'annuaire copié par un concurrent</span></div>
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">L'annuaire des artisans copié</span></div>
             <div class="cas-body">
               <p class="cas-label">Situation</p>
-              <p>Une start-up a investi 18 mois et 150 000 € pour constituer un annuaire en ligne des artisans de sa région, avec des fiches vérifiées une à une. Un concurrent a copié automatiquement la quasi-totalité des fiches pour alimenter son propre site. Il prétend que ces informations sont publiques. Les deux entreprises ont échangé des courriels avant le litige.</p>
+              <p>ArtisanLocal a passé 18 mois à constituer un annuaire en ligne des artisans de sa région : chaque fiche a été vérifiée par téléphone, classée par métier et par ville. Un concurrent a récupéré automatiquement 90 % des fiches pour alimenter son propre site, en affirmant que ces informations sont publiques. Par ailleurs, quelqu'un a réservé le nom de domaine artisan-loca1.fr, avec un « 1 » à la place du « l ».</p>
+              <p class="cas-label">Exemple</p>
+              <div class="cas-example"><p><strong>Investissement d'ArtisanLocal</strong> — Deux salariés à temps plein pendant 18 mois : 90 000 € ; développement du site et de l'outil de classement : 30 000 € ; total : <strong>120 000 €</strong>.</p></div>
               <p class="cas-label">Questions</p>
-              <ol><li>La start-up est-elle protégée ?</li><li>Sur quel fondement peut-elle agir ?</li><li>Les courriels ont-ils une valeur de preuve ?</li></ol>
+              <ol><li>L'annuaire est-il une base de données au sens juridique ?</li><li>ArtisanLocal peut-elle s'opposer à la copie, alors que les informations sont publiques ?</li><li>Comment qualifier la réservation de artisan-loca1.fr ?</li></ol>
               <p class="cas-label">Analyse</p>
-              <ul><li>L'annuaire est une <strong>base de données</strong> : recueil organisé méthodiquement et accessible individuellement.</li><li>Même si chaque information est publique, la start-up a fait un <strong>investissement substantiel</strong> (temps, argent, vérification) : elle bénéficie du <strong>droit sui generis</strong> pendant 15 ans.</li><li>L'extraction de la quasi-totalité des fiches est donc <strong>interdite</strong> sans son autorisation.</li><li>Les courriels constituent un <strong>commencement de preuve par écrit</strong>, à compléter par d'autres éléments (constat d'huissier des fiches copiées).</li></ul>
-              <div class="cas-solution"><strong>Solution :</strong> La start-up fait constater la copie par un commissaire de justice, met en demeure le concurrent de retirer les fiches, puis agit en justice sur le fondement du droit sui generis. À l'avenir, elle prévoit des CGU qui interdisent l'extraction automatique.</div>
+              <ul><li>L'annuaire regroupe des données, organisées méthodiquement (par métier et ville) et accessibles individuellement : c'est une <strong>base de données</strong> (art. L112-3 CPI).</li><li>Les informations sont publiques, mais l'<strong>investissement substantiel</strong> (120 000 €, vérification de chaque fiche) est protégé par le <strong>droit sui generis</strong> du producteur pendant 15 ans.</li><li>L'extraction de 90 % des fiches est une extraction <strong>quantitativement substantielle</strong>, donc interdite sans autorisation.</li><li>artisan-loca1.fr reprend le nom en changeant un caractère pour détourner les internautes : c'est du <strong>typosquatting</strong>, une pratique illicite.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> ArtisanLocal fait constater la copie par un commissaire de justice, met en demeure le concurrent de retirer les fiches, puis agit en justice sur le fondement du droit du producteur. Elle dépose sa marque à l'INPI et engage une procédure pour récupérer le nom de domaine frauduleux.</div>
             </div>
           </div>
           <div class="quiz">
             <h3>Testez-vous</h3>
-            <details><summary>Un logiciel doit-il être déposé pour être protégé ?</summary><p>Non : il est protégé par le droit d'auteur dès sa création, s'il est original et mis en forme.</p></details>
-            <details><summary>À quelles conditions un écrit électronique vaut-il un écrit papier ?</summary><p>Si l'on peut identifier la personne dont il émane (authenticité) et s'il est conservé dans des conditions qui garantissent son intégrité.</p></details>
+            <details><summary>Une idée de logiciel est-elle protégée par le droit d'auteur ?</summary><p>Non : seule sa <strong>mise en forme</strong> (cahier des charges, code, maquette) est protégée, à condition d'être originale.</p></details>
             <details><summary>Combien de temps dure la protection d'une marque ?</summary><p>10 ans, renouvelables indéfiniment.</p></details>
+            <details><summary>Le droit de paternité peut-il être cédé par contrat ?</summary><p>Non : les droits moraux sont <strong>incessibles</strong> et perpétuels.</p></details>
+          </div>
+        </article>
+
+        <article class="chapter" id="protection-personnes">
+          <h2><span class="num">4.2.2</span>La protection des personnes</h2>
+          <p class="competence"><strong>Compétences :</strong> caractériser les conséquences juridiques des choix opérés par l'entreprise sur la protection des personnes et des données : données à caractère personnel, identité numérique, usage du numérique dans le travail, rôle de la CNIL.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Donnée à caractère personnel (DCP)</dt><dd>Information relative à une personne physique identifiée ou identifiable, protégée par la loi Informatique et Libertés (1978) et le RGPD.</dd></div><div><dt>RGPD</dt><dd>Règlement général sur la protection des données (règlement européen 2016/679 du 27 avril 2016), applicable depuis mai 2018.</dd></div><div><dt>Consentement</dt><dd>Accord explicite de la personne fichée, après une information loyale (pas de faux motif) et transparente.</dd></div><div><dt>Finalité du traitement</dt><dd>Objectif annoncé de la collecte ; les données ne peuvent pas servir à autre chose ni être communiquées à des tiers sans consentement.</dd></div><div><dt>CNIL</dt><dd>Commission nationale de l'informatique et des libertés, créée en 1978 (modifiée en 2004) : autorité administrative indépendante chargée de la régulation des données personnelles.</dd></div><div><dt>Autorité administrative indépendante (AAI)</dt><dd>Organisme public chargé d'une mission de régulation, qui agit au nom de l'État sans être soumis au gouvernement.</dd></div><div><dt>Identité numérique</dt><dd>Ensemble des éléments sur supports technologiques relatifs à une personne réelle, composé de traces volontaires, involontaires et héritées. À ne pas confondre avec les DCP.</dd></div><div><dt>E-réputation</dt><dd>Éléments de la renommée, en bien ou en mal, d'une personne ou d'une entreprise véhiculés en ligne. À distinguer de la notoriété (popularité).</dd></div><div><dt>Usurpation d'identité (art. 226-4-1 C. pén.)</dt><dd>Usurper l'identité d'un tiers ou utiliser des données permettant de l'identifier pour troubler sa tranquillité ou porter atteinte à son honneur : 1 an d'emprisonnement et 15 000 € d'amende.</dd></div></dl>
+          </div>
+          <h3>Les obligations du responsable de traitement</h3>
+          <div class="grid grid-2">
+            <div class="card"><h3>Loi Informatique et Libertés (1978)</h3><ul><li>Recueillir le <strong>consentement</strong></li><li>Respecter la <strong>finalité</strong> annoncée</li><li>Respecter les droits des personnes : <strong>accès</strong>, <strong>rectification</strong>, <strong>opposition</strong> (motif légitime), <strong>déréférencement</strong> par les moteurs de recherche</li><li>Assurer la <strong>sécurité</strong> des données (locaux, informatique, personnes habilitées)</li><li>Limiter la <strong>durée de conservation</strong></li></ul></div>
+            <div class="card"><h3>Nouveaux droits du RGPD</h3><ul><li><strong>Portabilité</strong> : récupérer et transférer ses données pour changer de prestataire</li><li><strong>Information</strong> en cas de piratage de ses données</li><li><strong>Action de groupe</strong> par l'intermédiaire d'une association</li><li><strong>Réparation</strong> du préjudice matériel ou moral (souvent après une faille de sécurité)</li></ul></div>
+          </div>
+          <h3>Les missions de la CNIL</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mission</th><th>Contenu</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Informer et protéger</strong></td><td>Renseigner particuliers et professionnels, recevoir les plaintes</td></tr>
+                <tr><td><strong>Accompagner</strong></td><td>Aider les organismes à se mettre en conformité</td></tr>
+                <tr><td><strong>Contrôler et sanctionner</strong></td><td>Mise en demeure (ce n'est pas une sanction), puis rappel à l'ordre, injonction avec astreinte jusqu'à 100 000 € par jour, limitation ou interdiction du traitement, suspension des flux vers un pays tiers, amende jusqu'à 10 M€ ou 2 % du chiffre d'affaires mondial, et jusqu'à 20 M€ ou 4 % pour les manquements les plus graves</td></tr>
+                <tr><td><strong>Anticiper</strong></td><td>Encadrer les innovations : objets connectés, réseaux sociaux, intelligence artificielle</td></tr>
+                <tr><td><strong>Représenter la France</strong></td><td>Élaborer des règles communes avec les autorités européennes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Les traces de l'identité numérique</h3>
+          <div class="grid grid-3">
+            <div class="card"><h3>Volontaires</h3><p>Publiées par l'internaute : publications, photos, commentaires. Le pseudonyme limite le traçage.</p></div>
+            <div class="card"><h3>Involontaires</h3><p>Laissées en naviguant : cookies, historique, adresse IP, géolocalisation, qui permettent de dresser un profil.</p></div>
+            <div class="card"><h3>Héritées</h3><p>Ce que les autres disent d'une personne : commentaires, identifications.</p></div>
+          </div>
+          <h3>La vie privée des salariés</h3>
+          <ul>
+            <li><strong>Article 9 du Code civil</strong> : « Chacun a droit au respect de sa vie privée. » La jurisprudence (arrêt Nikon, 2001) l'applique au travail.</li>
+            <li><strong>Transparence</strong> : tout dispositif de surveillance doit être porté à la connaissance du salarié (art. L1222-4 C. trav.).</li>
+            <li><strong>Proportionnalité</strong> : les atteintes aux libertés doivent être justifiées et proportionnées (art. L1121-1).</li>
+            <li><strong>Consultation</strong> des représentants du personnel (art. L2312-38).</li>
+          </ul>
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La salle de sport et ses données</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La salle de sport FitZone impose l'empreinte digitale pour entrer, conserve les données de ses anciens adhérents depuis 10 ans et envoie des offres commerciales à tous les contacts de son fichier sans leur avoir demandé leur accord. Le fichier des adhérents a été partagé par un lien public pour que le comptable puisse y accéder. Par ailleurs, le gérant a installé une caméra qui filme en permanence le poste de l'accueil, sans prévenir les salariés.</p>
+              <p class="cas-label">Exemple</p>
+              <div class="cas-example"><p><strong>Le fichier exposé</strong> — 2 300 adhérents : nom, adresse, téléphone, date de naissance, et pour certains des informations sur leur santé (blessures, contre-indications).</p></div>
+              <p class="cas-label">Questions</p>
+              <ol><li>Identifie les manquements au RGPD.</li><li>Quels risques FitZone court-elle auprès de la CNIL ?</li><li>La caméra est-elle licite ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li><strong>Empreinte digitale</strong> : donnée biométrique, sensible ; l'imposer pour entrer dans une salle de sport est disproportionné (il faut une alternative, comme un badge).</li><li><strong>10 ans de conservation</strong> : contraire à la limitation de la durée de conservation.</li><li><strong>Offres commerciales sans accord</strong> : absence de consentement et détournement de finalité.</li><li><strong>Lien public</strong> : défaut de sécurité ; c'est une violation de données, d'autant plus grave qu'elle touche des données de santé.</li><li>La CNIL peut mettre en demeure FitZone, puis prononcer une injonction, une limitation du traitement ou une amende.</li><li><strong>Caméra</strong> : surveillance permanente d'un poste, sans information des salariés : contraire aux principes de <strong>transparence</strong> et de <strong>proportionnalité</strong>.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> FitZone remplace l'empreinte par un badge, supprime les données trop anciennes, recueille le consentement avant toute prospection, supprime le lien public au profit d'un accès sécurisé et nominatif pour le comptable, informe les adhérents de la violation de données et la CNIL, et réoriente la caméra (ou la retire) après information des salariés et consultation de leurs représentants.</div>
+            </div>
+          </div>
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Une mise en demeure de la CNIL est-elle une sanction ?</summary><p>Non : c'est une demande de faire cesser un manquement. Les sanctions viennent ensuite si la réponse n'est pas satisfaisante.</p></details>
+            <details><summary>Quel droit permet de récupérer ses données pour changer de prestataire ?</summary><p>Le droit à la <strong>portabilité</strong>, créé par le RGPD.</p></details>
+            <details><summary>Un commentaire publié par un ami sur moi est-il une trace volontaire ?</summary><p>Non, c'est une trace <strong>héritée</strong>.</p></details>
+          </div>
+        </article>
+
+        <article class="chapter" id="contrats-preuve">
+          <h2><span class="num">4.2.3</span>Les contrats informatiques et la preuve</h2>
+          <p class="competence"><strong>Compétences :</strong> qualifier et analyser les clauses de contrats relatives à une vente ou à une prestation de service numérique ; caractériser la preuve électronique.</p>
+          <div class="notions">
+            <div class="notions-title">Définitions et notions importantes</div>
+            <dl><div><dt>Contrat de prestation informatique</dt><dd>Contrat par lequel un prestataire réalise un service informatique : étude, assistance à maîtrise d'ouvrage, hébergement (SaaS, IaaS, PaaS), ASP, développement, maintenance, infogérance, intégration, licence.</dd></div><div><dt>Clause de recette</dt><dd>Définit la procédure par laquelle le client accepte le livrable s'il est conforme au cahier des charges : recette provisoire puis définitive.</dd></div><div><dt>SLA (Service Level Agreement)</dt><dd>Clause qui fixe le niveau de qualité de service à atteindre (plan d'assurance qualité).</dd></div><div><dt>Clause de réversibilité</dt><dd>Organise la restitution des données et du matériel au client à la fin d'un contrat d'infogérance, pour éviter la perte de données et assurer la continuité de service.</dd></div><div><dt>Clause d'indexation</dt><dd>Fait varier le prix pendant le contrat ; en informatique, souvent selon l'indice Syntec (coût de la main-d'œuvre).</dd></div><div><dt>Contrat de vente électronique</dt><dd>Contrat conclu à distance, sans présence physique simultanée du cybervendeur et du cyberconsommateur ; le consentement n'est pas simultané.</dd></div><div><dt>CGV</dt><dd>Conditions générales de vente : droits et obligations de l'acheteur sur un site. Obligatoires en BtoC, fournies sur demande entre professionnels.</dd></div><div><dt>Double-clic (art. 1127-2 C. civ.)</dt><dd>1<sup>er</sup> clic : vérifier et corriger le récapitulatif de la commande. 2<sup>e</sup> clic : confirmer et accepter les CGV avec obligation de paiement explicite. Suivi d'un accusé de réception électronique.</dd></div><div><dt>Droit de rétractation</dt><dd>Délai de 14 jours pour renoncer à un achat à distance sans motif (porté à 14 jours et 1 an si le vendeur ne l'a pas mentionné). Exclus : produits personnalisés, contenus numériques téléchargés.</dd></div><div><dt>Écrit électronique (art. 1366 C. civ.)</dt><dd>Il a la même force probante que l'écrit papier si la personne dont il émane peut être identifiée (authenticité) et s'il est conservé de manière à garantir son intégrité.</dd></div><div><dt>Signature électronique / eIDAS</dt><dd>Procédé qui garantit l'authenticité de l'expéditeur et l'intégrité du message. Le règlement européen eIDAS définit trois niveaux : simple, avancé, qualifié.</dd></div></dl>
+          </div>
+          <h3>Les clauses d'un contrat de prestation</h3>
+          <div class="grid grid-2">
+            <div class="card"><h3>Clauses générales</h3><ul><li>Identification des parties, objet (cahier des charges en annexe)</li><li>Prix et règlement, modalités d'exécution, durée</li><li>Obligations, rupture et résiliation</li><li>Limitation de responsabilité (abusive si excessive)</li><li>Force majeure</li><li>Règlement des litiges (clause compromissoire, juridiction compétente)</li></ul></div>
+            <div class="card"><h3>Clauses spécifiques</h3><ul><li>Confidentialité</li><li>Propriété (cession des droits d'auteur au client)</li><li>Obligation de résultat ou de moyens</li><li>Assistance (hotline), veille technologique</li><li>Recette, SLA, réversibilité, exploitation (sécurité, intégrité des données)</li><li>Indexation, contenu hébergé</li></ul></div>
+          </div>
+          <h3>Les obligations des parties</h3>
+          <div class="grid grid-2">
+            <div class="card"><h3>Le prestataire</h3><ul><li><strong>Obligation générale d'information</strong> : devoir de renseignement (comprendre les besoins, expliquer prestations, calendrier, prix, risques), de conseil et d'assistance, de mise en garde</li><li>Confidentialité</li><li>Délivrance dans les délais</li><li>Réversibilité des données</li><li>Cession des droits sur ses créations</li></ul></div>
+            <div class="card"><h3>Le client</h3><ul><li><strong>Collaboration</strong> : fournir informations, documentation, accès au système</li><li><strong>Payer</strong> le prix convenu</li><li><strong>Réception</strong> (« recette ») : vérifier la conformité et approuver la livraison</li></ul></div>
+          </div>
+          <h3>La vente en ligne</h3>
+          <p>Le contrat électronique doit respecter les conditions de validité de tout contrat (consentement, capacité, contenu licite et certain). Il relève du régime des contrats à distance et comporte des risques pour l'acheteur : sécuritaires (données bancaires), fonctionnels (manque d'information), financiers (frais de retour), temporels (délais), physiques (produit dangereux).</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Étape</th><th>Obligations du cybervendeur</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Avant le contrat</strong> (prospection)</td><td>Obtenir loyalement les coordonnées et l'accord préalable ; signaler le caractère commercial ; permettre de se désabonner gratuitement ; indiquer son identité, les caractéristiques, le prix, la livraison, la garantie et le délai de rétractation ; recueillir le consentement aux cookies (sauf cookies strictement nécessaires) et à la newsletter (opt-in)</td></tr>
+                <tr><td><strong>À la formation</strong></td><td>Faire accepter les CGV ; procédure du double-clic ; accusé de réception sans délai</td></tr>
+                <tr><td><strong>À l'exécution</strong></td><td>Sécuriser le paiement ; livrer le bien convenu à la date prévue, au plus tard sous 30 jours (sinon remboursement sous 30 jours) ; respecter la rétractation (remboursement sous 14 jours) ; archiver les contrats de plus de 120 € pendant 10 ans ; le litige relève du tribunal du lieu de livraison</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>La preuve électronique</h3>
+          <p>Les niveaux <strong>avancé</strong> et <strong>qualifié</strong> de signature électronique font intervenir un <strong>tiers de confiance</strong> (prestataire de signature) et dispensent d'une expertise en cas de litige. Un simple courriel, qui ne garantit pas l'identité de l'émetteur, vaut <strong>commencement de preuve</strong> : le juge en apprécie librement la valeur.</p>
+          <div class="cas">
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le site e-commerce livré en retard</span></div>
+            <div class="cas-body">
+              <p class="cas-label">Situation</p>
+              <p>La boutique de vêtements Lin&amp;Coton commande à une agence web la création d'un site marchand pour 12 000 €, livrable le 1<sup>er</sup> octobre. Le contrat prévoit une recette et une pénalité de 100 € par jour de retard. Le site est livré le 20 octobre ; à la recette, le paiement en ligne ne fonctionne pas. L'agence n'avait jamais signalé que l'hébergement choisi par la boutique était insuffisant pour les pics de trafic. Le devis avait été accepté par simple courriel.</p>
+              <p class="cas-label">Exemple</p>
+              <div class="cas-example"><p><strong>Calcul de la pénalité</strong> — 19 jours de retard × 100 € = <strong>1 900 €</strong>.</p><p><strong>Paramétrage du site</strong> — La page de commande affiche directement « Payer » sans récapitulatif, et les CGV ne mentionnent pas le délai de rétractation.</p></div>
+              <p class="cas-label">Questions</p>
+              <ol><li>Quelles obligations l'agence n'a-t-elle pas respectées ?</li><li>Que peut faire la boutique au moment de la recette ?</li><li>Le courriel d'acceptation du devis a-t-il une valeur de preuve ?</li><li>Le site respecte-t-il les règles de la vente en ligne ?</li></ol>
+              <p class="cas-label">Analyse</p>
+              <ul><li>Retard : manquement à l'<strong>obligation de délivrance</strong> dans les délais → application de la clause pénale (1 900 €).</li><li>Absence d'alerte sur l'hébergement : manquement au <strong>devoir de conseil et de mise en garde</strong>.</li><li>À la recette, la boutique émet des <strong>réserves</strong> : le paiement ne fonctionne pas, le livrable n'est pas conforme au cahier des charges.</li><li>Le courriel vaut <strong>commencement de preuve</strong> (art. 1366 : l'identité de l'émetteur n'est pas garantie) ; le juge en appréciera la valeur.</li><li>Il manque la procédure du <strong>double-clic</strong> (art. 1127-2) et la mention du délai de rétractation de 14 jours, qui serait alors prolongé d'un an.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> La boutique signe une recette avec réserves, réclame la pénalité de 1 900 € et la correction du paiement, et exige l'ajout d'un récapitulatif de commande et de CGV complètes. Pour ses prochains contrats, elle utilise une signature électronique avancée.</div>
+            </div>
+          </div>
+          <div class="quiz">
+            <h3>Testez-vous</h3>
+            <details><summary>Quelles sont les deux conditions pour qu'un écrit électronique vaille un écrit papier ?</summary><p>L'<strong>authenticité</strong> (identification de l'auteur) et l'<strong>intégrité</strong> (document conservé sans modification).</p></details>
+            <details><summary>Un client peut-il se rétracter après avoir téléchargé une musique ?</summary><p>Non : les contenus numériques téléchargés dès la commande sont exclus du droit de rétractation.</p></details>
+            <details><summary>Quelle clause organise la restitution des données en fin d'infogérance ?</summary><p>La clause de <strong>réversibilité</strong>.</p></details>
           </div>
         </article>
 
         <article class="chapter" id="management-numerique">
           <h2><span class="num">4.3</span>L'incidence du numérique sur le management</h2>
-          <p class="competence"><strong>Objectif :</strong> expliquer le rôle du système d'information dans la prise de décision, distinguer les niveaux de décision et les modes de coordination.</p>
+          <p class="competence"><strong>Question :</strong> Quelle est l'incidence du numérique sur le management ?<br><strong>Compétences :</strong> repérer le rôle du système d'information dans le fonctionnement de l'entreprise ; identifier les conséquences du numérique sur le management et les processus de décision.</p>
           <div class="notions">
             <div class="notions-title">Définitions et notions importantes</div>
-            <dl><div><dt>Système d'information (SI)</dt><dd>Ensemble organisé de ressources techniques, humaines et organisationnelles pour collecter, stocker, traiter et diffuser l'information. À distinguer du système informatique, sa partie automatisée.</dd></div><div><dt>Décider</dt><dd>Choisir entre plusieurs options : transformer l'information en action.</dd></div><div><dt>Décision stratégique / tactique / opérationnelle</dt><dd>Stratégique : dirigeants, long terme. Tactique : cadres, moyen terme. Opérationnelle : exécutants, court terme.</dd></div><div><dt>Alignement stratégique</dt><dd>Cohérence entre le SI et la stratégie de l'entreprise : le SI devient alors un avantage concurrentiel.</dd></div><div><dt>Coordination (Mintzberg)</dt><dd>Ajustement mutuel, supervision directe, standardisation des procédés, des résultats, des qualifications ou des normes.</dd></div><div><dt>PGI (ERP)</dt><dd>Progiciel de gestion intégré : un logiciel unique qui couvre toutes les fonctions de l'entreprise avec une base de données commune.</dd></div><div><dt>Action collective</dt><dd>Coopération de plusieurs personnes autour d'un besoin collectif et d'un objectif commun.</dd></div></dl>
+            <dl><div><dt>Système d'information (SI)</dt><dd>Ensemble organisé de ressources techniques, humaines et organisationnelles qui permet de créer, collecter, stocker, traiter, modifier et diffuser des informations dans et entre des organisations (Robert Reix).</dd></div><div><dt>Système informatique</dt><dd>Partie informatisée du SI (logiciels, matériels, bases de données), dont les données peuvent être traitées automatiquement.</dd></div><div><dt>Décider</dt><dd>Faire un choix entre plusieurs solutions pour résoudre un problème ou saisir une opportunité : « transformer l'information en action » (J. Forrester).</dd></div><div><dt>Alignement stratégique</dt><dd>Démarche qui fait coïncider les objectifs du SI avec ceux de la stratégie de l'entreprise (CIGREF).</dd></div><div><dt>GIGO</dt><dd>« Garbage in, garbage out » : si les données d'entrée sont mauvaises, le résultat sera mauvais.</dd></div><div><dt>Big Data</dt><dd>Masse très importante de données issues de multiples sources, qui peut rendre la décision plus complexe, voire contre-productive.</dd></div><div><dt>Spécialisation / intégration</dt><dd>Spécialisation : concentrer une entité sur quelques compétences pour répondre vite aux demandes. Intégration : favoriser les synergies entre entités (synchroniser vente et inventaire en temps réel).</dd></div><div><dt>Processus</dt><dd>Ensemble d'activités de métiers différents, organisées en réseau, qui produisent un résultat ayant de la valeur pour le client.</dd></div><div><dt>Reengineering (Hammer et Champy, 1993)</dt><dd>Démarche qui analyse et restructure les processus créateurs de valeur pour améliorer coûts, qualité, service et rapidité.</dd></div><div><dt>PGI (ERP)</dt><dd>Progiciel de gestion intégré : ensemble de logiciels qui rassemble les données des différents processus dans une base de données unique (RH, comptabilité, relation client, logistique, production, aide à la décision).</dd></div><div><dt>Action collective</dt><dd>Activité qui répond au besoin d'un groupe partageant un objectif commun, tout en satisfaisant un intérêt individuel. Performante, elle est efficace et efficiente.</dd></div></dl>
           </div>
-          <p>L'objectif du SI est de fournir <strong>la bonne information, à la bonne personne, au bon moment</strong>, pour faciliter les décisions.</p>
+          <h3>Les trois dimensions et les quatre fonctions du SI</h3>
           <div class="grid grid-3">
-            <div class="card"><h3>Stratégique</h3><p>Dirigeants, long terme. Ex. : lancer une nouvelle offre cloud.</p></div>
-            <div class="card"><h3>Tactique</h3><p>Cadres, moyen terme. Ex. : recruter deux techniciens pour le support.</p></div>
-            <div class="card"><h3>Opérationnelle</h3><p>Exécutants, court terme. Ex. : traiter un ticket d'incident.</p></div>
+            <div class="card"><h3>Technique</h3><p>Le système informatique : ressources matérielles et immatérielles.</p></div>
+            <div class="card"><h3>Humaine</h3><p>Les utilisateurs, qui donnent du sens à l'information, soutenus par les équipes de la DSI.</p></div>
+            <div class="card"><h3>Organisationnelle</h3><p>Les processus, règles et procédures.</p></div>
           </div>
-          <p>Aligné sur la stratégie, le SI apporte <strong>flexibilité, agilité, intégration, cohérence et réactivité</strong>. Le choix du mode de coordination dépend de la complexité de l'activité ; les outils numériques (PGI, outils collaboratifs) permettent de travailler ensemble et à distance.</p>
+          <ul class="pills"><li>Collecter</li><li>Stocker</li><li>Traiter</li><li>Diffuser</li></ul>
+          <h3>Les niveaux de décision (Ansoff)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Décision</th><th>Qui ?</th><th>Horizon</th><th>Caractéristiques</th><th>Exemple</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Stratégique</strong></td><td>Dirigeants</td><td>Long terme</td><td>Complexe, risquée, engage l'avenir</td><td>Nouer un partenariat avec une autre entreprise</td></tr>
+                <tr><td><strong>Tactique</strong></td><td>Cadres</td><td>Moyen terme</td><td>Occasionnelle, risque moyen, modélisable</td><td>Lancer une campagne de communication</td></tr>
+                <tr><td><strong>Opérationnelle</strong></td><td>Exécutants</td><td>Court terme</td><td>Répétitive, automatisable</td><td>Passer une commande</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Le SI apporte <strong>flexibilité, agilité, intégration, cohérence et réactivité</strong>, et devient un avantage concurrentiel s'il est aligné sur la stratégie.</p>
+          <h3>De nouvelles organisations</h3>
+          <ul>
+            <li><strong>Réduction des niveaux hiérarchiques</strong> et travail en mode projet, en équipes autonomes.</li>
+            <li><strong>Gestion transversale par processus</strong>, améliorée par le reengineering et intégrée par le PGI.</li>
+            <li><strong>Entreprise en réseau (étendue)</strong> : externalisation des activités secondaires (logistique, maintenance) et partenariats pour co-innover avec clients et fournisseurs.</li>
+          </ul>
+          <h3>Les six mécanismes de coordination (Mintzberg)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Mécanisme</th><th>Coordination par…</th></tr></thead>
+              <tbody>
+                <tr><td>Ajustement mutuel</td><td>des échanges informels entre collaborateurs</td></tr>
+                <tr><td>Supervision directe</td><td>les ordres d'un responsable</td></tr>
+                <tr><td>Standardisation des procédés</td><td>des tâches décrites dans un manuel de procédures</td></tr>
+                <tr><td>Standardisation des résultats</td><td>des objectifs à atteindre</td></tr>
+                <tr><td>Standardisation des qualifications</td><td>les diplômes et compétences requis</td></tr>
+                <tr><td>Standardisation des normes</td><td>des règles et des valeurs communes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Plus l'activité est complexe, plus on recourt à l'ajustement mutuel. Le numérique favorise de nouvelles modalités de travail : <strong>télétravail</strong>, <strong>travail collaboratif</strong> à distance, <strong>coworking</strong> (travailleurs isolés réunis dans un même lieu).</p>
+          <h3>Les risques liés au SI</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Risque</th><th>Exemples</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Financier</strong></td><td>Coûts d'acquisition, de maintenance, d'hébergement, de formation ; baisse de productivité pendant le changement</td></tr>
+                <tr><td><strong>Opérationnel</strong></td><td>Panne, coupure de connexion ; d'où la redondance des serveurs et des bases (RAID)</td></tr>
+                <tr><td><strong>Sécurité</strong></td><td>Mots de passe faibles, hameçonnage, intrusion, rançongiciel, virus</td></tr>
+                <tr><td><strong>Social / humain</strong></td><td>Compétences insuffisantes, manque de sensibilisation, résistance au changement, contrôle excessif</td></tr>
+                <tr><td><strong>Juridique</strong></td><td>Contrat de prestation mal négocié, non-respect du RGPD, litige avec le prestataire</td></tr>
+              </tbody>
+            </table>
+          </div>
           <div class="cas">
-            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">Le grossiste qui adopte un PGI</span></div>
+            <div class="cas-head"><span class="cas-tag">Cas concret</span><span class="cas-title">La coordination chez DigiTech</span></div>
             <div class="cas-body">
               <p class="cas-label">Situation</p>
-              <p>Un grossiste en fournitures de bureau gère ses ventes, ses stocks et sa comptabilité avec trois logiciels séparés. Les commerciaux vendent parfois des produits en rupture de stock, et la direction attend la fin du mois pour connaître le chiffre d'affaires. L'entreprise installe un PGI.</p>
+              <p>DigiTech développe des solutions numériques pour des PME. Son service informatique réunit développeurs, administrateurs réseaux et chefs de projet. Certains développeurs travaillent depuis leur domicile plusieurs jours par semaine via des plateformes collaboratives et des visioconférences. Des indépendants participent aux projets depuis un espace de travail partagé près du siège. Les développeurs se parlent sur une messagerie interne pour résoudre les problèmes techniques ; le chef de projet répartit les tâches lors d'une réunion hebdomadaire ; les tests et la validation du code suivent un guide de procédures. L'entreprise vient d'adopter un PGI.</p>
+              <p class="cas-label">Exemple</p>
+              <div class="cas-example"><p><strong>Avant / après le PGI</strong> — Avant : trois logiciels séparés (ventes, stocks de licences, comptabilité), le chiffre d'affaires connu en fin de mois. Après : une base de données unique, le tableau de bord commercial mis à jour en temps réel.</p></div>
               <p class="cas-label">Questions</p>
-              <ol><li>Quels problèmes révèle l'ancien système d'information ?</li><li>Que change le PGI pour la décision et la coordination ?</li></ol>
+              <ol><li>Montre que le travail du service correspond à une action collective.</li><li>Identifie les modalités de travail et les mécanismes de coordination.</li><li>Explique l'apport du PGI pour la décision.</li><li>Repère deux risques liés au SI.</li></ol>
               <p class="cas-label">Analyse</p>
-              <ul><li>Les données sont <strong>dispersées</strong> et non synchronisées : l'information n'arrive ni au bon moment, ni à la bonne personne.</li><li>Avec une <strong>base de données unique</strong>, le commercial voit le stock en temps réel (décision opérationnelle).</li><li>Le responsable des achats ajuste les commandes chaque semaine (décision tactique) ; la direction suit le chiffre d'affaires en continu (décision stratégique).</li><li>La coordination passe d'un <strong>ajustement mutuel</strong> (appels, e-mails) à une <strong>standardisation des procédés</strong> intégrée au logiciel.</li></ul>
-              <div class="cas-solution"><strong>Solution :</strong> Le PGI rend le SI cohérent et réactif. Pour réussir, l'entreprise forme ses salariés et adapte ses processus : la technique seule ne suffit pas sans alignement sur l'organisation.</div>
+              <ul><li>Tous poursuivent un <strong>objectif commun</strong> (livrer une application performante dans les délais) tout en y trouvant un intérêt individuel : c'est une <strong>action collective</strong>.</li><li>Modalités : <strong>télétravail</strong> (développeurs à domicile), <strong>coworking</strong> (indépendants), <strong>travail collaboratif</strong>.</li><li>Coordination : messagerie → <strong>ajustement mutuel</strong> ; chef de projet → <strong>supervision directe</strong> ; guide de tests → <strong>standardisation des procédés</strong>.</li><li>Le PGI <strong>intègre</strong> les fonctions dans une base unique : l'information arrive à la bonne personne au bon moment, ce qui accélère les décisions tactiques et stratégiques.</li><li>Risques : <strong>sécurité</strong> (accès à distance des télétravailleurs) et <strong>social</strong> (résistance au changement lors de l'adoption du PGI) ; principe <strong>GIGO</strong> si les données saisies sont mauvaises.</li></ul>
+              <div class="cas-solution"><strong>Solution :</strong> DigiTech combine plusieurs mécanismes de coordination adaptés à la complexité de chaque tâche. Pour réussir le PGI, elle forme ses salariés, sécurise les accès distants (VPN, authentification forte) et vérifie la qualité des données migrées.</div>
             </div>
           </div>
           <div class="quiz">
             <h3>Testez-vous</h3>
-            <details><summary>Quelle différence entre système d'information et système informatique ?</summary><p>Le système informatique est la partie technique et automatisée du SI, qui comprend aussi les personnes et les procédures.</p></details>
-            <details><summary>Cite trois modes de coordination selon Mintzberg.</summary><p>Ajustement mutuel, supervision directe, standardisation (des procédés, des résultats, des qualifications ou des normes).</p></details>
+            <details><summary>Quelle fonction n'appartient pas au SI : collecter, stocker, vendre, diffuser ?</summary><p><strong>Vendre</strong>.</p></details>
+            <details><summary>Que signifie l'alignement stratégique ?</summary><p>Adapter les objectifs du SI à la stratégie de l'entreprise.</p></details>
+            <details><summary>Selon Mintzberg, comment s'appelle la coordination par discussions informelles ?</summary><p>L'<strong>ajustement mutuel</strong>.</p></details>
           </div>
         </article>
 
         <article class="chapter" id="conclusion">
           <h2>À retenir</h2>
           <div class="callout">
-            <div class="callout-title">Conclusion du thème</div>
-            <p>Le numérique change la manière de produire, d'échanger et de se coordonner. L'entreprise doit en saisir les opportunités, protéger ses actifs immatériels, sécuriser ses preuves et adapter son management, afin de rester compétitive et de respecter le droit.</p>
+            <div class="callout-title">L'essentiel du thème</div>
+            <p>Le numérique crée des plateformes multifaces qui reposent sur l'effet de réseau, de nouveaux modèles économiques (commission, abonnement, économie collaborative) et des services à la demande (cloud). Le droit y répond en protégeant les actifs immatériels (droit d'auteur, marques, bases de données), les personnes (RGPD, CNIL, vie privée des salariés) et les échanges (contrats informatiques, vente en ligne, preuve électronique). Enfin, le système d'information devient un outil de décision et un avantage concurrentiel s'il est aligné sur la stratégie, mais il comporte des risques à maîtriser.</p>
           </div>
         </article>
 
@@ -192,6 +385,7 @@
     <div class="container">
       <span>Fiches de révision CEJM / CEJMA — BTS SIO</span>
       <span><a href="../glossaire.html">Glossaire</a> · <a href="#contenu">Haut de page ↑</a></span>
+      <p class="thanks">Ce site a été possible grâce au travail remarquable de <strong>Raphael Coantin</strong>, merci à lui d'avoir partagé tous ses fichiers. Donnez-lui de l'amour et du bonheur&nbsp;!</p>
     </div>
   </footer>
 </body>

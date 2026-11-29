@@ -13,7 +13,8 @@ Site-CEJM-CEJMA/
 │   ├── cejm-theme-1.html      Thème 1 : l'entreprise dans son environnement
 │   ├── cejm-theme-3.html      Thème 3 : l'organisation de l'activité
 │   ├── cejm-theme-4.html      Thème 4 : l'impact du numérique
-│   └── cejm-theme-5.html      Thème 5 : les mutations du travail
+│   ├── cejm-theme-5.html      Thème 5 : les mutations du travail
+│   └── cejm-methodes.html     Méthodes de l'épreuve E4
 ├── CEJMA/
 │   ├── cejma.html             Sommaire des 18 chapitres
 │   ├── patrimoine.html        Ch. 1 à 4  : acteurs, patrimoine, ITAM
