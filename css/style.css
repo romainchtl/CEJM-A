@@ -362,3 +362,12 @@ section { padding-bottom: 1rem; }
   color: var(--text);
   font-size: .92rem;
 }
+
+/* ---------- Cartes de thème (sommaire CEJM) ---------- */
+.theme-card { display: flex; flex-direction: column; gap: .4rem; }
+.theme-card .num { align-self: flex-start; }
+.theme-card h3 a { color: var(--text); text-decoration: none; }
+.theme-card h3 a:hover { color: var(--accent); }
+.theme-card ul { margin: .25rem 0 .5rem; }
+.theme-card .card-go { margin-top: auto; font-weight: 600; color: var(--accent); font-size: .95rem; text-decoration: none; }
+.theme-card .card-go:hover { text-decoration: underline; }
