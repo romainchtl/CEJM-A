@@ -632,3 +632,66 @@ a.card.is-revised { border-color: var(--cejma); }
   .qz-self .qz-btn { flex: 1 1 0; width: auto; }
 }
 @media print { .qz-setup, .qz-run { display: none; } }
+
+/* ---------- Rubrique Méthodes ---------- */
+.theme-methodes .eyebrow { color: var(--accent); background: var(--accent-soft); }
+.theme-methodes .num { background: var(--accent-soft); color: var(--accent); }
+.tag-methodes { background: var(--accent-soft); color: var(--accent); }
+.gloss-filters { flex-wrap: wrap; }
+
+/* Schéma de décision */
+.decision { display: grid; gap: .75rem; margin: 1rem 0 1.25rem; }
+.decision-step {
+  display: flex; gap: .9rem; align-items: flex-start; min-width: 0;
+  padding: .9rem 1rem; border-radius: 12px; border: 1px solid var(--border); background: var(--bg);
+}
+.decision-step > div { min-width: 0; }
+.decision-n {
+  flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--cejm); color: var(--surface); font-weight: 700;
+}
+.decision-q { margin: .2rem 0 .5rem; font-weight: 600; }
+.decision-step p:last-child { margin-bottom: 0; }
+.decision-yes, .decision-no { margin: .3rem 0 0; font-size: .95rem; display: flex; gap: .5rem; align-items: baseline; }
+.decision-yes span, .decision-no span {
+  flex: none; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+  padding: .15rem .5rem; border-radius: 999px;
+}
+.decision-yes span { background: var(--cejm-soft); color: var(--cejm); }
+.decision-no span { background: var(--accent-soft); color: var(--accent); }
+
+.regime-grid { margin: 0 0 1.25rem; }
+.regime { display: flex; flex-direction: column; gap: .35rem; padding: 1rem 1.1rem; }
+.regime h4 { margin: 0; font-family: var(--font-title); font-size: 1.08rem; }
+.regime p { margin: 0; font-size: .93rem; }
+.regime-tag { align-self: flex-start; font-size: .75rem; font-weight: 700; padding: .2rem .55rem; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+
+/* Pyramide des normes */
+.pyramid { list-style: none; padding: 0; margin: 1rem 0 1.5rem; display: grid; gap: .35rem; justify-items: center; counter-reset: pyr; }
+.pyramid li {
+  counter-increment: pyr; box-sizing: border-box;
+  padding: .55rem .9rem; border-radius: 8px; text-align: center; font-size: .93rem;
+  background: var(--cejm-soft); border: 1px solid var(--border); overflow-wrap: anywhere;
+}
+.pyramid li:nth-child(1) { width: 52%; background: var(--cejm); color: var(--surface); border-color: var(--cejm); }
+.pyramid li:nth-child(2) { width: 60%; }
+.pyramid li:nth-child(3) { width: 68%; }
+.pyramid li:nth-child(4) { width: 76%; }
+.pyramid li:nth-child(5) { width: 84%; }
+.pyramid li:nth-child(6) { width: 92%; }
+.pyramid li:nth-child(7) { width: 100%; background: var(--cejma-soft); }
+@media (max-width: 560px) { .pyramid li { width: 100% !important; text-align: left; } }
+
+/* Étapes en ligne */
+.steps-line { list-style: none; padding: 0; margin: 1rem 0 1.5rem; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); counter-reset: st; }
+.steps-line li {
+  counter-increment: st; position: relative; display: flex; flex-direction: column; gap: .3rem;
+  padding: .9rem 1rem .9rem 3rem; border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
+}
+.steps-line li::before {
+  content: counter(st); position: absolute; left: .9rem; top: .85rem;
+  width: 1.5rem; height: 1.5rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: #fff; font-weight: 700; font-size: .85rem;
+}
+.steps-line span { font-size: .92rem; color: var(--muted); }
+.chapter .steps-line li { background: var(--bg); }

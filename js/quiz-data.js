@@ -22,11 +22,6 @@ window.QUIZ_BANK = {
 "label": "Thème 5 — Les mutations du travail"
 },
 {
-"id": "meth",
-"subject": "CEJM",
-"label": "Méthodes de l'épreuve"
-},
-{
 "id": "patri",
 "subject": "CEJMA",
 "label": "Patrimoine informatique"
@@ -55,6 +50,26 @@ window.QUIZ_BANK = {
 "id": "id",
 "subject": "CEJMA",
 "label": "Identité numérique"
+},
+{
+"id": "epreuve",
+"subject": "Méthodes",
+"label": "L'épreuve E4 et le paragraphe PEI"
+},
+{
+"id": "raisonnement",
+"subject": "Méthodes",
+"label": "Le raisonnement juridique"
+},
+{
+"id": "responsabilites",
+"subject": "Méthodes",
+"label": "L'analyse des responsabilités"
+},
+{
+"id": "droit",
+"subject": "Méthodes",
+"label": "Fiche notionnelle en droit"
 }
 ],
 "chapters": {
@@ -142,26 +157,6 @@ window.QUIZ_BANK = {
 "theme": "t5",
 "num": "5.3",
 "title": "L'impact des mutations du travail sur l'emploi et les conditions de travail"
-},
-"CEJM/cejm-methodes.html#epreuve": {
-"theme": "meth",
-"num": "E4",
-"title": "L'épreuve E4 et la démarche"
-},
-"CEJM/cejm-methodes.html#pei": {
-"theme": "meth",
-"num": "§",
-"title": "Le paragraphe PEI et les verbes des consignes"
-},
-"CEJM/cejm-methodes.html#raisonnement": {
-"theme": "meth",
-"num": "⚖",
-"title": "Le raisonnement juridique"
-},
-"CEJM/cejm-methodes.html#notions-droit": {
-"theme": "meth",
-"num": "§§",
-"title": "Fiche notionnelle en droit"
 },
 "CEJMA/patrimoine.html#introduction": {
 "theme": "patri",
@@ -262,6 +257,61 @@ window.QUIZ_BANK = {
 "theme": "id",
 "num": "18",
 "title": "L'e-réputation des organisations et son contrôle"
+},
+"Methodes/epreuve.html#epreuve": {
+"theme": "epreuve",
+"num": "E4",
+"title": "L'épreuve E4 et la démarche"
+},
+"Methodes/epreuve.html#pei": {
+"theme": "epreuve",
+"num": "§",
+"title": "Le paragraphe PEI et les verbes des consignes"
+},
+"Methodes/raisonnement-juridique.html#presentation": {
+"theme": "raisonnement",
+"num": "1–4",
+"title": "Présenter le litige"
+},
+"Methodes/raisonnement-juridique.html#argumentation": {
+"theme": "raisonnement",
+"num": "5–7",
+"title": "Argumenter : majeure, mineure, conclusion"
+},
+"Methodes/analyse-responsabilites.html#conditions": {
+"theme": "responsabilites",
+"num": "1",
+"title": "Les conditions de la responsabilité"
+},
+"Methodes/analyse-responsabilites.html#regimes": {
+"theme": "responsabilites",
+"num": "2",
+"title": "Choisir le régime de responsabilité"
+},
+"Methodes/analyse-responsabilites.html#exoneration": {
+"theme": "responsabilites",
+"num": "3",
+"title": "Les causes d'exonération"
+},
+"Methodes/notions-droit.html#normes": {
+"theme": "droit",
+"num": "1",
+"title": "Les règles de droit et leurs auteurs"
+},
+"Methodes/notions-droit.html#vocabulaire": {
+"theme": "droit",
+"num": "2",
+"title": "Le vocabulaire juridique"
+},
+"Methodes/notions-droit.html#europe": {
+"theme": "droit",
+"num": "3",
+"title": "Union européenne et Conseil de l'Europe"
+},
+"Methodes/notions-droit.html#juridictions": {
+"theme": "droit",
+"num": "4",
+"title": "L'organisation juridictionnelle"
 }
 },
 "defs": [
@@ -1241,126 +1291,6 @@ window.QUIZ_BANK = {
 "d": "Chaque salarié compare le ratio rétribution / contribution au sien de ses collègues : égalité (satisfaction), sur-équité (il s'investit davantage), sous-équité (démotivation, absentéisme, non-coopération)."
 },
 {
-"c": "CEJM/cejm-methodes.html#epreuve",
-"t": "Épreuve E4",
-"d": "Culture économique, juridique et managériale pour l'informatique (CEJMI) : écrit de 4 heures, coefficient 3 (arrêté du 15 février 2018). Elle éclaire les problématiques rencontrées par des prestataires de services informatiques."
-},
-{
-"c": "CEJM/cejm-methodes.html#epreuve",
-"t": "Le sujet",
-"d": "Un dossier d'une dizaine de pages : un contexte de prestation informatique, plusieurs missions avec des questions formulées par des verbes de compétence, et une base documentaire. Aucun matériel autorisé."
-},
-{
-"c": "CEJM/cejm-methodes.html#epreuve",
-"t": "Rattrapage",
-"d": "Oral : 20 minutes de préparation, 10 minutes d'exposé, 10 minutes d'interrogation, sur un sujet de 2 pages (contexte, une question de droit, d'économie et de management, 2 annexes)."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Méthode PEI (ou AEI)",
-"d": "<strong>P</strong>résenter (ou <strong>A</strong>ffirmer) l'idée en citant et en définissant une notion du cours ; <strong>E</strong>xpliquer (mécanismes, causes, effets, typologies, nuances) ; <strong>I</strong>llustrer par un exemple tiré du contexte ou des documents, chiffres à l'appui."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Questions de lecture",
-"d": "<strong>Citer, repérer, relever, classer</strong> : énumérer les éléments du contexte de manière structurée. <strong>Identifier, qualifier, décrire</strong> : reconnaître un élément et le reformuler avec le vocabulaire du cours. <strong>Caractériser</strong> : préciser les caractères et propriétés."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Questions de compréhension",
-"d": "<strong>Expliquer, commenter, interpréter, présenter</strong> : montrer qu'on maîtrise le sens, restituer les notions en paragraphes structurés."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Questions d'argumentation",
-"d": "<strong>Démontrer, justifier, évaluer, déterminer</strong> : raisonner et prouver avec méthode. <strong>Analyser</strong> : avantages, causes, conséquences, enjeux. <strong>Comparer</strong> : similitudes et différences ; <strong>distinguer</strong> : différences. <strong>Proposer</strong> : apporter des solutions et les défendre."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Finalité / objectif / valeur / fonction",
-"d": "Raison d'être, non quantifiable / but précis et chiffrable / qualité de ce qui produit l'effet souhaité / rôle."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Causes / facteurs / effets",
-"d": "Ce qui explique l'apparition d'un phénomène / ce qui rend un résultat plus probable / résultats concrets, conséquences, incidences."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Enjeux / limites / contraintes / critères",
-"d": "Ce qu'on a à gagner ou à perdre / aspects négatifs, risques / exigences et obligations / indices pour faire un choix."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Évolution / mutation / indicateur",
-"d": "Tendance, transformations successives / modification fondamentale / outil chiffré qui mesure (un taux)."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"t": "Contexte / environnement / conjoncture",
-"d": "Circonstances d'une situation / milieu dans lequel évolue une organisation / état mesurable de l'économie à un moment donné."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Qualification juridique des parties",
-"d": "Présenter les personnes (nom, statut : personne physique ou morale, employeur, salarié, prestataire, client…) et le lien qui les unit (contrat de travail, de prestation, pourparlers…)."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Qualification juridique des faits",
-"d": "Retenir les seuls faits utiles, dans l'ordre chronologique, avec les preuves et les dommages (corporels, matériels, moraux)."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Prétentions",
-"d": "Ce que réclame le demandeur (dommages-intérêts, exécution, annulation) et ce que veut le défendeur (exonération)."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Problème de droit",
-"d": "Question précise et générale, sans le nom des parties (étape facultative)."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Majeure",
-"d": "Les règles de droit applicables, toujours avec leur source : « Selon l'article… », « Dans l'arrêt de la Cour de cassation du…, le juge a retenu que… »."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Mineure",
-"d": "L'application de la règle aux faits ; elle commence par « En l'espèce, … »."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"t": "Conclusion",
-"d": "Commence par « Donc » : la demande est-elle fondée, que peut obtenir la partie, devant quel tribunal et par quelle action ?"
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"t": "Hiérarchie des normes",
-"d": "Les normes inférieures respectent les normes supérieures (pyramide de Kelsen). Complémentarité : les normes inférieures précisent et adaptent les normes supérieures."
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"t": "Légal / licite",
-"d": "Légal : conforme à la loi votée par le Parlement. Licite : autorisé par le droit ; une clause est illicite si la loi l'interdit, abusive si elle crée un déséquilibre entre les parties."
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"t": "Union européenne / Conseil de l'Europe",
-"d": "L'UE (27 États) a reçu des compétences économiques et politiques ; elle agit par traités, règlements et directives. Le Conseil de l'Europe (1949, 46 États) protège les droits de l'homme, notamment par la Convention européenne des droits de l'homme."
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"t": "Action civile / action publique",
-"d": "L'action civile est menée par le demandeur pour réparer un préjudice (dommages-intérêts). L'action publique est conduite par le procureur au nom de la société pour punir l'auteur d'une infraction."
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"t": "Vocabulaire",
-"d": "L'article <em>énonce, précise, dispose</em> que… ; la clause <em>stipule</em>… ; le jugement <em>ordonne, condamne, prononce</em>… ; l'entreprise <em>est en droit de</em> demander réparation."
-},
-{
 "c": "CEJMA/patrimoine.html#introduction",
 "t": "CEJMA",
 "d": "Culture économique, juridique et managériale appliquée : l'étude du droit, de l'économie et du management à travers des situations informatiques."
@@ -1884,6 +1814,386 @@ window.QUIZ_BANK = {
 "c": "CEJMA/identite-numerique.html#e-reputation",
 "t": "Effet Streisand",
 "d": "Phénomène par lequel une tentative de faire disparaître une information lui donne au contraire beaucoup plus de visibilité."
+},
+{
+"c": "Methodes/epreuve.html#epreuve",
+"t": "Épreuve E4",
+"d": "Culture économique, juridique et managériale pour l'informatique (CEJMI) : écrit de 4 heures, coefficient 3 (arrêté du 15 février 2018). Elle éclaire les problématiques rencontrées par des prestataires de services informatiques."
+},
+{
+"c": "Methodes/epreuve.html#epreuve",
+"t": "Le sujet",
+"d": "Un dossier d'une dizaine de pages : un contexte de prestation informatique, plusieurs missions avec des questions formulées par des verbes de compétence, et une base documentaire. Aucun matériel autorisé."
+},
+{
+"c": "Methodes/epreuve.html#epreuve",
+"t": "Rattrapage",
+"d": "Oral : 20 minutes de préparation, 10 minutes d'exposé, 10 minutes d'interrogation, sur un sujet de 2 pages (contexte, une question de droit, d'économie et de management, 2 annexes)."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Méthode PEI (ou AEI)",
+"d": "<strong>P</strong>résenter (ou <strong>A</strong>ffirmer) l'idée en citant et en définissant une notion du cours ; <strong>E</strong>xpliquer (mécanismes, causes, effets, typologies, nuances) ; <strong>I</strong>llustrer par un exemple tiré du contexte ou des documents, chiffres à l'appui."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Questions de lecture",
+"d": "<strong>Citer, repérer, relever, classer</strong> : énumérer les éléments du contexte de manière structurée. <strong>Identifier, qualifier, décrire</strong> : reconnaître un élément et le reformuler avec le vocabulaire du cours. <strong>Caractériser</strong> : préciser les caractères et propriétés."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Questions de compréhension",
+"d": "<strong>Expliquer, commenter, interpréter, présenter</strong> : montrer qu'on maîtrise le sens, restituer les notions en paragraphes structurés."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Questions d'argumentation",
+"d": "<strong>Démontrer, justifier, évaluer, déterminer</strong> : raisonner et prouver avec méthode. <strong>Analyser</strong> : avantages, causes, conséquences, enjeux. <strong>Comparer</strong> : similitudes et différences ; <strong>distinguer</strong> : différences. <strong>Proposer</strong> : apporter des solutions et les défendre."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Finalité / objectif / valeur / fonction",
+"d": "Raison d'être, non quantifiable / but précis et chiffrable / qualité de ce qui produit l'effet souhaité / rôle."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Causes / facteurs / effets",
+"d": "Ce qui explique l'apparition d'un phénomène / ce qui rend un résultat plus probable / résultats concrets, conséquences, incidences."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Enjeux / limites / contraintes / critères",
+"d": "Ce qu'on a à gagner ou à perdre / aspects négatifs, risques / exigences et obligations / indices pour faire un choix."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Évolution / mutation / indicateur",
+"d": "Tendance, transformations successives / modification fondamentale / outil chiffré qui mesure (un taux)."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"t": "Contexte / environnement / conjoncture",
+"d": "Circonstances d'une situation / milieu dans lequel évolue une organisation / état mesurable de l'économie à un moment donné."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Raisonnement juridique",
+"d": "Méthode en sept étapes pour résoudre un cas pratique de droit : on présente d'abord le litige (étapes 1 à 4), puis on argumente comme un avocat dans une plaidoirie (étapes 5 à 7)."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Qualification juridique des parties",
+"d": "Présenter les personnes impliquées dans le litige avec le vocabulaire du droit : leur nom ou dénomination, leur statut (personne physique ou morale, commerçant, employeur, salarié, prestataire, éditeur, contrefacteur, victime…) et le lien qui les unit (contrat de travail, de prestation, d'hébergement, pourparlers, contrefaçon, intrusion dans un système de données…)."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Qualification juridique des faits",
+"d": "Ne retenir que les faits utiles, dans l'ordre chronologique avec les dates importantes, en précisant les preuves et les dommages (corporels, matériels, moraux, écologiques, perte de chance…)."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Demandeur / défendeur",
+"d": "Le demandeur est la partie qui réclame des droits et engage l'action. Le défendeur est la partie appelée à se défendre."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Prétentions des parties",
+"d": "Ce que chaque partie souhaite obtenir : une indemnisation sous forme de dommages-intérêts, l'exécution ou l'annulation du contrat, ou au contraire l'exonération de sa responsabilité."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Problème de droit",
+"d": "Question à laquelle le candidat va répondre. Elle doit être précise (elle s'appuie sur la situation) et générale (elle vaut pour tous les cas similaires, donc sans le nom des parties). Cette étape est facultative."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"t": "Personne morale de droit privé",
+"d": "Groupement (société, association) doté de la personnalité juridique : il a des droits et des obligations, peut contracter et agir en justice."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Syllogisme juridique",
+"d": "Raisonnement en trois temps : une règle générale (la majeure), appliquée à une situation particulière (la mineure), donne une solution (la conclusion). On l'appelle aussi argumentation juridique ou plaidoirie."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Majeure",
+"d": "Les règles de droit applicables, reformulées et expliquées, toujours avec leur source : « Selon l'article … du Code … », « Dans l'arrêt de la Cour de cassation du …, le juge a retenu que … »."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Mineure",
+"d": "L'application de la règle aux faits : on montre, condition par condition, si la situation est conforme ou non à la règle. Elle commence par « En l'espèce, … »."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Conclusion",
+"d": "Elle commence par « Donc » : la demande est-elle légitime, la partie peut-elle obtenir ce qu'elle réclame ? On précise le tribunal compétent et le nom de l'action."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Source du droit",
+"d": "Texte ou décision d'où vient la règle : article de code, loi, règlement européen, arrêt de jurisprudence, clause du contrat. Il faut toujours la citer."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Action en justice",
+"d": "Démarche pour faire valoir un droit devant un tribunal : action en responsabilité civile, plainte devant le tribunal correctionnel, action en contrefaçon…"
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"t": "Bonne foi",
+"d": "Obligation de loyauté entre les parties, pendant les négociations, la formation et l'exécution du contrat (art. 1104 et 1112 du Code civil)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Responsabilité civile",
+"d": "Obligation de réparer le dommage causé à autrui, le plus souvent par le versement de dommages-intérêts."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Régime juridique",
+"d": "Ensemble des règles de droit et des dispositions qui s'appliquent à une situation, une personne, un bien ou une activité. Qualifier les parties et les faits permet de trouver le bon régime de responsabilité."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Dommage",
+"d": "Atteinte subie par la victime : corporelle, matérielle, morale, écologique ou perte de chance. Il doit être certain, direct et personnel."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Fait générateur",
+"d": "Événement à l'origine du dommage : une faute, l'inexécution d'un contrat, le fait d'un salarié, un produit défectueux…"
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Lien de causalité",
+"d": "Relation de cause à effet entre le fait générateur et le dommage. Sans ce lien, pas de responsabilité."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Tiers",
+"d": "Personne autre que l'auteur du dommage. On ne peut pas être responsable envers soi-même."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Infraction",
+"d": "Comportement puni par la loi pénale. Il réunit trois éléments : l'élément légal (un texte de droit pénal), l'élément matériel (un fait) et l'élément moral (l'auteur a conscience de commettre l'infraction)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"t": "Cumul des responsabilités",
+"d": "Un même fait peut engager à la fois la responsabilité civile (réparer le dommage de la victime) et la responsabilité pénale (être puni pour l'infraction)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Responsabilité contractuelle",
+"d": "Responsabilité d'une partie qui n'exécute pas, ou exécute mal, ses obligations contractuelles (art. 1231-1 du Code civil). On recherche alors les clauses du contrat qui limitent ou excluent la responsabilité."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Responsabilité extracontractuelle",
+"d": "Responsabilité en dehors de tout contrat, aussi appelée délictuelle. Elle couvre le fait personnel, le fait d'autrui et le fait des produits défectueux."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Responsabilité du fait personnel",
+"d": "Chacun répond du dommage causé par sa faute (art. 1240), par sa négligence ou son imprudence (art. 1241 du Code civil)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Responsabilité du fait d'autrui",
+"d": "Le commettant (l'employeur) répond du dommage causé par son préposé (le salarié) dans le cadre de son activité professionnelle (art. 1242, al. 5 du Code civil)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Responsabilité du fait des produits défectueux",
+"d": "Le producteur répond du dommage causé par un défaut de son produit ou par l'insuffisance des mises en garde sur son utilisation (art. 1245 et suivants du Code civil)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Accident du travail",
+"d": "Accident survenu par le fait ou à l'occasion du travail. Si un salarié subit un dommage corporel pendant l'exécution de son contrat de travail, ce régime s'applique (art. L411-1 du Code de la Sécurité sociale) : la Sécurité sociale indemnise le salarié."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"t": "Exécution forcée",
+"d": "Conséquence possible de la mise en cause contractuelle : le juge peut obliger la partie défaillante à exécuter son obligation, en plus ou à la place des dommages-intérêts."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"t": "Exonération",
+"d": "Fait d'échapper, en tout ou en partie, à sa responsabilité. Pour tous les régimes, l'auteur peut invoquer une cause étrangère."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"t": "Cause étrangère",
+"d": "Événement qui ne vient pas de l'auteur du dommage : la force majeure, le fait d'un tiers ou la faute de la victime."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"t": "Force majeure",
+"d": "Événement extérieur, imprévisible et irrésistible : les trois conditions sont cumulatives. Exemple : une inondation exceptionnelle qui détruit une salle serveurs."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"t": "Fait d'un tiers",
+"d": "Le dommage est dû à une autre personne que l'auteur poursuivi, par exemple un pirate informatique, si cette intervention présente les caractères de la force majeure."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"t": "Faute de la victime",
+"d": "La victime a contribué à son propre dommage (elle n'a pas suivi les consignes, a désactivé une protection…). Elle peut réduire ou supprimer l'indemnisation."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"t": "Clause limitative de responsabilité",
+"d": "Clause d'un contrat qui plafonne l'indemnisation ou exclut certains dommages. Elle ne joue pas en cas de faute lourde ou dolosive, ni si elle vide l'obligation essentielle de sa substance."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Hiérarchie des normes",
+"d": "Principe selon lequel les normes inférieures doivent respecter les normes supérieures. On la représente par la pyramide de Kelsen."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Complémentarité des normes",
+"d": "Les normes inférieures précisent les normes supérieures et les adaptent à un public déterminé (un décret précise une loi, une convention collective adapte le Code du travail à une branche)."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Bloc de constitutionnalité",
+"d": "La Constitution de 1958, qui fonde la Ve République, avec la Déclaration des droits de l'homme et du citoyen du 26 août 1789 et la Charte de l'environnement de 2004."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Règlement / directive européens",
+"d": "Le règlement s'applique directement dans tous les États membres (ex. : le RGPD). La directive fixe un objectif que chaque État doit transposer dans son droit."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Loi / ordonnance",
+"d": "La loi est votée par le Parlement (pouvoir législatif). L'ordonnance est prise par le Gouvernement dans le domaine de la loi, avec l'accord du Parlement."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Jurisprudence",
+"d": "Principes issus des décisions des juges (juridictions, tribunaux), qui précisent l'interprétation des textes."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Règlement national",
+"d": "Texte du pouvoir exécutif : décret pris en Conseil des ministres, arrêté ministériel, préfectoral ou municipal."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"t": "Droit négocié",
+"d": "Règles négociées : conventions collectives et accords d'entreprise par les partenaires sociaux, contrats par les cocontractants."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Légal / illégal",
+"d": "Légal : conforme à la loi votée par le Parlement. Illégal : contraire à la loi. La légalité est le caractère de ce qui est légal."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Licite / illicite",
+"d": "Licite : autorisé, permis par le droit en général (lois, règlements, jurisprudence…). Une clause est illicite lorsqu'elle est interdite par la loi. La licéité est le caractère de ce qui est licite."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Clause abusive",
+"d": "Clause qui crée un déséquilibre significatif entre les droits et les obligations des parties au contrat. Elle est réputée non écrite."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Énoncer, préciser, disposer",
+"d": "Verbes pour citer un texte : « L'article 1112 du Code civil dispose que… »."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Stipuler",
+"d": "Verbe réservé au contrat : « La clause 7 du contrat stipule que… »."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Ordonner, condamner, prononcer",
+"d": "Verbes pour une décision de justice : « Le jugement condamne la société à… », « l'arrêt prononce la nullité… »."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Être en droit de",
+"d": "Formule pour exprimer un droit d'une partie : « L'entreprise est en droit de demander réparation pour… », « a de bonnes raisons de… »."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"t": "Mort numérique",
+"d": "Sort des données d'une personne après son décès. L'article 63 de la loi pour une République numérique du 7 octobre 2016 permet à chacun de donner des directives sur ses données après sa mort."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"t": "Union européenne (UE)",
+"d": "Organisation de 27 États membres qui lui ont transféré des compétences économiques et politiques. Sa vocation : maintenir la paix et favoriser le progrès économique et social. Ses outils : traités, règlements, directives."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"t": "Conseil européen",
+"d": "Réunit les chefs d'État et de gouvernement de l'UE ; il fixe les grandes orientations politiques."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"t": "Commission européenne",
+"d": "27 commissaires, un par État ; elle propose les lois européennes et veille à leur application."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"t": "Conseil de l'UE et Parlement européen",
+"d": "Ils adoptent ensemble les lois européennes en codécision : le Conseil de l'UE réunit les ministres des 27 États, le Parlement européen les députés élus par les citoyens (720 depuis 2024)."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"t": "Conseil de l'Europe",
+"d": "Organisation créée en 1949, qui compte 46 États (dont les 27 de l'UE). Sa vocation : protéger les droits de l'homme, la démocratie et la primauté du droit. Son outil : les traités."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"t": "Convention européenne des droits de l'homme",
+"d": "Premier traité du Conseil de l'Europe (1950). Son respect est contrôlé par la Cour européenne des droits de l'homme, à Strasbourg."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Ordre judiciaire",
+"d": "Juridictions qui tranchent les litiges entre personnes privées (juridictions civiles) et qui sanctionnent les auteurs d'infractions (juridictions pénales)."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Ordre administratif",
+"d": "Juridictions qui tranchent les litiges avec une personne publique : tribunal administratif, cour administrative d'appel, Conseil d'État."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Jugement / arrêt",
+"d": "Un jugement est rendu par un tribunal de premier degré ; un arrêt par une cour (cour d'appel, Cour de cassation)."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Appel",
+"d": "Voie de recours devant la cour d'appel, qui réexamine toute l'affaire. Elle rend un arrêt confirmatif ou infirmatif. Possible si le litige dépasse 5 000 €."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Pourvoi en cassation",
+"d": "Recours devant la Cour de cassation, qui vérifie que les règles de droit ont été bien appliquées, sans rejuger les faits. Elle rend un arrêt de rejet ou un arrêt de cassation avec renvoi devant une autre cour d'appel."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Action civile",
+"d": "Menée par le demandeur pour obtenir la réparation d'un préjudice individuel : dommages-intérêts, exécution d'une obligation."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"t": "Action publique",
+"d": "Menée au nom de la société par le procureur (et non par la victime) pour punir et prévenir les infractions : sanctions pénales."
 }
 ],
 "qs": [
@@ -2131,36 +2441,6 @@ window.QUIZ_BANK = {
 "c": "CEJM/cejm-theme-5.html#mutations",
 "q": "Que se passe-t-il en situation de sous-équité selon Adams ?",
 "a": "Le salarié ressent une injustice : il exige plus, se démotive (absentéisme, efforts limités) ou coopère moins."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"q": "Que faut-il faire face au verbe « Caractériser » ?",
-"a": "Présenter l'élément en précisant ses caractères, ses propriétés et ses particularités."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"q": "Quelle différence entre comparer et distinguer ?",
-"a": "Comparer : mettre en évidence similitudes et différences. Distinguer : seulement les différences."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"q": "Par quelle expression commence la mineure ?",
-"a": "« En l'espèce, … »."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"q": "Le problème de droit doit-il citer le nom des parties ?",
-"a": "Non : il doit être général pour s'appliquer à tous les cas similaires."
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"q": "Une directive européenne est-elle supérieure à une loi française ?",
-"a": "Oui : le droit de l'UE se situe au-dessus des lois dans la hiérarchie des normes."
-},
-{
-"c": "CEJM/cejm-methodes.html#notions-droit",
-"q": "La Cour de cassation rejuge-t-elle les faits ?",
-"a": "Non : elle vérifie seulement que les règles de droit ont été correctement appliquées."
 },
 {
 "c": "CEJMA/patrimoine.html#introduction",
@@ -2551,6 +2831,201 @@ window.QUIZ_BANK = {
 "c": "CEJMA/identite-numerique.html#e-reputation",
 "q": "Quel est le délai pour agir en diffamation ?",
 "a": "Un délai de prescription court de <strong>3 mois</strong>."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"q": "Que faut-il faire face au verbe « Caractériser » ?",
+"a": "Présenter l'élément en précisant ses caractères, ses propriétés et ses particularités."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"q": "Quelle différence entre comparer et distinguer ?",
+"a": "Comparer : mettre en évidence similitudes et différences. Distinguer : seulement les différences."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"q": "Quelles sont les trois informations de la qualification des parties ?",
+"a": "Le <strong>nom</strong> ou la dénomination, le <strong>statut</strong> juridique et le <strong>lien</strong> qui unit les parties."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"q": "Quels types de dommages peut-on citer dans la qualification des faits ?",
+"a": "Corporels, matériels, moraux, écologiques, ou une perte de chance."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"q": "Qui est le demandeur dans un litige ?",
+"a": "La partie qui <strong>réclame des droits</strong> et engage l'action ; l'autre partie, appelée à se défendre, est le défendeur."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"q": "Le problème de droit est-il obligatoire ?",
+"a": "Non, il est facultatif. S'il est rédigé, il doit être précis et général, sans le nom des parties."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"q": "Par quelle expression commence la mineure ?",
+"a": "« En l'espèce, … »."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"q": "Que doit absolument contenir la majeure ?",
+"a": "Les règles de droit applicables <strong>avec leur source</strong> : numéro d'article et code, ou date et juridiction de l'arrêt."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"q": "Quelles sont les quatre conditions d'une rupture abusive des pourparlers selon l'arrêt Manoukian ?",
+"a": "Des pourparlers bien engagés, des investissements réalisés, une rupture brutale et une rupture non motivée."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"q": "Que doit préciser la conclusion, en plus de la réponse ?",
+"a": "Le <strong>tribunal compétent</strong> et le <strong>nom de l'action</strong> (action en responsabilité civile, plainte, action en contrefaçon…)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"q": "Quelles sont les trois conditions de la responsabilité civile ?",
+"a": "Un <strong>dommage</strong>, un <strong>fait générateur</strong> et un <strong>lien de causalité</strong> entre les deux."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"q": "Quels sont les trois éléments d'une infraction ?",
+"a": "L'élément <strong>légal</strong> (un texte pénal), l'élément <strong>matériel</strong> (un fait) et l'élément <strong>moral</strong> (la conscience de commettre l'infraction)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"q": "Qu'est-ce qu'un régime juridique ?",
+"a": "L'ensemble des règles de droit qui s'appliquent à une situation, une personne, un bien ou une activité."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"q": "Un même fait peut-il engager la responsabilité civile et la responsabilité pénale ?",
+"a": "Oui, il y a alors <strong>cumul</strong> : l'auteur doit réparer le dommage et peut être puni pour l'infraction."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"q": "Quel article fonde la responsabilité contractuelle ?",
+"a": "L'article <strong>1231-1</strong> du Code civil."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"q": "Un salarié se blesse pendant une intervention : quel régime s'applique ?",
+"a": "Le régime de l'<strong>accident du travail</strong> (art. L411-1 du Code de la Sécurité sociale)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"q": "Que signifient « commettant » et « préposé » ?",
+"a": "Le commettant est l'<strong>employeur</strong>, le préposé est le <strong>salarié</strong>. Le commettant répond des dommages causés par son préposé (art. 1242, al. 5)."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"q": "Quels articles fondent la responsabilité du fait personnel ?",
+"a": "Les articles <strong>1240</strong> (faute) et <strong>1241</strong> (négligence, imprudence) du Code civil."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"q": "Quelles sont les trois causes étrangères ?",
+"a": "La <strong>force majeure</strong>, le <strong>fait d'un tiers</strong> et la <strong>faute de la victime</strong>."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"q": "Quelles sont les trois conditions de la force majeure ?",
+"a": "Un événement <strong>extérieur</strong>, <strong>imprévisible</strong> et <strong>irrésistible</strong> ; elles sont cumulatives."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"q": "Une clause limitative de responsabilité s'applique-t-elle toujours ?",
+"a": "Non : elle est écartée en cas de <strong>faute lourde ou dolosive</strong>, ou si elle vide de sa substance l'obligation essentielle du contrat."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"q": "La faute de la victime supprime-t-elle toujours l'indemnisation ?",
+"a": "Non : elle peut la <strong>supprimer ou seulement la réduire</strong>, selon sa part dans le dommage."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"q": "Qui vote la loi ?",
+"a": "Le <strong>Parlement</strong> (Assemblée nationale et Sénat), titulaire du pouvoir législatif."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"q": "Une directive européenne est-elle supérieure à une loi française ?",
+"a": "Oui : le droit de l'Union européenne est placé au-dessus des lois dans la hiérarchie des normes."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"q": "Quelle différence entre un règlement européen et une directive ?",
+"a": "Le règlement s'applique <strong>directement</strong> dans tous les États ; la directive doit être <strong>transposée</strong> dans le droit de chaque État."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"q": "Qu'est-ce que la complémentarité des normes ?",
+"a": "Les normes inférieures <strong>précisent</strong> les normes supérieures et les <strong>adaptent</strong> à un public déterminé."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"q": "Une clause d'un contrat « dispose » ou « stipule » ?",
+"a": "Elle <strong>stipule</strong>. Le verbe « disposer » est réservé aux textes (articles de loi, de code)."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"q": "Qu'est-ce qu'une clause abusive ?",
+"a": "Une clause qui crée un <strong>déséquilibre significatif</strong> entre les droits et les obligations des parties."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"q": "Que signifie « légal » ?",
+"a": "Conforme à la <strong>loi</strong>, c'est-à-dire à la législation votée par le Parlement."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"q": "Quel texte organise la « mort numérique » ?",
+"a": "L'article 63 de la <strong>loi pour une République numérique</strong> du 7 octobre 2016."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"q": "Combien d'États compte le Conseil de l'Europe ?",
+"a": "<strong>46 États</strong>, dont les 27 de l'Union européenne."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"q": "Quelle institution propose les lois européennes ?",
+"a": "La <strong>Commission européenne</strong>."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"q": "Qui adopte les lois européennes ?",
+"a": "Le <strong>Parlement européen</strong> et le <strong>Conseil de l'UE</strong>, en codécision."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"q": "Quel est le premier traité du Conseil de l'Europe ?",
+"a": "La <strong>Convention européenne des droits de l'homme</strong>."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"q": "Quel tribunal juge un litige entre un employeur et un salarié ?",
+"a": "Le <strong>conseil de prud'hommes</strong>."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"q": "La Cour de cassation rejuge-t-elle les faits ?",
+"a": "Non : elle vérifie seulement que les règles de droit ont été correctement appliquées."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"q": "Quelle différence entre l'action civile et l'action publique ?",
+"a": "L'action civile est menée par la <strong>victime</strong> pour obtenir réparation ; l'action publique est menée par le <strong>procureur</strong> au nom de la société pour punir l'auteur d'une infraction."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"q": "Quelles décisions peut rendre une cour d'appel ?",
+"a": "Un arrêt <strong>confirmatif</strong> (elle approuve le jugement) ou <strong>infirmatif</strong> (elle le modifie et tranche à nouveau sur le fond)."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"q": "Quelle juridiction juge les délits ?",
+"a": "Le <strong>tribunal correctionnel</strong> (jusqu'à 10 ans d'emprisonnement)."
 }
 ],
 "cas": [
@@ -2861,36 +3336,6 @@ window.QUIZ_BANK = {
 "Selon <strong>Herzberg</strong>, un bon salaire ne suffit pas : le manque de perspectives (promotion, intérêt du travail) démotive. La génération Y attend apprentissage et évolution rapide."
 ],
 "sol": "L'éditeur lance un plan de formation à l'intégration et à la cybersécurité, propose des parcours d'évolution visibles, du mentorat par les experts, et informe le CSE. Il réduit ainsi les départs subis, répond à ses besoins futurs et redonne de l'intérêt au travail de ses techniciens."
-},
-{
-"c": "CEJM/cejm-methodes.html#pei",
-"title": "Un paragraphe PEI rédigé",
-"sit": "Consigne : « Montrez que la start-up NuageBreizh se heurte à des barrières à l'entrée sur le marché du stockage en ligne. » (voir le cas du chapitre 1.1.2).",
-"qs": [
-"Repère les trois parties du paragraphe.",
-"Quels connecteurs logiques sont utilisés ?"
-],
-"ana": [
-"La notion est <strong>définie</strong> dès la première phrase.",
-"L'explication mobilise d'autres notions du cours (oligopole, économies d'échelle, coûts de transfert).",
-"L'exemple est <strong>chiffré</strong> et tiré du contexte."
-],
-"sol": "Un bon paragraphe relie toujours une notion du cours, une explication et un élément concret du cas. Les connecteurs (En effet, De plus, Ainsi) rendent le raisonnement facile à suivre."
-},
-{
-"c": "CEJM/cejm-methodes.html#raisonnement",
-"title": "La rupture des négociations commerciales",
-"sit": "La société X développe des logiciels pour l'agriculture connectée. Approchée par la start-up Y au salon AgriTech de Lyon le 5 avril, elle négocie un partenariat pour intégrer les capteurs de Y. Réunions, visioconférence, échanges de documents : Y fabrique à la demande de X un prototype de 3 500 €, reçu le 25 avril et jugé « très prometteur ». Un projet de contrat circule le 18 juillet. En septembre, X arrête les discussions par mail, sans justification. Y avait annoncé ce partenariat sur son site.",
-"qs": [
-"Repère la majeure et la mineure dans ce raisonnement.",
-"Pourquoi l'action est-elle extracontractuelle ?"
-],
-"ana": [
-"La <strong>majeure</strong> cite les règles avec leur source (article 1112, arrêt Manoukian).",
-"La <strong>mineure</strong> commence par « En l'espèce » et confronte chaque condition aux faits.",
-"Aucun contrat n'a été signé : la faute se situe pendant les pourparlers, donc hors contrat."
-],
-"sol": "Le raisonnement juridique suit toujours le même ordre : qualifier, poser la règle, l'appliquer, conclure en précisant l'action et le tribunal compétent."
 },
 {
 "c": "CEJMA/patrimoine.html#introduction",
@@ -3217,6 +3662,165 @@ window.QUIZ_BANK = {
 "Le faux avis peut être <strong>signalé à la plateforme</strong> comme contenu illicite. Une action en justice est possible, mais dans un délai court de 3 mois, et le juge peut ordonner l'identification de l'auteur."
 ],
 "sol": "Répondre aux avis réels avec les mesures prises, signaler le faux avis avec les preuves (aucune réservation correspondante), et y répondre sobrement une seule fois sans agressivité. Garder la procédure judiciaire pour le cas où la plateforme ne retire pas l'avis. Encourager les clients satisfaits à laisser un avis."
+},
+{
+"c": "Methodes/epreuve.html#pei",
+"title": "Un paragraphe PEI rédigé",
+"sit": "Consigne : « Montrez que la start-up NuageBreizh se heurte à des barrières à l'entrée sur le marché du stockage en ligne. » (voir le cas du chapitre 1.1.2).",
+"qs": [
+"Repère les trois parties du paragraphe.",
+"Quels connecteurs logiques sont utilisés ?"
+],
+"ana": [
+"La notion est <strong>définie</strong> dès la première phrase.",
+"L'explication mobilise d'autres notions du cours (oligopole, économies d'échelle, coûts de transfert).",
+"L'exemple est <strong>chiffré</strong> et tiré du contexte."
+],
+"sol": "Un bon paragraphe relie toujours une notion du cours, une explication et un élément concret du cas. Les connecteurs (En effet, De plus, Ainsi) rendent le raisonnement facile à suivre."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#presentation",
+"title": "La rupture des négociations commerciales",
+"sit": "La société X développe des logiciels pour l'agriculture connectée. Le 5 avril 2025, au salon AgriTech de Lyon, elle est approchée par Y, une start-up rennaise. Les deux sociétés discutent d'un partenariat pour intégrer les capteurs de Y dans les systèmes de X. Dès le 10 avril : réunions, mails, plaquette commerciale, visioconférence de test. À la demande de X, Y fabrique un prototype d'une valeur de 3 500 €, envoyé le 20 avril par Chronopost ; X confirme sa réception le 25 avril et le juge « très prometteur ». Un brouillon de contrat est envoyé le 18 juillet. En septembre, X annonce par mail qu'elle arrête les discussions, sans justification. Y estime avoir perdu la chance de conclure un contrat de 25 000 € par an sur 3 ans et avoir mobilisé son personnel pour 2 000 €. Elle avait déjà annoncé ce partenariat sur son site internet.",
+"qs": [
+"Pourquoi ne mentionne-t-on pas la passion commune des dirigeants pour la voile ?",
+"Quelles preuves Y peut-elle présenter ?",
+"Pourquoi le problème de droit ne cite-t-il ni X ni Y ?"
+],
+"ana": [
+"La passion pour la voile n'a <strong>aucun effet juridique</strong> : seuls les faits utiles sont retenus.",
+"Les <strong>preuves</strong> : les mails, le bordereau Chronopost, l'accusé de réception du 25 avril, le compte rendu technique et le brouillon de contrat.",
+"Le problème de droit doit être <strong>général</strong> pour s'appliquer à toutes les ruptures de pourparlers."
+],
+"sol": "Une présentation réussie qualifie les parties (personnes morales, sociétés commerciales, pourparlers), date les faits utiles et leurs preuves, désigne Y comme demandeur et X comme défendeur, puis pose une question générale."
+},
+{
+"c": "Methodes/raisonnement-juridique.html#argumentation",
+"title": "La rupture des négociations : l'argumentation",
+"sit": "On reprend le litige entre X et Y. Les documents fournis sont l'article 1112, alinéa 1er, du Code civil (« L'initiative, le déroulement et la rupture des négociations précontractuelles sont libres. Elles doivent impérativement satisfaire aux exigences de la bonne foi ») et un extrait de l'arrêt Manoukian de la Cour de cassation du 26 novembre 2003. Consigne : apprécier, à l'aide d'un raisonnement juridique, si la société X peut rompre les négociations avec la société Y.",
+"qs": [
+"Combien de conditions la mineure doit-elle vérifier, et lesquelles ?",
+"Pourquoi la responsabilité est-elle extracontractuelle et non contractuelle ?",
+"Pourquoi le tribunal de commerce est-il compétent ?"
+],
+"ana": [
+"La mineure reprend les <strong>quatre conditions</strong> de l'arrêt Manoukian, une par une : pourparlers avancés, investissements, rupture brutale, absence de motif.",
+"Aucun contrat n'a été signé : la faute a lieu <strong>pendant les pourparlers</strong>, donc hors contrat.",
+"Le litige oppose <strong>deux sociétés commerciales</strong> : c'est le tribunal de commerce qui le juge."
+],
+"sol": "X était libre de rompre, mais la rupture brutale et sans motif après des pourparlers avancés et un investissement de Y est fautive : Y peut obtenir réparation de ses frais (prototype, temps de travail). Elle ne peut pas obtenir les gains qu'elle espérait du contrat."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#conditions",
+"title": "La base clients copiée par un technicien",
+"sit": "Lucas, technicien chez InfoServ, une ESN nantaise, quitte l'entreprise. Avant de partir, il copie la base clients sur une clé USB et la revend à un concurrent. InfoServ perd trois contrats de maintenance et voit son image dégradée auprès de ses clients, qui ont été démarchés. Le même mois, une autre salariée renverse un café sur son propre ordinateur portable personnel.",
+"qs": [
+"Les trois conditions de la responsabilité civile sont-elles réunies pour Lucas ?",
+"Quels sont les trois éléments de l'infraction ?",
+"Pourquoi la salariée au café n'engage-t-elle aucune responsabilité ?"
+],
+"ana": [
+"Oui : <strong>dommage</strong> (perte de contrats), <strong>fait générateur</strong> (la revente), <strong>lien de causalité</strong> direct.",
+"L'infraction suppose un <strong>texte pénal</strong> (élément légal), un <strong>acte</strong> (élément matériel) et une <strong>intention</strong> (élément moral) : Lucas savait ce qu'il faisait.",
+"On n'est jamais responsable <strong>envers soi-même</strong> : aucun tiers n'a subi de dommage."
+],
+"sol": "InfoServ peut demander réparation à Lucas (action civile) et porter plainte (action publique menée par le procureur) : les deux responsabilités se cumulent. La salariée supporte seule son propre dommage."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#regimes",
+"title": "Trois incidents chez un intégrateur réseau",
+"sit": "RéseauPlus installe des infrastructures réseau. En une semaine : (a) Inès, technicienne salariée, se blesse à la main en installant une baie de brassage chez un client ; (b) le pare-feu installé chez la société Dubois tombe en panne au bout de 2 jours, contrairement au délai de disponibilité prévu au contrat, et Dubois perd une journée de ventes ; (c) en reculant sur le parking d'un client, le technicien Hugo endommage la voiture d'un passant.",
+"qs": [
+"Pour chaque incident, y a-t-il un contrat entre l'auteur et la victime ?",
+"Pourquoi le passant agit-il contre RéseauPlus et non contre Hugo ?",
+"Que doit vérifier RéseauPlus dans son contrat avec Dubois ?"
+],
+"ana": [
+"(a) Contrat de <strong>travail</strong> ; (b) contrat de <strong>prestation</strong> ; (c) <strong>aucun contrat</strong> avec le passant.",
+"Hugo est un <strong>préposé</strong> agissant dans le cadre de son travail : son employeur, le <strong>commettant</strong>, répond du dommage.",
+"Elle doit chercher une <strong>clause limitative ou exonératoire</strong> de responsabilité, souvent présente dans les contrats informatiques."
+],
+"sol": "La même entreprise peut relever de trois régimes différents selon le lien avec la victime. Inès est indemnisée par la Sécurité sociale ; Dubois agit en responsabilité contractuelle ; le passant agit contre l'employeur d'Hugo."
+},
+{
+"c": "Methodes/analyse-responsabilites.html#exoneration",
+"title": "L'hébergeur et la coupure de courant",
+"sit": "L'hébergeur CloudOuest garantit à ses clients une disponibilité de 99,9 %. Un orage provoque une coupure de courant de 10 heures ; le groupe électrogène, jamais testé, ne démarre pas. Le site e-commerce de son client BioMarché est inaccessible toute la journée. Un mois plus tard, un autre client perd ses données après avoir lui-même désactivé les sauvegardes automatiques proposées par CloudOuest.",
+"qs": [
+"L'orage remplit-il les trois conditions de la force majeure ?",
+"Quelle cause d'exonération CloudOuest peut-elle invoquer pour le second client ?",
+"Quel document CloudOuest doit-elle relire avant de répondre à BioMarché ?"
+],
+"ana": [
+"Extérieur oui, mais ni <strong>imprévisible</strong> ni <strong>irrésistible</strong> : un groupe électrogène en état de marche aurait évité la panne.",
+"La <strong>faute de la victime</strong>, qui a désactivé les sauvegardes.",
+"Le <strong>contrat d'hébergement</strong>, pour y trouver une clause limitative de responsabilité et les pénalités du SLA."
+],
+"sol": "CloudOuest ne peut pas invoquer la force majeure pour l'orage, mais elle peut s'exonérer face au client qui a désactivé ses sauvegardes. Pour chaque régime, on cherche toujours une cause étrangère avant de conclure."
+},
+{
+"c": "Methodes/notions-droit.html#normes",
+"title": "Un accord d'entreprise moins favorable que la loi",
+"sit": "Une ESN signe un accord d'entreprise qui prévoit 4 semaines de congés payés par an, alors que le Code du travail en prévoit 5. Le même accord fixe des règles précises de télétravail (jours, matériel fourni, droit à la déconnexion), que la loi n'organise qu'en termes généraux. Une salariée conteste la clause sur les congés.",
+"qs": [
+"Où se situe l'accord d'entreprise dans la pyramide ?",
+"Quel principe rend la clause sur les congés inapplicable ?",
+"Quel principe justifie les règles de télétravail ?"
+],
+"ana": [
+"Tout en bas : c'est du <strong>droit négocié</strong>, créé par les partenaires sociaux.",
+"La <strong>hiérarchie des normes</strong> : une norme inférieure ne peut pas contredire la loi.",
+"La <strong>complémentarité des normes</strong> : la norme inférieure précise et adapte la loi."
+],
+"sol": "La salariée a droit à ses 5 semaines de congés ; les règles de télétravail de l'accord restent valables."
+},
+{
+"c": "Methodes/notions-droit.html#vocabulaire",
+"title": "Le contrat de maintenance mal rédigé",
+"sit": "Un contrat de maintenance entre une ESN et une pharmacie contient deux clauses : « le prestataire peut modifier ses tarifs à tout moment sans préavis, le client restant engagé 3 ans » et « le prestataire intervient sous 4 heures ouvrées ». Le pharmacien vous demande de lui expliquer la situation par écrit.",
+"qs": [
+"Quel verbe utilise-t-on pour citer une clause d'un contrat ?",
+"Pourquoi la clause sur les tarifs est-elle abusive ?",
+"Quelle différence entre « illégal » et « illicite » ?"
+],
+"ana": [
+"On écrit qu'une clause <strong>stipule</strong> ; un article de loi <strong>dispose</strong>.",
+"Elle donne un pouvoir au seul prestataire sans contrepartie pour le client : <strong>déséquilibre significatif</strong>.",
+"<strong>Illégal</strong> : contraire à la loi du Parlement. <strong>Illicite</strong> : interdit par le droit en général (loi, règlement, jurisprudence)."
+],
+"sol": "Le vocabulaire juridique précis rend la réponse plus convaincante et rapporte des points : on cite la source avec le bon verbe, puis on qualifie la clause (licite, illicite, abusive)."
+},
+{
+"c": "Methodes/notions-droit.html#europe",
+"title": "Une start-up face au RGPD",
+"sit": "Une start-up lyonnaise lance une application de suivi sportif qui collecte des données de santé. Son fondateur pense que le RGPD est une loi française votée par l'Assemblée nationale, et qu'il ne s'applique donc pas à ses clients belges et espagnols. Il a aussi entendu parler de la « Cour européenne des droits de l'homme » et pense qu'elle sanctionne les manquements au RGPD.",
+"qs": [
+"Quelle institution a proposé le RGPD ?",
+"Pourquoi le RGPD s'applique-t-il sans transposition dans chaque pays ?",
+"À quelle organisation appartient la Cour européenne des droits de l'homme ?"
+],
+"ana": [
+"La <strong>Commission européenne</strong>, qui propose les textes.",
+"C'est un <strong>règlement</strong>, d'application directe, et non une directive.",
+"Au <strong>Conseil de l'Europe</strong>, organisation distincte de l'UE."
+],
+"sol": "Le fondateur doit appliquer le RGPD à tous ses clients européens. En cas de manquement, il risque une sanction de la CNIL (jusqu'à 20 millions d'euros ou 4 % du chiffre d'affaires mondial)."
+},
+{
+"c": "Methodes/notions-droit.html#juridictions",
+"title": "Quel tribunal pour quel litige ?",
+"sit": "Une ESN rencontre quatre problèmes : (a) un développeur licencié conteste son licenciement ; (b) un éditeur concurrent copie le code de son logiciel ; (c) un ancien stagiaire s'introduit dans son serveur et efface des données ; (d) un client, une société commerciale, refuse de payer une facture de 12 000 €. Pour le litige (d), l'ESN perd en premier degré et pense que le juge s'est trompé sur les faits.",
+"qs": [
+"Quelle juridiction est compétente pour chaque litige ?",
+"Pour le litige (d), l'ESN peut-elle aller directement devant la Cour de cassation pour contester les faits ?",
+"Qui mène l'action publique dans le litige (c) ?"
+],
+"ana": [
+"Le tribunal dépend de la <strong>qualité des parties</strong> (salarié, commerçant) et de la <strong>nature du litige</strong> (contrefaçon, infraction).",
+"Non : la Cour de cassation <strong>ne rejuge pas les faits</strong> ; il faut d'abord faire appel.",
+"Le <strong>procureur</strong>, au nom de la société."
+],
+"sol": "Dans la conclusion d'un raisonnement juridique, il faut toujours nommer le bon tribunal et la bonne action : action en responsabilité devant les prud'hommes, action en contrefaçon devant le tribunal judiciaire, plainte devant le tribunal correctionnel, action en paiement devant le tribunal de commerce."
 }
 ]
 };

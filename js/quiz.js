@@ -45,10 +45,11 @@
 
   /* ---------- Choix des thèmes ---------- */
   var themesBox = document.getElementById("qz-themes");
-  ["CEJM", "CEJMA"].forEach(function (subj) {
-    var group = el("div", "qz-subject qz-" + subj.toLowerCase());
+  var SUBJECT_CLASS = { "CEJM": "cejm", "CEJMA": "cejma", "Méthodes": "methodes" };
+  Object.keys(SUBJECT_CLASS).forEach(function (subj) {
+    var group = el("div", "qz-subject qz-" + SUBJECT_CLASS[subj]);
     var head = el("div", "qz-subject-head");
-    head.appendChild(el("span", "gloss-tag tag-" + subj.toLowerCase(), subj));
+    head.appendChild(el("span", "gloss-tag tag-" + SUBJECT_CLASS[subj], subj));
     var all = el("button", "qz-link", "Tout cocher");
     all.type = "button";
     head.appendChild(all);

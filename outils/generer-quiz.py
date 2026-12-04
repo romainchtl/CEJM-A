@@ -8,13 +8,16 @@ PAGES = [
   ("CEJM", "t3", "Thème 3 — L'organisation de l'activité", "CEJM/cejm-theme-3.html"),
   ("CEJM", "t4", "Thème 4 — L'impact du numérique", "CEJM/cejm-theme-4.html"),
   ("CEJM", "t5", "Thème 5 — Les mutations du travail", "CEJM/cejm-theme-5.html"),
-  ("CEJM", "meth", "Méthodes de l'épreuve", "CEJM/cejm-methodes.html"),
   ("CEJMA", "patri", "Patrimoine informatique", "CEJMA/patrimoine.html"),
   ("CEJMA", "site", "Réglementation d'un site web", "CEJMA/site-internet.html"),
   ("CEJMA", "lic", "Licences et normes", "CEJMA/licences.html"),
   ("CEJMA", "data", "Données personnelles", "CEJMA/donnees.html"),
   ("CEJMA", "contr", "Contrats informatiques", "CEJMA/contrats.html"),
   ("CEJMA", "id", "Identité numérique", "CEJMA/identite-numerique.html"),
+  ("Méthodes", "epreuve", "L'épreuve E4 et le paragraphe PEI", "Methodes/epreuve.html"),
+  ("Méthodes", "raisonnement", "Le raisonnement juridique", "Methodes/raisonnement-juridique.html"),
+  ("Méthodes", "responsabilites", "L'analyse des responsabilités", "Methodes/analyse-responsabilites.html"),
+  ("Méthodes", "droit", "Fiche notionnelle en droit", "Methodes/notions-droit.html"),
 ]
 
 def clean(s):

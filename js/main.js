@@ -47,11 +47,20 @@
       ["CEJM/cejm-theme-5.html#sources-contrat", "5.2.1 Sources du droit et contrat de travail"],
       ["CEJM/cejm-theme-5.html#execution", "5.2.2 L'exécution du contrat"],
       ["CEJM/cejm-theme-5.html#rupture", "5.2.3 Modification et rupture"],
-      ["CEJM/cejm-theme-5.html#mutations", "5.3 Mutations, emploi et motivation"],
-      ["CEJM/cejm-methodes.html#epreuve", "Méthodes : l'épreuve E4"],
-      ["CEJM/cejm-methodes.html#pei", "Méthodes : le paragraphe PEI"],
-      ["CEJM/cejm-methodes.html#raisonnement", "Méthodes : le raisonnement juridique"],
-      ["CEJM/cejm-methodes.html#notions-droit", "Méthodes : notions de droit"]
+      ["CEJM/cejm-theme-5.html#mutations", "5.3 Mutations, emploi et motivation"]
+    ]},
+    { name: "Méthodes", items: [
+      ["Methodes/epreuve.html#epreuve", "L'épreuve E4 et la démarche"],
+      ["Methodes/epreuve.html#pei", "Le paragraphe PEI et les consignes"],
+      ["Methodes/raisonnement-juridique.html#presentation", "Raisonnement : présenter le litige"],
+      ["Methodes/raisonnement-juridique.html#argumentation", "Raisonnement : majeure, mineure, conclusion"],
+      ["Methodes/analyse-responsabilites.html#conditions", "Responsabilités : les conditions"],
+      ["Methodes/analyse-responsabilites.html#regimes", "Responsabilités : le régime applicable"],
+      ["Methodes/analyse-responsabilites.html#exoneration", "Responsabilités : l'exonération"],
+      ["Methodes/notions-droit.html#normes", "Droit : les règles et leurs auteurs"],
+      ["Methodes/notions-droit.html#vocabulaire", "Droit : le vocabulaire juridique"],
+      ["Methodes/notions-droit.html#europe", "Droit : UE et Conseil de l'Europe"],
+      ["Methodes/notions-droit.html#juridictions", "Droit : l'organisation juridictionnelle"]
     ]},
     { name: "CEJMA", items: [
       ["CEJMA/patrimoine.html#introduction", "Ch. 1 Introduction"],
@@ -78,6 +87,14 @@
   ];
 
   var REVISED_KEY = "cejma-revises";
+
+  // Les méthodes étaient dans CEJM/cejm-methodes.html : on reprend les cases déjà cochées
+  var MOVED = {
+    "CEJM/cejm-methodes.html#epreuve": ["Methodes/epreuve.html#epreuve"],
+    "CEJM/cejm-methodes.html#pei": ["Methodes/epreuve.html#pei"],
+    "CEJM/cejm-methodes.html#raisonnement": ["Methodes/raisonnement-juridique.html#presentation", "Methodes/raisonnement-juridique.html#argumentation"],
+    "CEJM/cejm-methodes.html#notions-droit": ["Methodes/notions-droit.html#normes", "Methodes/notions-droit.html#juridictions"]
+  };
 
   function el(tag, attrs, text) {
     var n = document.createElement(tag);
@@ -110,6 +127,14 @@
     }
 
     var revised = load(REVISED_KEY, {});
+    var migrated = false;
+    Object.keys(MOVED).forEach(function (k) {
+      if (!revised[k]) return;
+      MOVED[k].forEach(function (n) { revised[n] = true; });
+      delete revised[k];
+      migrated = true;
+    });
+    if (migrated) save(REVISED_KEY, revised);
     var pageKey = keyOf(location.href).split("#")[0];
 
     // ---- Chapitres : case « révisé » + navigation précédent / suivant
@@ -179,7 +204,7 @@
     }
 
     // Barre de progression sur les sommaires CEJM et CEJMA
-    var hub = { "CEJM/cejm.html": "CEJM", "CEJMA/cejma.html": "CEJMA" }[pageKey];
+    var hub = { "CEJM/cejm.html": "CEJM", "CEJMA/cejma.html": "CEJMA", "Methodes/methodes.html": "Méthodes" }[pageKey];
     var heroBox = document.querySelector(".hero .container");
     if (hub && heroBox) {
       var prog = el("div", { "class": "progress", "data-progress": hub });
